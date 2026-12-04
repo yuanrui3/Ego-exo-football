@@ -149,7 +149,11 @@ class CausalPretrainingTests(unittest.TestCase):
         checkpoint, target = self.paths[:2]
         target.write_text("untouched")
         link = checkpoint.with_name(checkpoint.name + ".pending")
-        link.symlink_to(target.resolve())
+        try:
+            link.symlink_to(target.resolve())
+        except OSError as error:
+            # Unprivileged Windows accounts cannot create symlinks.
+            self.skipTest(f"symlink creation unavailable: {error}")
         pilot.run(checkpoint, max_new_families=0)
         self.assertEqual(target.read_text(), "untouched")
         self.assertTrue(link.is_symlink())
