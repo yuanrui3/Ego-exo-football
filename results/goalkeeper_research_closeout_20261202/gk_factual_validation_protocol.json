@@ -1,0 +1,35 @@
+{
+  "study": "Read-only factual-data availability gate for goalkeeper replay",
+  "registered_utc": "2026-12-02T13:25:13Z",
+  "scope": {
+    "matches": ["M01", "M02", "M03", "M05", "M07"],
+    "roles": {
+      "fit": ["M01", "M03", "M05", "M07"],
+      "development_descriptive_only": ["M02"]
+    },
+    "closed": ["M04", "M06", "SoccerTrack"],
+    "inputs": [
+      "Existing validated tracking cache NPZ files and roster JSON for allowlisted matches",
+      "Existing provider events.xml for allowlisted matches",
+      "Previously completed frozen reports for factual replay metrics"
+    ]
+  },
+  "question": "Do permitted local matches contain 3D ball height, tracked keepers, and frame-linked provider shot outcomes sufficient for factual replay validation?",
+  "methods": {
+    "tracking": "Read only existing caches; quantify finite ball-Z coverage, live-ball Z coverage, near-shot Z coverage, frame gaps, and roster keeper XY coverage.",
+    "events": "Count provider ShotAtGoal labels, SavedShot/SuccessfulShot outcomes, calculated-frame availability, frame-in-section coverage, and shooter/defending-team identity availability.",
+    "replay": "Reuse previously reported frozen factual replay results without recalibration or rerunning counterfactual actions.",
+    "outputs": "Aggregate counts and hashes only; no event-level ledger, raw tracking, weights, predictions, or action counterfactuals."
+  },
+  "prohibitions": {
+    "no_training_or_tuning": true,
+    "no_counterfactual_rescoring": true,
+    "no_held_match_reads": true,
+    "no_tagged_environment_reads": true,
+    "no_checkout_or_historical_run_edits": true
+  },
+  "decision_rule": {
+    "existing_replay_gate": "70% exact provider save/goal agreement from the frozen shot-stop benchmark.",
+    "if_gate_fails": "Do not resume goalkeeper forecast or counterfactual policy work; report data/simulator blocker and the minimum evidence needed to reopen."
+  }
+}

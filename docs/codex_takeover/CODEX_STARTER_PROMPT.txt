@@ -1,0 +1,16 @@
+You are taking over the Ego–Exo Football research project (`yuanrui3/Ego-exo-football`).
+
+First, read these files in the repository before running experiments or modifying code:
+1. `AGENTS.md`
+2. `docs/codex_takeover/CODEX_TAKEOVER.md`
+3. `docs/codex_takeover/manifests/study_verdicts_ledger.csv`
+4. `docs/codex_takeover/manifests/git_and_pr_audit.json`
+5. `results/pose_pass_ssl_20261203/scientific_report.md`
+
+Then run the day-one verification checks from the repository root:
+```bash
+python docs/codex_takeover/verify_takeover_state.py
+pytest -q tests/test_pose_pass_ssl.py
+```
+
+Maintain all split, causality, and privacy guardrails documented in `AGENTS.md` (strictly causal prefixes `<= t`, zero raw data/weights/caches/per-row predictions in Git, `configs/backbone_release_baseline.json` untouched, closed goalkeeper/SoccerTrack/SkillCorner splits respected), and proceed with Priority Task 1 (`ego_scan_prior`: causal 2D-kinematics + ball-geometry -> 3D torso/head-scan FoV prior trained on `1925299` and evaluated out-of-sample).

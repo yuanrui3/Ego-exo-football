@@ -1,0 +1,59 @@
+{
+  "audited_utc": "2026-12-04T04:42:00Z",
+  "repository": "yuanrui3/Ego-exo-football",
+  "main_checkout_path": "C:\\Users\\flexadmin\\Downloads\\football_tactical_llm_starter_v2\\football_tactical_llm_starter_v2",
+  "branches_and_refs": {
+    "HEAD_branch": "backbone-v0-4-integration",
+    "HEAD_sha": "0dba2abf7683e81c1510efe39b00f984ac28d916",
+    "local_main_sha": "5fccb300fe7ae9c1d530346141f67b05fe8ac327",
+    "origin_main_sha": "5fccb300fe7ae9c1d530346141f67b05fe8ac327",
+    "origin_backbone_integration_sha": "0dba2abf7683e81c1510efe39b00f984ac28d916",
+    "origin_docs_handover_sha": "f427cbab73d76830b081ce8d782f329458d546d2",
+    "tag_v0_1_0_sha": "88e59a2c8f6c3dde09b7affec9519cdaddda2a8f"
+  },
+  "ahead_behind_vs_origin_main": {
+    "local_main": {"behind": 0, "ahead": 0},
+    "backbone-v0-4-integration": {"behind": 3, "ahead": 1},
+    "origin/docs/researcher-handover-nov-2026": {"behind": 0, "ahead": 2}
+  },
+  "open_pull_requests": [
+    {
+      "number": 3,
+      "title": "Organize the published research evidence and add a researcher handover",
+      "state": "open (draft)",
+      "head_ref": "docs/researcher-handover-nov-2026",
+      "head_sha": "f427cbab73d76830b081ce8d782f329458d546d2",
+      "base_ref": "main",
+      "merge_tree_vs_origin_main_conflict": false,
+      "merge_tree_oid": "81fc4ff099e71b60c2f5a830eb7eedf10e33d660",
+      "notes": "Clean fast-forwardable 2-commit docs branch onto main. Touches README.md around line 5 and line 113, adjacent to the local uncommitted README.md section in the main checkout."
+    },
+    {
+      "number": 5,
+      "title": "Add synthetic goalkeeper pilot foundations",
+      "state": "open (draft)",
+      "head_ref": "copilot/run-goalkeeper-action-comparison",
+      "head_sha": "34c9d2052003b555541ed7971bb03e5958738f11",
+      "base_ref": "main",
+      "notes": "Cloud foundation commit used as the base HEAD for isolated local clones gk_pilot, gk_v2, gk_v3_release, and gk_shot. Full cumulative local additions are exported in patches/gk_cumulative_vs_34c9d20.patch."
+    }
+  ],
+  "integration_landmines_and_guidance": [
+    {
+      "issue": "Commit 0dba2ab on backbone-v0-4-integration tracks 127 files under outputs/",
+      "recommendation": "Do NOT blindly merge backbone-v0-4-integration into main unless publishing those 127 outputs/ artifacts (including return_next_touch_evidence_*.zip and review HTML) is explicitly desired and reviewed."
+    },
+    {
+      "issue": "Uncommitted README.md edit in main checkout",
+      "recommendation": "Backed up in patches/main_worktree_readme_information_ladder.patch. Do not git checkout/switch in the main worktree without user approval; perform Git integration work in a fresh sibling clone or worktree."
+    },
+    {
+      "issue": "Untracked results/pass_proxy_human_agreement.json in main checkout",
+      "recommendation": "Contains per-row records; keep local/private and exclude from any Git commit."
+    },
+    {
+      "issue": "Frozen release manifest byte-hash check",
+      "recommendation": "configs/backbone_release_baseline.json must retain exact LF/CRLF bytes matching configs/backbone_release_manifest.json (sha256 checked by verify_takeover_state.py)."
+    }
+  ]
+}

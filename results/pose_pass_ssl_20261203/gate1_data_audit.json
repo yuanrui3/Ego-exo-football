@@ -1,0 +1,237 @@
+{
+  "matches": {
+    "1874553": {
+      "attrition": {
+        "excluded_missing_tracking_at_release": 2,
+        "excluded_offside_or_other_outcome": 2,
+        "retained": 833,
+        "total_pass_possessions": 837
+      },
+      "ball_live_frames": 44244,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 60282,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 134,
+      "incomplete_rate": 0.1608643457382953,
+      "multi_option_passes": 636,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 833,
+      "role": "fit"
+    },
+    "1886347": {
+      "attrition": {
+        "excluded_offside_or_other_outcome": 2,
+        "retained": 850,
+        "total_pass_possessions": 852
+      },
+      "ball_live_frames": 43458,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 59042,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 115,
+      "incomplete_rate": 0.13529411764705881,
+      "multi_option_passes": 660,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 850,
+      "role": "fit"
+    },
+    "1899585": {
+      "attrition": {
+        "excluded_insufficient_prefix_or_out_of_bounds": 1,
+        "excluded_missing_passer_or_target_id": 1,
+        "excluded_missing_tracking_at_release": 1,
+        "excluded_offside_or_other_outcome": 4,
+        "retained": 734,
+        "total_pass_possessions": 741
+      },
+      "ball_live_frames": 40681,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 60512,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 129,
+      "incomplete_rate": 0.17574931880108993,
+      "multi_option_passes": 555,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 734,
+      "role": "fit"
+    },
+    "1925299": {
+      "attrition": {
+        "excluded_offside_or_other_outcome": 5,
+        "retained": 907,
+        "total_pass_possessions": 912
+      },
+      "ball_live_frames": 47942,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 61282,
+      "has_3d_body_pose": true,
+      "incomplete_passes": 127,
+      "incomplete_rate": 0.14002205071664828,
+      "multi_option_passes": 679,
+      "resolved_25hz_pose_player_frames": 1538821,
+      "retained_passes": 907,
+      "role": "fit"
+    },
+    "1927964": {
+      "attrition": {
+        "excluded_offside_or_other_outcome": 2,
+        "retained": 994,
+        "total_pass_possessions": 996
+      },
+      "ball_live_frames": 44759,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 59052,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 92,
+      "incomplete_rate": 0.0925553319919517,
+      "multi_option_passes": 765,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 994,
+      "role": "fit"
+    },
+    "1959846": {
+      "attrition": {
+        "excluded_missing_tracking_at_release": 1,
+        "excluded_offside_or_other_outcome": 2,
+        "retained": 812,
+        "total_pass_possessions": 815
+      },
+      "ball_live_frames": 42739,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 58532,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 132,
+      "incomplete_rate": 0.1625615763546798,
+      "multi_option_passes": 590,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 812,
+      "role": "fit"
+    },
+    "1986691": {
+      "attrition": {
+        "excluded_offside_or_other_outcome": 4,
+        "retained": 762,
+        "total_pass_possessions": 766
+      },
+      "ball_live_frames": 43076,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 59072,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 100,
+      "incomplete_rate": 0.13123359580052493,
+      "multi_option_passes": 556,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 762,
+      "role": "development"
+    },
+    "1996435": {
+      "attrition": {
+        "excluded_missing_tracking_at_release": 1,
+        "excluded_offside_or_other_outcome": 4,
+        "retained": 873,
+        "total_pass_possessions": 878
+      },
+      "ball_live_frames": 43531,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 57602,
+      "has_3d_body_pose": true,
+      "incomplete_passes": 133,
+      "incomplete_rate": 0.15234822451317298,
+      "multi_option_passes": 661,
+      "resolved_25hz_pose_player_frames": 1570537,
+      "retained_passes": 873,
+      "role": "sealed_test"
+    },
+    "1996436": {
+      "attrition": {
+        "excluded_missing_tracking_at_release": 1,
+        "excluded_offside_or_other_outcome": 2,
+        "retained": 657,
+        "total_pass_possessions": 660
+      },
+      "ball_live_frames": 43066,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 60262,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 129,
+      "incomplete_rate": 0.1963470319634703,
+      "multi_option_passes": 463,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 657,
+      "role": "development"
+    },
+    "2006229": {
+      "attrition": {
+        "excluded_insufficient_prefix_or_out_of_bounds": 1,
+        "excluded_offside_or_other_outcome": 1,
+        "retained": 859,
+        "total_pass_possessions": 861
+      },
+      "ball_live_frames": 44171,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 59252,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 137,
+      "incomplete_rate": 0.15948777648428406,
+      "multi_option_passes": 633,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 859,
+      "role": "development"
+    },
+    "2016236": {
+      "attrition": {
+        "excluded_offside_or_other_outcome": 3,
+        "retained": 820,
+        "total_pass_possessions": 823
+      },
+      "ball_live_frames": 43883,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 60042,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 178,
+      "incomplete_rate": 0.21707317073170732,
+      "multi_option_passes": 568,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 820,
+      "role": "sealed_test"
+    },
+    "2017461": {
+      "attrition": {
+        "excluded_insufficient_prefix_or_out_of_bounds": 2,
+        "excluded_offside_or_other_outcome": 3,
+        "retained": 649,
+        "total_pass_possessions": 654
+      },
+      "ball_live_frames": 40404,
+      "ball_z_finite_on_live_fraction": 1.0,
+      "frames_10hz": 58452,
+      "has_3d_body_pose": false,
+      "incomplete_passes": 132,
+      "incomplete_rate": 0.2033898305084746,
+      "multi_option_passes": 479,
+      "resolved_25hz_pose_player_frames": 0,
+      "retained_passes": 649,
+      "role": "sealed_test"
+    }
+  },
+  "role_totals": {
+    "development": {
+      "incomplete_passes": 366,
+      "matches": 3,
+      "multi_option_passes": 1652,
+      "retained_passes": 2278
+    },
+    "fit": {
+      "incomplete_passes": 729,
+      "matches": 6,
+      "multi_option_passes": 3885,
+      "retained_passes": 5130
+    },
+    "sealed_test": {
+      "incomplete_passes": 443,
+      "matches": 3,
+      "multi_option_passes": 1708,
+      "retained_passes": 2342
+    }
+  }
+}

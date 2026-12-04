@@ -1,0 +1,5 @@
+match,shot_events,goals,saves,blocked,other,qualifying_alert_frames_including_rearm,linked_shot_events,no_causal_alert_near_contact,no_shooter_ball_contact,linked_provider_save_goal_labels,factual_ground_plane_replay_agreement,hold_adverse,time_to_ball_adverse,shot_line_adverse,hindsight_menu_adverse,hindsight_gain_per_100,block_interval_low,block_interval_high
+Sample_Game_1,24,3,7,1,13,217,13,11,0,6,2/6,2/6,1/6,1/6,1/6,0,0,0
+Sample_Game_2,24,5,6,2,11,109,7,16,1,4,2/4,3/4,0/4,0/4,0/4,0,0,0
+Sample_Game_3,20,2,7,3,8,176,11,8,1,5,3/5,0/5,0/5,0/5,0/5,0,0,0
+ALL_DESCRIPTIVE,68,10,20,6,32,502,31,35,2,15,7/15,5/15,1/15,1/15,1/15,0,0,0

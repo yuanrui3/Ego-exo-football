@@ -1,0 +1,476 @@
+{
+  "code_sha256": {
+    "audit_open_data.py": "13fda014f87a1d761cd629bad05650e805f224b346d04cc3992c792c1fcc9ba3",
+    "goalkeeper_real_geometry.py": "4fef2095b8660bab21544c784a34f1a7d1f400d4a6507d891c1dd9340cbeb003",
+    "shot_stop_extraction.py": "54208ac1ea7d249342979d46aa936a990b2936d94718ed40407dba8a20ea7986"
+  },
+  "evidence_report_sha256": {
+    "metrica": "b96e55d24413b082e144b6cfdf7bb265410b904833e0f231cd397cfe091ae2b2",
+    "release_time": "68370c1517eebff6e5bd49c3d44dd3415e7284c311bc5dcc8c681ff522c5daad",
+    "shot_stop": "50244c40cebff7a1a722437293e4923cee9d3c65a800da9fbb133d79c725ae4a"
+  },
+  "factual_replay_from_frozen_reports": {
+    "release_development_first_involvement": {
+      "n": 26,
+      "rule": 0.654,
+      "simulator": 0.462
+    },
+    "release_fit_first_involvement": {
+      "n": 116,
+      "rule": 0.56,
+      "simulator": 0.526
+    },
+    "required_shot_stop_exact_agreement": 0.7,
+    "shot_stop_development_exact": {
+      "correct": 1,
+      "fraction": 0.2,
+      "n": 5
+    },
+    "shot_stop_fit_exact": {
+      "correct": 6,
+      "fraction": 0.21428571428571427,
+      "n": 28
+    }
+  },
+  "interpretation": "Existing open matches provide 3D ball height and provider labels, but frozen factual replay agreement is far below its registered threshold. M02 is descriptive and already reused; no confirmatory inference is made.",
+  "matches": {
+    "M01": {
+      "ball_z_quantiles_m_all_finite": [
+        0.0,
+        0.0,
+        0.07000000029802322,
+        1.9299999475479126,
+        9.59000015258789
+      ],
+      "ball_z_quantiles_m_live_finite": [
+        0.03999999910593033,
+        0.09000000357627869,
+        0.1599999964237213,
+        4.179999828338623,
+        11.800000190734863
+      ],
+      "ball_z_quantiles_m_within_plus_minus_0_6s_of_primary_shots": [
+        0.0,
+        0.09000000357627869,
+        0.15000000596046448,
+        2.3219999313354496,
+        6.526399974822994
+      ],
+      "outcomes": {
+        "BlockedShot": 6,
+        "OtherShot": 2,
+        "SavedShot": 7,
+        "ShotWide": 8,
+        "SuccessfulShot": 4
+      },
+      "primary_frame_present": 9,
+      "primary_save_goal_events": 11,
+      "role": "fit",
+      "sections": {
+        "firstHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 10000,
+          "frames": 69424,
+          "keepers": {
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-000011": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        },
+        "secondHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 100000,
+          "frames": 67790,
+          "keepers": {
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-000011": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        }
+      },
+      "shot_event_frame_present": 22,
+      "shot_events": 27,
+      "shot_frame_inside_tracking_section": 22,
+      "shot_with_verified_shooter_and_defending_keeper_identity": 22,
+      "source_sha256": {
+        "M01.npz": "70f0126f71c8c7fcc7e896fa03b54b4afe4b7acd37235b865f434f677d506e69",
+        "M01_sheet.json": "c577247cf5a14a3b44c1f9325f00bfd183e630be4bbf0aa11f569803f0087040",
+        "events.xml": "abc27e3268e6126fb3e6e90bff5cca8d4586a5e0cefe9bd59bf32871e89d8544"
+      }
+    },
+    "M02": {
+      "ball_z_quantiles_m_all_finite": [
+        0.0,
+        0.0,
+        0.07000000029802322,
+        1.7200000286102295,
+        10.140000343322754
+      ],
+      "ball_z_quantiles_m_live_finite": [
+        0.029999999329447746,
+        0.07000000029802322,
+        0.12999999523162842,
+        3.859999895095825,
+        11.899999618530273
+      ],
+      "ball_z_quantiles_m_within_plus_minus_0_6s_of_primary_shots": [
+        0.0,
+        0.10000000149011612,
+        0.25999999046325684,
+        1.3600000143051145,
+        2.030599970817567
+      ],
+      "outcomes": {
+        "BlockedShot": 8,
+        "OtherShot": 1,
+        "SavedShot": 5,
+        "ShotWide": 11,
+        "SuccessfulShot": 1
+      },
+      "primary_frame_present": 5,
+      "primary_save_goal_events": 6,
+      "role": "development_descriptive_only",
+      "sections": {
+        "firstHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 10000,
+          "frames": 69131,
+          "keepers": {
+            "DFL-CLU-000005": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        },
+        "secondHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 100000,
+          "frames": 77080,
+          "keepers": {
+            "DFL-CLU-000005": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        }
+      },
+      "shot_event_frame_present": 24,
+      "shot_events": 26,
+      "shot_frame_inside_tracking_section": 24,
+      "shot_with_verified_shooter_and_defending_keeper_identity": 24,
+      "source_sha256": {
+        "M02.npz": "dad6ba9cc98c10de875e31554665c9197ffdf5b1d84fb69213f277fe32401302",
+        "M02_sheet.json": "9d4f8b75cd04a8e58579fbe67998a43b0614c7dd1075b03fbaffde44ed49d867",
+        "events.xml": "e440a3adf9a38d3e4ce4289343a59a3b5f76018a78e97c765114f7817591fb3c"
+      }
+    },
+    "M03": {
+      "ball_z_quantiles_m_all_finite": [
+        0.0,
+        0.0,
+        0.07999999821186066,
+        2.2200000286102295,
+        10.479999542236328
+      ],
+      "ball_z_quantiles_m_live_finite": [
+        0.03999999910593033,
+        0.07999999821186066,
+        0.1599999964237213,
+        4.650000095367432,
+        12.34000015258789
+      ],
+      "ball_z_quantiles_m_within_plus_minus_0_6s_of_primary_shots": [
+        0.0,
+        0.10000000149011612,
+        1.1699999570846558,
+        3.287999963760376,
+        4.866400089263917
+      ],
+      "outcomes": {
+        "BlockedShot": 3,
+        "OtherShot": 1,
+        "SavedShot": 3,
+        "ShotWide": 11,
+        "SuccessfulShot": 4
+      },
+      "primary_frame_present": 7,
+      "primary_save_goal_events": 7,
+      "role": "fit",
+      "sections": {
+        "firstHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 10000,
+          "frames": 69111,
+          "keepers": {
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000Q": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        },
+        "secondHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 100000,
+          "frames": 73425,
+          "keepers": {
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000Q": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        }
+      },
+      "shot_event_frame_present": 21,
+      "shot_events": 22,
+      "shot_frame_inside_tracking_section": 21,
+      "shot_with_verified_shooter_and_defending_keeper_identity": 21,
+      "source_sha256": {
+        "M03.npz": "a4932f4e05aa6ee1b40ec0f584069e9d464b811a8afd7101ef04f6b7fa6407e3",
+        "M03_sheet.json": "02a155c0acabb3ae72a75747e949284169bdb24e17a94468fedf02cc69d91a87",
+        "events.xml": "dbb014df1b80d5c99b7fb806a278432c445a5fdd99f59d379d601f20eaf7e142"
+      }
+    },
+    "M05": {
+      "ball_z_quantiles_m_all_finite": [
+        0.0,
+        0.0,
+        0.09000000357627869,
+        1.6200000047683716,
+        8.710000038146973
+      ],
+      "ball_z_quantiles_m_live_finite": [
+        0.05000000074505806,
+        0.07999999821186066,
+        0.14000000059604645,
+        3.430000066757202,
+        10.09000015258789
+      ],
+      "ball_z_quantiles_m_within_plus_minus_0_6s_of_primary_shots": [
+        0.09000000357627869,
+        0.12999999523162842,
+        1.524999976158142,
+        3.6330001115798956,
+        6.305600142478947
+      ],
+      "outcomes": {
+        "BlockedShot": 5,
+        "SavedShot": 8,
+        "ShotWide": 10,
+        "ShotWoodWork": 1,
+        "SuccessfulShot": 3
+      },
+      "primary_frame_present": 10,
+      "primary_save_goal_events": 11,
+      "role": "fit",
+      "sections": {
+        "firstHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 10000,
+          "frames": 68354,
+          "keepers": {
+            "DFL-CLU-00000I": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        },
+        "secondHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 100000,
+          "frames": 78456,
+          "keepers": {
+            "DFL-CLU-00000I": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000P": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        }
+      },
+      "shot_event_frame_present": 26,
+      "shot_events": 27,
+      "shot_frame_inside_tracking_section": 26,
+      "shot_with_verified_shooter_and_defending_keeper_identity": 26,
+      "source_sha256": {
+        "M05.npz": "43fe39d0d8ed11c8bc935790bef1173ba64b73066bf5793098c0c1f578a6fe2b",
+        "M05_sheet.json": "6bc063c8739d0a452d83e0b5411ccd843b7f583186332e451cde2e4eaad5f4a2",
+        "events.xml": "31735a2d7b9008c44cae9b6ac43ab38ddeaa435d0416265ec0ebfebf53b3c982"
+      }
+    },
+    "M07": {
+      "ball_z_quantiles_m_all_finite": [
+        0.0,
+        0.0,
+        0.029999999329447746,
+        1.190000057220459,
+        9.140000343322754
+      ],
+      "ball_z_quantiles_m_live_finite": [
+        0.0,
+        0.019999999552965164,
+        0.14000000059604645,
+        3.0199999809265137,
+        10.913199920654222
+      ],
+      "ball_z_quantiles_m_within_plus_minus_0_6s_of_primary_shots": [
+        0.0,
+        0.019999999552965164,
+        0.6600000262260437,
+        4.042000102996825,
+        6.737999992370608
+      ],
+      "outcomes": {
+        "BlockedShot": 4,
+        "SavedShot": 4,
+        "ShotWide": 9,
+        "ShotWoodWork": 1,
+        "SuccessfulShot": 3
+      },
+      "primary_frame_present": 5,
+      "primary_save_goal_events": 7,
+      "role": "fit",
+      "sections": {
+        "firstHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 10000,
+          "frames": 70708,
+          "keepers": {
+            "DFL-CLU-000008": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000G": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        },
+        "secondHalf": {
+          "ball_frame_missing": 0,
+          "ball_z_finite_fraction": 1.0,
+          "ball_z_live_finite_fraction": 1.0,
+          "first_frame": 100000,
+          "frames": 75259,
+          "keepers": {
+            "DFL-CLU-000008": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ],
+            "DFL-CLU-00000G": [
+              {
+                "identity_present": true,
+                "xy_finite_fraction": 1.0
+              }
+            ]
+          }
+        }
+      },
+      "shot_event_frame_present": 18,
+      "shot_events": 21,
+      "shot_frame_inside_tracking_section": 18,
+      "shot_with_verified_shooter_and_defending_keeper_identity": 18,
+      "source_sha256": {
+        "M07.npz": "b6d484b75979581d9506c6847f16646cccc5ebdbc0bb719858fe28adb7961326",
+        "M07_sheet.json": "ed689768e7f46f65e1a93ee68fa4cee8584a52409fee2c07725799cf36d16f18",
+        "events.xml": "6f9741ea62e9dee35b604942e1dad2ac0a4dc3fce14ef2f3858aa12b74dafe00"
+      }
+    }
+  },
+  "protocol_sha256": "e25719f899ca5abed62800df784deadb72e8fa4572a622f6d379aece8603e9ea",
+  "totals": {
+    "primary_frame_present": 36,
+    "primary_save_goal_events": 42,
+    "shot_events": 123,
+    "shot_frame_inside_tracking_section": 111,
+    "verified_shooter_and_defending_keeper_identity": 111
+  }
+}

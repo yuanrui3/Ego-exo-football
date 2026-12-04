@@ -1,0 +1,124 @@
+{
+  "generated_utc": "2026-12-04T04:42:00Z",
+  "lab_root": "C:\\Users\\flexadmin\\Downloads\\football_tactical_llm_starter_v2",
+  "python_environment": {
+    "executable": "C:\\Users\\flexadmin\\Downloads\\football_tactical_llm_starter_v2\\football_tactical_llm_starter_v2\\.venv\\Scripts\\python.exe",
+    "python_version": "3.14.8",
+    "packages": {
+      "numpy": "2.5.4",
+      "torch": "2.11.0+cu128",
+      "scipy": "1.18.1",
+      "scikit_learn": "1.9.1"
+    },
+    "shared_machine_runtime_contract": {
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "CUDA_VISIBLE_DEVICES": "-1 (default CPU-only unless GPU explicitly authorized and idle)",
+      "OMP_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "process_priority": "BelowNormal (Windows SetPriorityClass 0x00004000 with 64-bit c_void_p handle)"
+    }
+  },
+  "data_and_privacy_firewalls": {
+    "strictly_off_limits_files": [
+      "C:\\Users\\flexadmin\\Downloads\\ai-philosophizing-benchmark\\ai-philosophizing-benchmark\\.env"
+    ],
+    "dataset_splits": {
+      "DFL_IDSSE_7_matches": {
+        "source_doi": "10.6084/m9.figshare.28196177.v1",
+        "fit": ["M01", "M03", "M05", "M07"],
+        "development_exhausted": ["M02"],
+        "closed_for_goalkeeper_studies": ["M04", "M06"],
+        "note": "M04 and M06 were kept strictly closed throughout the goalkeeper shot-stopping and release-time studies; they were previously scored as exploratory external matches in outfield pass/lane SSL studies."
+      },
+      "SoccerTrack_v2": {
+        "protected_closed_matches": ["118577", "128058", "117092", "118578"],
+        "note": "118577 first-half is pinned only for the frozen tracking_backbone_release_baseline viewer demo; do not open protected matches for new training/tuning."
+      },
+      "SkillCorner_OpenData_12_match_cohort": {
+        "opendata_commit": "4340d274572876239c154c90bc507a9b3250a656",
+        "hf_bodypose_dataset": "SkillCorner/opendata-bodypose (main)",
+        "fit": [1874553, 1886347, 1899585, 1925299, 1927964, 1959846],
+        "development": [1986691, 1996436, 2006229],
+        "sealed_external_test_scored_once": [1996435, 2016236, 2017461],
+        "bodypose_3d_matches": {
+          "fit": 1925299,
+          "sealed_holdout": 1996435
+        }
+      }
+    },
+    "never_publish_or_zip": [
+      "Raw tracking files (*.jsonl, *.xml, *.csv tracking, *.txt EPTS)",
+      "3D body-pose archives (*.jsonl.zip, *.jsonl.gz)",
+      "Model weights and checkpoints (*.pt, *.pth, *.ckpt)",
+      "Cached feature/trajectory arrays (*.npz, *.npy)",
+      "Per-row / per-event predictions and human agreement rows (including results/pass_proxy_human_agreement.json and private_results.json)"
+    ]
+  },
+  "workspaces": [
+    {
+      "name": "football_tactical_llm_starter_v2",
+      "role": "Main Git repository checkout (READ-ONLY until explicit user merge/commit approval)",
+      "branch": "backbone-v0-4-integration",
+      "head": "0dba2abf7683e81c1510efe39b00f984ac28d916",
+      "status": "Preserved untouched (1 modified README.md + untracked research files + 118+ historical outputs/ directories)"
+    },
+    {
+      "name": "gk_pilot_20261127T182502Z",
+      "role": "Goalkeeper v1 pilot (synthetic + tracking port of PR #5)",
+      "canonical_report": "gk_pilot_20261127T182502Z\\handover_docs",
+      "canonical_zip": "gk_pilot_20261127T182502Z\\handover\\goalkeeper_pilot_private_handover_20261128T004247Z.zip",
+      "status": "COMPLETE_READ_ONLY"
+    },
+    {
+      "name": "gk_v2_20261129T190323Z",
+      "role": "Goalkeeper v2 real-geometry approach study",
+      "canonical_run": "gk_v2_20261129T190323Z\\private_run\\run_20261129T200437Z",
+      "non_canonical_staging": ["smoke_20261129T195108Z", "smoke2_20261129T195659Z", "smoke3_20261129T195659Z", "superseded_first_package_20261129T233538Z"],
+      "canonical_zip": "gk_v2_20261129T190323Z\\private_run\\run_20261129T200437Z\\handover\\gk_v2_handover_run_20261129T200437Z.zip",
+      "status": "COMPLETE_READ_ONLY"
+    },
+    {
+      "name": "gk_v3_release_20261130T202753Z",
+      "role": "Goalkeeper v3 earlier pass-release headroom, ball-drag calibration, and inside-box exclusion audit",
+      "canonical_runs": [
+        "gk_v3_release_20261130T202753Z\\private_run\\run_20261130T204420Z",
+        "gk_v3_release_20261130T202753Z\\cal_private_run\\run_20261201T002010Z",
+        "gk_v3_release_20261130T202753Z\\box_private_run\\run_20261201T011026Z"
+      ],
+      "non_canonical_staging": ["smoke", "cal_smoke", "scratch_cal"],
+      "status": "COMPLETE_READ_ONLY"
+    },
+    {
+      "name": "gk_shot_20261201T121453Z",
+      "role": "Dedicated DFL shot-stopping benchmark (decoupled from reachable-attacker filter)",
+      "canonical_run": "gk_shot_20261201T121453Z\\private_run",
+      "canonical_zip": "gk_shot_20261201T121453Z\\private_run\\shot_stopping_handover.zip",
+      "non_canonical_staging": ["baseline_code", "fixture_1", "legacy_test_tmp", "verification"],
+      "status": "COMPLETE_READ_ONLY"
+    },
+    {
+      "name": "gk_independent_open_20261202T062000Z",
+      "role": "Frozen external shot-stopping replication on Metrica Sports Sample Games 1-3 (2D XY)",
+      "canonical_results": "gk_independent_open_20261202T062000Z\\private_results_final",
+      "canonical_zip": "gk_independent_open_20261202T062000Z\\gk_metrica_external_handover.zip",
+      "non_canonical_staging": ["private_results (superseded pre-rename run)", "handover_bundle (uncompressed staging copy)"],
+      "status": "COMPLETE_READ_ONLY"
+    },
+    {
+      "name": "gk_factual_validation_gate_20261202T132500Z",
+      "role": "Read-only 3D ball-Z & keeper coverage vs factual replay gate audit across open DFL matches",
+      "canonical_results": "gk_factual_validation_gate_20261202T132500Z\\results",
+      "canonical_zip": "gk_factual_validation_gate_20261202T132500Z\\gk_factual_validation_gate.zip",
+      "non_canonical_staging": ["handover_bundle (uncompressed staging copy)"],
+      "status": "COMPLETE_READ_ONLY"
+    },
+    {
+      "name": "ego_pose_pass_ssl_20261203T051528Z",
+      "role": "Active flagship study: 12-match SkillCorner 3D Pose-Grounded Ego-Visibility & Self-Supervised Defender-Belief Pass Evaluation",
+      "canonical_results": "ego_pose_pass_ssl_20261203T051528Z\\results",
+      "canonical_zip": "ego_pose_pass_ssl_20261203T051528Z\\ego_pose_pass_ssl_shareable.zip",
+      "status": "RESULTS_READY_VERIFIED"
+    }
+  ]
+}

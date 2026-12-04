@@ -1,0 +1,2534 @@
+{
+  "M01": {
+    "attrition": {
+      "alert_status": {
+        "provider_linked": 17,
+        "rearm": 225,
+        "unmatched": 98
+      },
+      "all": {
+        "legacy": {
+          "missing_calculated_frame": 5,
+          "no_attacking_last_contact": 3,
+          "no_reachable_opponent": 2,
+          "not_free_three_frames": 8,
+          "not_inside_at_origin_and_cutoff": 7,
+          "not_low_ball": 1,
+          "suppressed_by_rearm": 1
+        },
+        "outcome": {
+          "BlockedShot": 6,
+          "OtherShot": 2,
+          "SavedShot": 7,
+          "ShotWide": 8,
+          "SuccessfulShot": 4
+        },
+        "outside": {
+          "eligible_with_future": 3,
+          "missing_calculated_frame": 5,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 18
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 2,
+          "missing_calculated_frame": 5,
+          "no_goalward_strike_impulse": 3,
+          "retained": 17
+        }
+      },
+      "legacy_inside_covered": 2,
+      "legacy_inside_raw": {
+        "eligible": 3,
+        "no_reachable_opponent": 9
+      },
+      "legacy_keeper_and_goal_proxies": {
+        "no_reachable_opponent|goal|SuccessfulShot|retained": 2,
+        "no_reachable_opponent|keeper|unlinked|unlinked": 2
+      },
+      "legacy_x_new": {
+        "missing_calculated_frame -> missing_calculated_frame": 5,
+        "no_attacking_last_contact -> retained": 3,
+        "no_reachable_opponent -> retained": 2,
+        "not_free_three_frames -> no_goalward_strike_impulse": 2,
+        "not_free_three_frames -> retained": 6,
+        "not_inside_at_origin_and_cutoff -> line_outside_engagement_corridor": 2,
+        "not_inside_at_origin_and_cutoff -> no_goalward_strike_impulse": 1,
+        "not_inside_at_origin_and_cutoff -> retained": 4,
+        "not_low_ball -> retained": 1,
+        "suppressed_by_rearm -> retained": 1
+      },
+      "linked_outcomes": {
+        "BlockedShot": 1,
+        "OtherShot": 1,
+        "SavedShot": 6,
+        "ShotWide": 6,
+        "SuccessfulShot": 3
+      },
+      "minutes_live": 47.96333333333333,
+      "n": 27,
+      "on_target": {
+        "legacy": {
+          "missing_calculated_frame": 2,
+          "no_attacking_last_contact": 3,
+          "no_reachable_opponent": 2,
+          "not_free_three_frames": 2,
+          "not_inside_at_origin_and_cutoff": 1,
+          "suppressed_by_rearm": 1
+        },
+        "outcome": {
+          "SavedShot": 7,
+          "SuccessfulShot": 4
+        },
+        "outside": {
+          "eligible_with_future": 1,
+          "missing_calculated_frame": 2,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 7
+        },
+        "reason": {
+          "missing_calculated_frame": 2,
+          "retained": 9
+        }
+      },
+      "onset_offset_frames_q0_q50_q100": [
+        -6.0,
+        -2.0,
+        -1.0
+      ],
+      "provider_inside": {
+        "legacy": {
+          "missing_calculated_frame": 5,
+          "no_reachable_opponent": 2,
+          "not_free_three_frames": 8,
+          "not_low_ball": 1,
+          "suppressed_by_rearm": 1
+        },
+        "outcome": {
+          "BlockedShot": 3,
+          "OtherShot": 2,
+          "SavedShot": 3,
+          "ShotWide": 5,
+          "SuccessfulShot": 4
+        },
+        "outside": {
+          "missing_calculated_frame": 5,
+          "outside_release_not_detected": 12
+        },
+        "reason": {
+          "missing_calculated_frame": 5,
+          "no_goalward_strike_impulse": 2,
+          "retained": 10
+        }
+      }
+    },
+    "diagnostics": {
+      "base": {
+        "best_simple_adverse": 3,
+        "blocks": 9,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 3,
+        "n": 9,
+        "oracle_adverse": 3,
+        "policies": {
+          "hold": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 1,
+            "unresolved": 4
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 1,
+          "SavedShot->unresolved": 4,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->save": 1
+        }
+      },
+      "drag_low": {
+        "best_simple_adverse": 3,
+        "blocks": 9,
+        "ci95": [
+          0.0,
+          33.333333333333336
+        ],
+        "correct": 1,
+        "gain_count": 1,
+        "gain_per_100": 11.11111111111111,
+        "mixed_actions": 3,
+        "n": 9,
+        "oracle_adverse": 2,
+        "policies": {
+          "hold": {
+            "goal": 3,
+            "off_target": 3,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 3,
+            "off_target": 3,
+            "save": 2,
+            "unresolved": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 2,
+          "SavedShot->off_target": 2,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->save": 1
+        }
+      },
+      "half_step": {
+        "best_simple_adverse": 3,
+        "blocks": 9,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 3,
+        "n": 9,
+        "oracle_adverse": 3,
+        "policies": {
+          "hold": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 1,
+            "unresolved": 4
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 1,
+          "SavedShot->unresolved": 4,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->save": 1
+        }
+      },
+      "latency_high": {
+        "best_simple_adverse": 3,
+        "blocks": 9,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 3,
+        "n": 9,
+        "oracle_adverse": 3,
+        "policies": {
+          "hold": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 1,
+            "unresolved": 4
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 3,
+            "unresolved": 3
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 1,
+          "SavedShot->unresolved": 4,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->save": 1
+        }
+      },
+      "reach_low": {
+        "best_simple_adverse": 3,
+        "blocks": 9,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 3,
+        "n": 9,
+        "oracle_adverse": 3,
+        "policies": {
+          "hold": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 1,
+            "unresolved": 4
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 1,
+            "unresolved": 4
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 1,
+          "SavedShot->unresolved": 4,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->save": 1
+        }
+      }
+    },
+    "unresolved_nonadverse": {
+      "best_simple_adverse": 1,
+      "blocks": 9,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "correct": 1,
+      "gain_count": 0,
+      "gain_per_100": 0.0,
+      "mixed_actions": 1,
+      "n": 9,
+      "oracle_adverse": 1,
+      "policies": {
+        "hold": {
+          "goal": 2,
+          "off_target": 2,
+          "save": 1,
+          "unresolved": 4
+        },
+        "shot_line": {
+          "goal": 1,
+          "off_target": 2,
+          "save": 4,
+          "unresolved": 2
+        },
+        "time_to_ball": {
+          "goal": 1,
+          "off_target": 2,
+          "save": 4,
+          "unresolved": 2
+        }
+      },
+      "replay_confusion": {
+        "SavedShot->goal": 1,
+        "SavedShot->off_target": 1,
+        "SavedShot->unresolved": 4,
+        "SuccessfulShot->goal": 1,
+        "SuccessfulShot->off_target": 1,
+        "SuccessfulShot->save": 1
+      }
+    }
+  },
+  "M02": {
+    "attrition": {
+      "alert_status": {
+        "provider_linked": 22,
+        "rearm": 236,
+        "unmatched": 116
+      },
+      "all": {
+        "legacy": {
+          "missing_calculated_frame": 2,
+          "no_attacking_last_contact": 4,
+          "no_reachable_opponent": 3,
+          "not_free_three_frames": 9,
+          "not_inside_at_origin_and_cutoff": 7,
+          "not_low_ball": 1
+        },
+        "outcome": {
+          "BlockedShot": 8,
+          "OtherShot": 1,
+          "SavedShot": 5,
+          "ShotWide": 11,
+          "SuccessfulShot": 1
+        },
+        "outside": {
+          "eligible_with_future": 1,
+          "missing_calculated_frame": 2,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 22
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 2,
+          "no_goalward_strike_impulse": 1,
+          "retained": 22
+        }
+      },
+      "legacy_inside_covered": 5,
+      "legacy_inside_raw": {
+        "eligible": 5,
+        "no_reachable_opponent": 4
+      },
+      "legacy_keeper_and_goal_proxies": {
+        "no_reachable_opponent|goal|SuccessfulShot|retained": 1,
+        "no_reachable_opponent|keeper|SavedShot|retained": 1
+      },
+      "legacy_x_new": {
+        "missing_calculated_frame -> missing_calculated_frame": 2,
+        "no_attacking_last_contact -> retained": 4,
+        "no_reachable_opponent -> retained": 3,
+        "not_free_three_frames -> retained": 9,
+        "not_inside_at_origin_and_cutoff -> line_outside_engagement_corridor": 1,
+        "not_inside_at_origin_and_cutoff -> retained": 6,
+        "not_low_ball -> no_goalward_strike_impulse": 1
+      },
+      "linked_outcomes": {
+        "BlockedShot": 7,
+        "SavedShot": 4,
+        "ShotWide": 10,
+        "SuccessfulShot": 1
+      },
+      "minutes_live": 54.306666666666665,
+      "n": 26,
+      "on_target": {
+        "legacy": {
+          "missing_calculated_frame": 1,
+          "no_attacking_last_contact": 2,
+          "no_reachable_opponent": 2,
+          "not_inside_at_origin_and_cutoff": 1
+        },
+        "outcome": {
+          "SavedShot": 5,
+          "SuccessfulShot": 1
+        },
+        "outside": {
+          "missing_calculated_frame": 1,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 4
+        },
+        "reason": {
+          "missing_calculated_frame": 1,
+          "retained": 5
+        }
+      },
+      "onset_offset_frames_q0_q50_q100": [
+        -4.0,
+        -2.0,
+        0.0
+      ],
+      "provider_inside": {
+        "legacy": {
+          "missing_calculated_frame": 2,
+          "no_reachable_opponent": 3,
+          "not_free_three_frames": 8,
+          "not_low_ball": 1
+        },
+        "outcome": {
+          "BlockedShot": 6,
+          "OtherShot": 1,
+          "SavedShot": 2,
+          "ShotWide": 4,
+          "SuccessfulShot": 1
+        },
+        "outside": {
+          "missing_calculated_frame": 2,
+          "outside_release_not_detected": 12
+        },
+        "reason": {
+          "missing_calculated_frame": 2,
+          "no_goalward_strike_impulse": 1,
+          "retained": 11
+        }
+      }
+    },
+    "diagnostics": {
+      "base": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 1,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 3,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "drag_low": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          60.0
+        ],
+        "correct": 1,
+        "gain_count": 1,
+        "gain_per_100": 20.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 1,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 2,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 1,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "half_step": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 1,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 3,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "latency_high": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 1,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 3,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "off_target": 1,
+            "save": 2,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "reach_low": {
+        "best_simple_adverse": 2,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 5,
+        "oracle_adverse": 2,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 2,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      }
+    },
+    "unresolved_nonadverse": {
+      "best_simple_adverse": 0,
+      "blocks": 5,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "correct": 1,
+      "gain_count": 0,
+      "gain_per_100": 0.0,
+      "mixed_actions": 1,
+      "n": 5,
+      "oracle_adverse": 0,
+      "policies": {
+        "hold": {
+          "goal": 1,
+          "off_target": 1,
+          "save": 1,
+          "unresolved": 2
+        },
+        "shot_line": {
+          "off_target": 1,
+          "save": 3,
+          "unresolved": 1
+        },
+        "time_to_ball": {
+          "goal": 1,
+          "off_target": 1,
+          "save": 1,
+          "unresolved": 2
+        }
+      },
+      "replay_confusion": {
+        "SavedShot->goal": 1,
+        "SavedShot->save": 1,
+        "SavedShot->unresolved": 2,
+        "SuccessfulShot->off_target": 1
+      }
+    }
+  },
+  "M03": {
+    "attrition": {
+      "alert_status": {
+        "provider_linked": 19,
+        "rearm": 219,
+        "unmatched": 110
+      },
+      "all": {
+        "legacy": {
+          "missing_calculated_frame": 1,
+          "no_attacking_last_contact": 2,
+          "no_reachable_opponent": 3,
+          "not_free_three_frames": 4,
+          "not_inside_at_origin_and_cutoff": 7,
+          "not_low_ball": 4,
+          "suppressed_by_rearm": 1
+        },
+        "outcome": {
+          "BlockedShot": 3,
+          "OtherShot": 1,
+          "SavedShot": 3,
+          "ShotWide": 11,
+          "SuccessfulShot": 4
+        },
+        "outside": {
+          "eligible_with_future": 1,
+          "missing_calculated_frame": 1,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 19
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 1,
+          "retained": 19,
+          "suppressed_by_rearm": 1
+        }
+      },
+      "legacy_inside_covered": 4,
+      "legacy_inside_raw": {
+        "eligible": 4,
+        "no_reachable_opponent": 8
+      },
+      "legacy_keeper_and_goal_proxies": {
+        "no_reachable_opponent|keeper|SuccessfulShot|retained": 1
+      },
+      "legacy_x_new": {
+        "missing_calculated_frame -> missing_calculated_frame": 1,
+        "no_attacking_last_contact -> retained": 2,
+        "no_reachable_opponent -> retained": 3,
+        "not_free_three_frames -> retained": 3,
+        "not_free_three_frames -> suppressed_by_rearm": 1,
+        "not_inside_at_origin_and_cutoff -> line_outside_engagement_corridor": 1,
+        "not_inside_at_origin_and_cutoff -> retained": 6,
+        "not_low_ball -> retained": 4,
+        "suppressed_by_rearm -> retained": 1
+      },
+      "linked_outcomes": {
+        "BlockedShot": 2,
+        "SavedShot": 3,
+        "ShotWide": 10,
+        "SuccessfulShot": 4
+      },
+      "minutes_live": 50.85733333333334,
+      "n": 22,
+      "on_target": {
+        "legacy": {
+          "no_reachable_opponent": 1,
+          "not_free_three_frames": 2,
+          "not_inside_at_origin_and_cutoff": 1,
+          "not_low_ball": 2,
+          "suppressed_by_rearm": 1
+        },
+        "outcome": {
+          "SavedShot": 3,
+          "SuccessfulShot": 4
+        },
+        "outside": {
+          "outside_release_not_detected": 7
+        },
+        "reason": {
+          "retained": 7
+        }
+      },
+      "onset_offset_frames_q0_q50_q100": [
+        -5.0,
+        -2.0,
+        2.0
+      ],
+      "provider_inside": {
+        "legacy": {
+          "missing_calculated_frame": 1,
+          "no_attacking_last_contact": 1,
+          "no_reachable_opponent": 3,
+          "not_free_three_frames": 4,
+          "not_low_ball": 4,
+          "suppressed_by_rearm": 1
+        },
+        "outcome": {
+          "BlockedShot": 1,
+          "OtherShot": 1,
+          "SavedShot": 2,
+          "ShotWide": 6,
+          "SuccessfulShot": 4
+        },
+        "outside": {
+          "missing_calculated_frame": 1,
+          "outside_release_not_detected": 13
+        },
+        "reason": {
+          "missing_calculated_frame": 1,
+          "retained": 12,
+          "suppressed_by_rearm": 1
+        }
+      }
+    },
+    "diagnostics": {
+      "base": {
+        "best_simple_adverse": 0,
+        "blocks": 7,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 7,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "off_target": 2,
+            "save": 5
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 5
+          },
+          "time_to_ball": {
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 1,
+          "SuccessfulShot->save": 4
+        }
+      },
+      "drag_low": {
+        "best_simple_adverse": 0,
+        "blocks": 7,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 7,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 5
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 1,
+          "SuccessfulShot->save": 4
+        }
+      },
+      "half_step": {
+        "best_simple_adverse": 0,
+        "blocks": 7,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 7,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "off_target": 2,
+            "save": 5
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 5
+          },
+          "time_to_ball": {
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 1,
+          "SuccessfulShot->save": 4
+        }
+      },
+      "latency_high": {
+        "best_simple_adverse": 0,
+        "blocks": 7,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 7,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 5
+          },
+          "time_to_ball": {
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 1,
+          "SuccessfulShot->save": 4
+        }
+      },
+      "reach_low": {
+        "best_simple_adverse": 0,
+        "blocks": 7,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 4,
+        "n": 7,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 5
+          },
+          "time_to_ball": {
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 1,
+          "SuccessfulShot->save": 4
+        }
+      }
+    },
+    "unresolved_nonadverse": {
+      "best_simple_adverse": 0,
+      "blocks": 7,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "correct": 1,
+      "gain_count": 0,
+      "gain_per_100": 0.0,
+      "mixed_actions": 0,
+      "n": 7,
+      "oracle_adverse": 0,
+      "policies": {
+        "hold": {
+          "off_target": 2,
+          "save": 5
+        },
+        "shot_line": {
+          "off_target": 2,
+          "save": 5
+        },
+        "time_to_ball": {
+          "off_target": 2,
+          "save": 4,
+          "unresolved": 1
+        }
+      },
+      "replay_confusion": {
+        "SavedShot->off_target": 2,
+        "SavedShot->save": 1,
+        "SuccessfulShot->save": 4
+      }
+    }
+  },
+  "M05": {
+    "attrition": {
+      "alert_status": {
+        "provider_linked": 23,
+        "rearm": 260,
+        "unmatched": 111
+      },
+      "all": {
+        "legacy": {
+          "missing_calculated_frame": 1,
+          "no_attacking_last_contact": 4,
+          "no_reachable_opponent": 2,
+          "not_free_three_frames": 7,
+          "not_goalward_or_speed": 1,
+          "not_inside_at_origin_and_cutoff": 8,
+          "not_low_ball": 4
+        },
+        "outcome": {
+          "BlockedShot": 5,
+          "SavedShot": 8,
+          "ShotWide": 10,
+          "ShotWoodWork": 1,
+          "SuccessfulShot": 3
+        },
+        "outside": {
+          "eligible_with_future": 2,
+          "missing_calculated_frame": 1,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 23
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 1,
+          "no_goalward_strike_impulse": 2,
+          "retained": 23
+        }
+      },
+      "legacy_inside_covered": 6,
+      "legacy_inside_raw": {
+        "eligible": 6,
+        "no_reachable_opponent": 4
+      },
+      "legacy_keeper_and_goal_proxies": {
+        "no_reachable_opponent|goal|SuccessfulShot|retained": 1,
+        "no_reachable_opponent|keeper|unlinked|unlinked": 1
+      },
+      "legacy_x_new": {
+        "missing_calculated_frame -> missing_calculated_frame": 1,
+        "no_attacking_last_contact -> retained": 4,
+        "no_reachable_opponent -> retained": 2,
+        "not_free_three_frames -> line_outside_engagement_corridor": 1,
+        "not_free_three_frames -> retained": 6,
+        "not_goalward_or_speed -> no_goalward_strike_impulse": 1,
+        "not_inside_at_origin_and_cutoff -> no_goalward_strike_impulse": 1,
+        "not_inside_at_origin_and_cutoff -> retained": 7,
+        "not_low_ball -> retained": 4
+      },
+      "linked_outcomes": {
+        "BlockedShot": 4,
+        "SavedShot": 7,
+        "ShotWide": 9,
+        "ShotWoodWork": 1,
+        "SuccessfulShot": 2
+      },
+      "minutes_live": 56.87733333333333,
+      "n": 27,
+      "on_target": {
+        "legacy": {
+          "missing_calculated_frame": 1,
+          "no_attacking_last_contact": 3,
+          "no_reachable_opponent": 1,
+          "not_free_three_frames": 3,
+          "not_inside_at_origin_and_cutoff": 1,
+          "not_low_ball": 2
+        },
+        "outcome": {
+          "SavedShot": 8,
+          "SuccessfulShot": 3
+        },
+        "outside": {
+          "missing_calculated_frame": 1,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 9
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 1,
+          "retained": 9
+        }
+      },
+      "onset_offset_frames_q0_q50_q100": [
+        -12.0,
+        -2.0,
+        0.0
+      ],
+      "provider_inside": {
+        "legacy": {
+          "missing_calculated_frame": 1,
+          "no_attacking_last_contact": 2,
+          "not_free_three_frames": 7,
+          "not_goalward_or_speed": 1,
+          "not_low_ball": 4
+        },
+        "outcome": {
+          "BlockedShot": 2,
+          "SavedShot": 6,
+          "ShotWide": 4,
+          "ShotWoodWork": 1,
+          "SuccessfulShot": 2
+        },
+        "outside": {
+          "missing_calculated_frame": 1,
+          "outside_release_not_detected": 14
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 1,
+          "no_goalward_strike_impulse": 1,
+          "retained": 12
+        }
+      }
+    },
+    "diagnostics": {
+      "base": {
+        "best_simple_adverse": 3,
+        "blocks": 8,
+        "ci95": [
+          0.0,
+          37.5
+        ],
+        "correct": 3,
+        "gain_count": 1,
+        "gain_per_100": 11.11111111111111,
+        "mixed_actions": 4,
+        "n": 9,
+        "oracle_adverse": 2,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 2,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      },
+      "drag_low": {
+        "best_simple_adverse": 2,
+        "blocks": 8,
+        "ci95": [
+          0.0,
+          37.5
+        ],
+        "correct": 4,
+        "gain_count": 1,
+        "gain_per_100": 11.11111111111111,
+        "mixed_actions": 2,
+        "n": 9,
+        "oracle_adverse": 1,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 4,
+            "save": 3,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "goal": 2,
+            "off_target": 4,
+            "save": 3
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 4,
+            "save": 3,
+            "unresolved": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->off_target": 3,
+          "SavedShot->save": 3,
+          "SavedShot->unresolved": 1,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "half_step": {
+        "best_simple_adverse": 3,
+        "blocks": 8,
+        "ci95": [
+          0.0,
+          37.5
+        ],
+        "correct": 3,
+        "gain_count": 1,
+        "gain_per_100": 11.11111111111111,
+        "mixed_actions": 4,
+        "n": 9,
+        "oracle_adverse": 2,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 2,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      },
+      "latency_high": {
+        "best_simple_adverse": 3,
+        "blocks": 8,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 3,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 9,
+        "oracle_adverse": 3,
+        "policies": {
+          "hold": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 3,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 3,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 2,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      },
+      "reach_low": {
+        "best_simple_adverse": 3,
+        "blocks": 8,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 3,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 3,
+        "n": 9,
+        "oracle_adverse": 3,
+        "policies": {
+          "hold": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 3,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 4,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 2,
+            "off_target": 2,
+            "save": 3,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 2,
+          "SavedShot->save": 2,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->goal": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      }
+    },
+    "unresolved_nonadverse": {
+      "best_simple_adverse": 1,
+      "blocks": 8,
+      "ci95": [
+        0.0,
+        37.5
+      ],
+      "correct": 3,
+      "gain_count": 1,
+      "gain_per_100": 11.11111111111111,
+      "mixed_actions": 3,
+      "n": 9,
+      "oracle_adverse": 0,
+      "policies": {
+        "hold": {
+          "goal": 1,
+          "off_target": 2,
+          "save": 4,
+          "unresolved": 2
+        },
+        "shot_line": {
+          "goal": 1,
+          "off_target": 2,
+          "save": 4,
+          "unresolved": 2
+        },
+        "time_to_ball": {
+          "goal": 1,
+          "off_target": 2,
+          "save": 4,
+          "unresolved": 2
+        }
+      },
+      "replay_confusion": {
+        "SavedShot->goal": 1,
+        "SavedShot->off_target": 2,
+        "SavedShot->save": 2,
+        "SavedShot->unresolved": 2,
+        "SuccessfulShot->goal": 1,
+        "SuccessfulShot->unresolved": 1
+      }
+    }
+  },
+  "M07": {
+    "attrition": {
+      "alert_status": {
+        "provider_linked": 12,
+        "rearm": 363,
+        "unmatched": 193
+      },
+      "all": {
+        "legacy": {
+          "missing_calculated_frame": 3,
+          "no_attacking_last_contact": 2,
+          "no_reachable_opponent": 5,
+          "not_free_three_frames": 6,
+          "not_inside_at_origin_and_cutoff": 2,
+          "not_low_ball": 3
+        },
+        "outcome": {
+          "BlockedShot": 4,
+          "SavedShot": 4,
+          "ShotWide": 9,
+          "ShotWoodWork": 1,
+          "SuccessfulShot": 3
+        },
+        "outside": {
+          "missing_calculated_frame": 3,
+          "outside_release_not_detected": 18
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 2,
+          "missing_calculated_frame": 3,
+          "no_goalward_strike_impulse": 3,
+          "retained": 12,
+          "suppressed_by_rearm": 1
+        }
+      },
+      "legacy_inside_covered": 1,
+      "legacy_inside_raw": {
+        "eligible": 1,
+        "no_reachable_opponent": 8
+      },
+      "legacy_keeper_and_goal_proxies": {},
+      "legacy_x_new": {
+        "missing_calculated_frame -> missing_calculated_frame": 3,
+        "no_attacking_last_contact -> retained": 2,
+        "no_reachable_opponent -> line_outside_engagement_corridor": 1,
+        "no_reachable_opponent -> retained": 4,
+        "not_free_three_frames -> no_goalward_strike_impulse": 2,
+        "not_free_three_frames -> retained": 3,
+        "not_free_three_frames -> suppressed_by_rearm": 1,
+        "not_inside_at_origin_and_cutoff -> line_outside_engagement_corridor": 1,
+        "not_inside_at_origin_and_cutoff -> retained": 1,
+        "not_low_ball -> no_goalward_strike_impulse": 1,
+        "not_low_ball -> retained": 2
+      },
+      "linked_outcomes": {
+        "BlockedShot": 1,
+        "SavedShot": 1,
+        "ShotWide": 7,
+        "ShotWoodWork": 1,
+        "SuccessfulShot": 2
+      },
+      "minutes_live": 56.91266666666667,
+      "n": 21,
+      "on_target": {
+        "legacy": {
+          "missing_calculated_frame": 2,
+          "no_attacking_last_contact": 1,
+          "no_reachable_opponent": 1,
+          "not_free_three_frames": 3
+        },
+        "outcome": {
+          "SavedShot": 4,
+          "SuccessfulShot": 3
+        },
+        "outside": {
+          "missing_calculated_frame": 2,
+          "outside_release_not_detected": 5
+        },
+        "reason": {
+          "missing_calculated_frame": 2,
+          "no_goalward_strike_impulse": 2,
+          "retained": 3
+        }
+      },
+      "onset_offset_frames_q0_q50_q100": [
+        -2.0,
+        -1.0,
+        0.0
+      ],
+      "provider_inside": {
+        "legacy": {
+          "missing_calculated_frame": 3,
+          "no_attacking_last_contact": 1,
+          "no_reachable_opponent": 5,
+          "not_free_three_frames": 6,
+          "not_low_ball": 3
+        },
+        "outcome": {
+          "BlockedShot": 3,
+          "SavedShot": 4,
+          "ShotWide": 8,
+          "ShotWoodWork": 1,
+          "SuccessfulShot": 2
+        },
+        "outside": {
+          "missing_calculated_frame": 3,
+          "outside_release_not_detected": 15
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 3,
+          "no_goalward_strike_impulse": 3,
+          "retained": 10,
+          "suppressed_by_rearm": 1
+        }
+      }
+    },
+    "diagnostics": {
+      "base": {
+        "best_simple_adverse": 0,
+        "blocks": 3,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 3,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->save": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      },
+      "drag_low": {
+        "best_simple_adverse": 0,
+        "blocks": 3,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 3,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 2
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 1
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->save": 1,
+          "SuccessfulShot->off_target": 2
+        }
+      },
+      "half_step": {
+        "best_simple_adverse": 0,
+        "blocks": 3,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 3,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->save": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      },
+      "latency_high": {
+        "best_simple_adverse": 0,
+        "blocks": 3,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 3,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->save": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      },
+      "reach_low": {
+        "best_simple_adverse": 0,
+        "blocks": 3,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 0,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 3,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "unresolved": 1
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SuccessfulShot->off_target": 1,
+          "SuccessfulShot->unresolved": 1
+        }
+      }
+    },
+    "unresolved_nonadverse": {
+      "best_simple_adverse": 0,
+      "blocks": 3,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "correct": 1,
+      "gain_count": 0,
+      "gain_per_100": 0.0,
+      "mixed_actions": 1,
+      "n": 3,
+      "oracle_adverse": 0,
+      "policies": {
+        "hold": {
+          "goal": 1,
+          "off_target": 1,
+          "unresolved": 1
+        },
+        "shot_line": {
+          "off_target": 1,
+          "save": 2
+        },
+        "time_to_ball": {
+          "goal": 1,
+          "off_target": 1,
+          "save": 1
+        }
+      },
+      "replay_confusion": {
+        "SavedShot->save": 1,
+        "SuccessfulShot->off_target": 1,
+        "SuccessfulShot->unresolved": 1
+      }
+    }
+  },
+  "comparator": {
+    "adverse": {
+      "hold": 11,
+      "shot_line": 6,
+      "time_to_ball": 8
+    },
+    "fit_sha256": {
+      "M01": "ed14e08e81f4311c4320d3bd11d5778d01bf3e213f314166f2a625407b8332af",
+      "M03": "abc1aef31223caba2c7c266b515161da37ff1d6081777fe415b55015e80bb768",
+      "M05": "3e14fa762e908780d95809d6f4087cdbdda5023ba5f781a0131055fa40a1e90b",
+      "M07": "51afc9f1ca7ff319e101ff933df4f9285cf9812e6af567ce113bba5ed6fdc306"
+    },
+    "n": 28,
+    "protocol_sha256": "f9dc271a092b6d48d32272beb07bc33f431659845faa9d92177661e987d5c063",
+    "selected": "shot_line"
+  },
+  "development": {
+    "attrition": {
+      "alert_status": {
+        "provider_linked": 22,
+        "rearm": 236,
+        "unmatched": 116
+      },
+      "all": {
+        "legacy": {
+          "missing_calculated_frame": 2,
+          "no_attacking_last_contact": 4,
+          "no_reachable_opponent": 3,
+          "not_free_three_frames": 9,
+          "not_inside_at_origin_and_cutoff": 7,
+          "not_low_ball": 1
+        },
+        "outcome": {
+          "BlockedShot": 8,
+          "OtherShot": 1,
+          "SavedShot": 5,
+          "ShotWide": 11,
+          "SuccessfulShot": 1
+        },
+        "outside": {
+          "eligible_with_future": 1,
+          "missing_calculated_frame": 2,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 22
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 2,
+          "no_goalward_strike_impulse": 1,
+          "retained": 22
+        }
+      },
+      "legacy_inside_covered": 5,
+      "legacy_inside_raw": {
+        "eligible": 5,
+        "no_reachable_opponent": 4
+      },
+      "legacy_keeper_and_goal_proxies": {
+        "no_reachable_opponent|goal|SuccessfulShot|retained": 1,
+        "no_reachable_opponent|keeper|SavedShot|retained": 1
+      },
+      "legacy_x_new": {
+        "missing_calculated_frame -> missing_calculated_frame": 2,
+        "no_attacking_last_contact -> retained": 4,
+        "no_reachable_opponent -> retained": 3,
+        "not_free_three_frames -> retained": 9,
+        "not_inside_at_origin_and_cutoff -> line_outside_engagement_corridor": 1,
+        "not_inside_at_origin_and_cutoff -> retained": 6,
+        "not_low_ball -> no_goalward_strike_impulse": 1
+      },
+      "linked_outcomes": {
+        "BlockedShot": 7,
+        "SavedShot": 4,
+        "ShotWide": 10,
+        "SuccessfulShot": 1
+      },
+      "minutes_live": 54.306666666666665,
+      "n": 26,
+      "on_target": {
+        "legacy": {
+          "missing_calculated_frame": 1,
+          "no_attacking_last_contact": 2,
+          "no_reachable_opponent": 2,
+          "not_inside_at_origin_and_cutoff": 1
+        },
+        "outcome": {
+          "SavedShot": 5,
+          "SuccessfulShot": 1
+        },
+        "outside": {
+          "missing_calculated_frame": 1,
+          "no_reachable_opponent": 1,
+          "outside_release_not_detected": 4
+        },
+        "reason": {
+          "missing_calculated_frame": 1,
+          "retained": 5
+        }
+      },
+      "onset_offset_frames_q0_q50_q100": [
+        -4.0,
+        -2.0,
+        0.0
+      ],
+      "provider_inside": {
+        "legacy": {
+          "missing_calculated_frame": 2,
+          "no_reachable_opponent": 3,
+          "not_free_three_frames": 8,
+          "not_low_ball": 1
+        },
+        "outcome": {
+          "BlockedShot": 6,
+          "OtherShot": 1,
+          "SavedShot": 2,
+          "ShotWide": 4,
+          "SuccessfulShot": 1
+        },
+        "outside": {
+          "missing_calculated_frame": 2,
+          "outside_release_not_detected": 12
+        },
+        "reason": {
+          "missing_calculated_frame": 2,
+          "no_goalward_strike_impulse": 1,
+          "retained": 11
+        }
+      }
+    },
+    "diagnostics": {
+      "base": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 1,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 3,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "drag_low": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          60.0
+        ],
+        "correct": 1,
+        "gain_count": 1,
+        "gain_per_100": 20.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 0,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 1,
+            "unresolved": 1
+          },
+          "shot_line": {
+            "off_target": 2,
+            "save": 2,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 2,
+            "save": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->off_target": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 1,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "half_step": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 1,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 3,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "latency_high": {
+        "best_simple_adverse": 1,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 2,
+        "n": 5,
+        "oracle_adverse": 1,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 3,
+            "unresolved": 1
+          },
+          "time_to_ball": {
+            "off_target": 1,
+            "save": 2,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      },
+      "reach_low": {
+        "best_simple_adverse": 2,
+        "blocks": 5,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 1,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 1,
+        "n": 5,
+        "oracle_adverse": 2,
+        "policies": {
+          "hold": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          },
+          "shot_line": {
+            "off_target": 1,
+            "save": 2,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 1,
+            "off_target": 1,
+            "save": 1,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 1,
+          "SavedShot->save": 1,
+          "SavedShot->unresolved": 2,
+          "SuccessfulShot->off_target": 1
+        }
+      }
+    },
+    "unresolved_nonadverse": {
+      "best_simple_adverse": 0,
+      "blocks": 5,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "correct": 1,
+      "gain_count": 0,
+      "gain_per_100": 0.0,
+      "mixed_actions": 1,
+      "n": 5,
+      "oracle_adverse": 0,
+      "policies": {
+        "hold": {
+          "goal": 1,
+          "off_target": 1,
+          "save": 1,
+          "unresolved": 2
+        },
+        "shot_line": {
+          "off_target": 1,
+          "save": 3,
+          "unresolved": 1
+        },
+        "time_to_ball": {
+          "goal": 1,
+          "off_target": 1,
+          "save": 1,
+          "unresolved": 2
+        }
+      },
+      "replay_confusion": {
+        "SavedShot->goal": 1,
+        "SavedShot->save": 1,
+        "SavedShot->unresolved": 2,
+        "SuccessfulShot->off_target": 1
+      }
+    }
+  },
+  "fit": {
+    "attrition": {
+      "alert_status": {
+        "provider_linked": 71,
+        "rearm": 1067,
+        "unmatched": 512
+      },
+      "all": {
+        "legacy": {
+          "missing_calculated_frame": 10,
+          "no_attacking_last_contact": 11,
+          "no_reachable_opponent": 12,
+          "not_free_three_frames": 25,
+          "not_goalward_or_speed": 1,
+          "not_inside_at_origin_and_cutoff": 24,
+          "not_low_ball": 12,
+          "suppressed_by_rearm": 2
+        },
+        "outcome": {
+          "BlockedShot": 18,
+          "OtherShot": 3,
+          "SavedShot": 22,
+          "ShotWide": 38,
+          "ShotWoodWork": 2,
+          "SuccessfulShot": 14
+        },
+        "outside": {
+          "eligible_with_future": 6,
+          "missing_calculated_frame": 10,
+          "no_reachable_opponent": 3,
+          "outside_release_not_detected": 78
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 6,
+          "missing_calculated_frame": 10,
+          "no_goalward_strike_impulse": 8,
+          "retained": 71,
+          "suppressed_by_rearm": 2
+        }
+      },
+      "legacy_inside_covered": 13,
+      "legacy_inside_raw": {
+        "eligible": 14,
+        "no_reachable_opponent": 29
+      },
+      "legacy_keeper_and_goal_proxies": {
+        "no_reachable_opponent|goal|SuccessfulShot|retained": 3,
+        "no_reachable_opponent|keeper|SuccessfulShot|retained": 1,
+        "no_reachable_opponent|keeper|unlinked|unlinked": 3
+      },
+      "legacy_x_new": {
+        "missing_calculated_frame -> missing_calculated_frame": 10,
+        "no_attacking_last_contact -> retained": 11,
+        "no_reachable_opponent -> line_outside_engagement_corridor": 1,
+        "no_reachable_opponent -> retained": 11,
+        "not_free_three_frames -> line_outside_engagement_corridor": 1,
+        "not_free_three_frames -> no_goalward_strike_impulse": 4,
+        "not_free_three_frames -> retained": 18,
+        "not_free_three_frames -> suppressed_by_rearm": 2,
+        "not_goalward_or_speed -> no_goalward_strike_impulse": 1,
+        "not_inside_at_origin_and_cutoff -> line_outside_engagement_corridor": 4,
+        "not_inside_at_origin_and_cutoff -> no_goalward_strike_impulse": 2,
+        "not_inside_at_origin_and_cutoff -> retained": 18,
+        "not_low_ball -> no_goalward_strike_impulse": 1,
+        "not_low_ball -> retained": 11,
+        "suppressed_by_rearm -> retained": 2
+      },
+      "linked_outcomes": {
+        "BlockedShot": 8,
+        "OtherShot": 1,
+        "SavedShot": 17,
+        "ShotWide": 32,
+        "ShotWoodWork": 2,
+        "SuccessfulShot": 11
+      },
+      "minutes_live": 212.61066666666667,
+      "n": 97,
+      "on_target": {
+        "legacy": {
+          "missing_calculated_frame": 5,
+          "no_attacking_last_contact": 7,
+          "no_reachable_opponent": 5,
+          "not_free_three_frames": 10,
+          "not_inside_at_origin_and_cutoff": 3,
+          "not_low_ball": 4,
+          "suppressed_by_rearm": 2
+        },
+        "outcome": {
+          "SavedShot": 22,
+          "SuccessfulShot": 14
+        },
+        "outside": {
+          "eligible_with_future": 1,
+          "missing_calculated_frame": 5,
+          "no_reachable_opponent": 2,
+          "outside_release_not_detected": 28
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 1,
+          "missing_calculated_frame": 5,
+          "no_goalward_strike_impulse": 2,
+          "retained": 28
+        }
+      },
+      "onset_offset_frames_q0_q50_q100": [
+        -12.0,
+        -2.0,
+        2.0
+      ],
+      "provider_inside": {
+        "legacy": {
+          "missing_calculated_frame": 10,
+          "no_attacking_last_contact": 4,
+          "no_reachable_opponent": 10,
+          "not_free_three_frames": 25,
+          "not_goalward_or_speed": 1,
+          "not_low_ball": 12,
+          "suppressed_by_rearm": 2
+        },
+        "outcome": {
+          "BlockedShot": 9,
+          "OtherShot": 3,
+          "SavedShot": 15,
+          "ShotWide": 23,
+          "ShotWoodWork": 2,
+          "SuccessfulShot": 12
+        },
+        "outside": {
+          "missing_calculated_frame": 10,
+          "outside_release_not_detected": 54
+        },
+        "reason": {
+          "line_outside_engagement_corridor": 2,
+          "missing_calculated_frame": 10,
+          "no_goalward_strike_impulse": 6,
+          "retained": 44,
+          "suppressed_by_rearm": 2
+        }
+      }
+    },
+    "diagnostics": {
+      "base": {
+        "best_simple_adverse": 6,
+        "blocks": 27,
+        "ci95": [
+          0.0,
+          11.11111111111111
+        ],
+        "correct": 6,
+        "gain_count": 1,
+        "gain_per_100": 3.5714285714285716,
+        "mixed_actions": 10,
+        "n": 28,
+        "oracle_adverse": 5,
+        "policies": {
+          "hold": {
+            "goal": 4,
+            "off_target": 7,
+            "save": 10,
+            "unresolved": 7
+          },
+          "shot_line": {
+            "goal": 2,
+            "off_target": 7,
+            "save": 15,
+            "unresolved": 4
+          },
+          "time_to_ball": {
+            "goal": 3,
+            "off_target": 7,
+            "save": 13,
+            "unresolved": 5
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 2,
+          "SavedShot->off_target": 5,
+          "SavedShot->save": 4,
+          "SavedShot->unresolved": 6,
+          "SuccessfulShot->goal": 2,
+          "SuccessfulShot->off_target": 2,
+          "SuccessfulShot->save": 5,
+          "SuccessfulShot->unresolved": 2
+        }
+      },
+      "drag_low": {
+        "best_simple_adverse": 5,
+        "blocks": 27,
+        "ci95": [
+          0.0,
+          18.51851851851852
+        ],
+        "correct": 7,
+        "gain_count": 2,
+        "gain_per_100": 7.142857142857143,
+        "mixed_actions": 7,
+        "n": 28,
+        "oracle_adverse": 3,
+        "policies": {
+          "hold": {
+            "goal": 6,
+            "off_target": 11,
+            "save": 8,
+            "unresolved": 3
+          },
+          "shot_line": {
+            "goal": 3,
+            "off_target": 10,
+            "save": 13,
+            "unresolved": 2
+          },
+          "time_to_ball": {
+            "goal": 6,
+            "off_target": 11,
+            "save": 9,
+            "unresolved": 2
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 2,
+          "SavedShot->off_target": 7,
+          "SavedShot->save": 5,
+          "SavedShot->unresolved": 3,
+          "SuccessfulShot->goal": 2,
+          "SuccessfulShot->off_target": 4,
+          "SuccessfulShot->save": 5
+        }
+      },
+      "half_step": {
+        "best_simple_adverse": 6,
+        "blocks": 27,
+        "ci95": [
+          0.0,
+          11.11111111111111
+        ],
+        "correct": 6,
+        "gain_count": 1,
+        "gain_per_100": 3.5714285714285716,
+        "mixed_actions": 10,
+        "n": 28,
+        "oracle_adverse": 5,
+        "policies": {
+          "hold": {
+            "goal": 4,
+            "off_target": 7,
+            "save": 10,
+            "unresolved": 7
+          },
+          "shot_line": {
+            "goal": 2,
+            "off_target": 7,
+            "save": 15,
+            "unresolved": 4
+          },
+          "time_to_ball": {
+            "goal": 3,
+            "off_target": 7,
+            "save": 13,
+            "unresolved": 5
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 2,
+          "SavedShot->off_target": 5,
+          "SavedShot->save": 4,
+          "SavedShot->unresolved": 6,
+          "SuccessfulShot->goal": 2,
+          "SuccessfulShot->off_target": 2,
+          "SuccessfulShot->save": 5,
+          "SuccessfulShot->unresolved": 2
+        }
+      },
+      "latency_high": {
+        "best_simple_adverse": 6,
+        "blocks": 27,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 6,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 7,
+        "n": 28,
+        "oracle_adverse": 6,
+        "policies": {
+          "hold": {
+            "goal": 5,
+            "off_target": 7,
+            "save": 8,
+            "unresolved": 8
+          },
+          "shot_line": {
+            "goal": 2,
+            "off_target": 7,
+            "save": 15,
+            "unresolved": 4
+          },
+          "time_to_ball": {
+            "goal": 4,
+            "off_target": 7,
+            "save": 11,
+            "unresolved": 6
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 2,
+          "SavedShot->off_target": 5,
+          "SavedShot->save": 4,
+          "SavedShot->unresolved": 6,
+          "SuccessfulShot->goal": 2,
+          "SuccessfulShot->off_target": 2,
+          "SuccessfulShot->save": 5,
+          "SuccessfulShot->unresolved": 2
+        }
+      },
+      "reach_low": {
+        "best_simple_adverse": 6,
+        "blocks": 27,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "correct": 5,
+        "gain_count": 0,
+        "gain_per_100": 0.0,
+        "mixed_actions": 12,
+        "n": 28,
+        "oracle_adverse": 6,
+        "policies": {
+          "hold": {
+            "goal": 5,
+            "off_target": 7,
+            "save": 8,
+            "unresolved": 8
+          },
+          "shot_line": {
+            "goal": 2,
+            "off_target": 7,
+            "save": 15,
+            "unresolved": 4
+          },
+          "time_to_ball": {
+            "goal": 5,
+            "off_target": 7,
+            "save": 8,
+            "unresolved": 8
+          }
+        },
+        "replay_confusion": {
+          "SavedShot->goal": 3,
+          "SavedShot->off_target": 5,
+          "SavedShot->save": 3,
+          "SavedShot->unresolved": 6,
+          "SuccessfulShot->goal": 2,
+          "SuccessfulShot->off_target": 2,
+          "SuccessfulShot->save": 5,
+          "SuccessfulShot->unresolved": 2
+        }
+      }
+    },
+    "unresolved_nonadverse": {
+      "best_simple_adverse": 2,
+      "blocks": 27,
+      "ci95": [
+        0.0,
+        11.11111111111111
+      ],
+      "correct": 6,
+      "gain_count": 1,
+      "gain_per_100": 3.5714285714285716,
+      "mixed_actions": 5,
+      "n": 28,
+      "oracle_adverse": 1,
+      "policies": {
+        "hold": {
+          "goal": 4,
+          "off_target": 7,
+          "save": 10,
+          "unresolved": 7
+        },
+        "shot_line": {
+          "goal": 2,
+          "off_target": 7,
+          "save": 15,
+          "unresolved": 4
+        },
+        "time_to_ball": {
+          "goal": 3,
+          "off_target": 7,
+          "save": 13,
+          "unresolved": 5
+        }
+      },
+      "replay_confusion": {
+        "SavedShot->goal": 2,
+        "SavedShot->off_target": 5,
+        "SavedShot->save": 4,
+        "SavedShot->unresolved": 6,
+        "SuccessfulShot->goal": 2,
+        "SuccessfulShot->off_target": 2,
+        "SuccessfulShot->save": 5,
+        "SuccessfulShot->unresolved": 2
+      }
+    }
+  },
+  "gates": {
+    "dev_120s_blocks": 10,
+    "dev_on_target": 20,
+    "fit_on_target": 30,
+    "min_oracle_gain_per_100": 3.0,
+    "replay_correct_fraction": 0.7
+  },
+  "protocol_sha256": "f9dc271a092b6d48d32272beb07bc33f431659845faa9d92177661e987d5c063"
+}

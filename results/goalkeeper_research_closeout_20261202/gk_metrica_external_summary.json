@@ -1,0 +1,114 @@
+{
+  "study": "Frozen external replication on Metrica Sports Sample Games 1-3",
+  "source_commit": "e706dd506b360d69d9d123d5b8026e7294b13996",
+  "no_training_or_tuning": true,
+  "evaluated_matches": 3,
+  "shot_event_attrition": {
+    "total": 68,
+    "outcomes": {
+      "goal": 10,
+      "save": 20,
+      "blocked": 6,
+      "other": 32
+    },
+    "linked_shot_events": 31,
+    "exclusion_reasons": {
+      "no_causal_alert_near_contact": 35,
+      "no_shooter_ball_contact": 2
+    },
+    "provider_save_goal_labels": 30,
+    "linked_provider_save_goal_labels": 15,
+    "causal_prefix_checks_passed": 15
+  },
+  "per_match": {
+    "Sample_Game_1": {
+      "shot_events": 24,
+      "goals": 3,
+      "saves": 7,
+      "blocked": 1,
+      "other": 13,
+      "qualifying_alert_frames_including_rearm": 217,
+      "linked_shot_events": 13,
+      "no_causal_alert_near_contact": 11,
+      "no_shooter_ball_contact": 0,
+      "linked_provider_save_goal_labels": 6,
+      "factual_ground_plane_replay_agreement": "2/6",
+      "time_block_hindsight_gain_per_100_ci": [0.0, 0.0]
+    },
+    "Sample_Game_2": {
+      "shot_events": 24,
+      "goals": 5,
+      "saves": 6,
+      "blocked": 2,
+      "other": 11,
+      "qualifying_alert_frames_including_rearm": 109,
+      "linked_shot_events": 7,
+      "no_causal_alert_near_contact": 16,
+      "no_shooter_ball_contact": 1,
+      "linked_provider_save_goal_labels": 4,
+      "factual_ground_plane_replay_agreement": "2/4",
+      "time_block_hindsight_gain_per_100_ci": [0.0, 0.0]
+    },
+    "Sample_Game_3": {
+      "shot_events": 20,
+      "goals": 2,
+      "saves": 7,
+      "blocked": 3,
+      "other": 8,
+      "qualifying_alert_frames_including_rearm": 176,
+      "linked_shot_events": 11,
+      "no_causal_alert_near_contact": 8,
+      "no_shooter_ball_contact": 1,
+      "linked_provider_save_goal_labels": 5,
+      "factual_ground_plane_replay_agreement": "3/5",
+      "time_block_hindsight_gain_per_100_ci": [0.0, 0.0]
+    }
+  },
+  "factual_ground_plane_replay": {
+    "exact_event_agreement": "7/15",
+    "note": "Recorded keeper XY path and XY-only simulated ball; ball height is unavailable. Not 3D simulator validation."
+  },
+  "simulated_counterfactuals": {
+    "scenes": 15,
+    "adverse_definition": "simulated goal or unresolved play",
+    "hold": {
+      "goals": 4,
+      "saves": 6,
+      "off_target": 4,
+      "unresolved": 1,
+      "adverse": 5
+    },
+    "time_to_ball": {
+      "goals": 1,
+      "saves": 10,
+      "off_target": 4,
+      "unresolved": 0,
+      "adverse": 1
+    },
+    "shot_line": {
+      "goals": 1,
+      "saves": 10,
+      "off_target": 4,
+      "unresolved": 0,
+      "adverse": 1
+    },
+    "hindsight_best_of_seven_actions_adverse": 1,
+    "hindsight_gain_over_shot_line_per_100": 0.0,
+    "interpretation": "Descriptive ground-plane rollouts only; not validated real-world counterfactual effects."
+  },
+  "constant_velocity_ball_position_error_norm_m": {
+    "0.4s": {
+      "n": 14,
+      "mean": 3.6476370454
+    },
+    "1.0s": {
+      "n": 10,
+      "mean": 8.7056138811
+    },
+    "2.0s": {
+      "n": 7,
+      "mean": 8.2106176609
+    }
+  },
+  "conclusion": "No simulated hindsight headroom over the frozen shot-line rule among 15 linked scenes. Evidence is insufficient for learned-model training or real-world goalkeeper advice because only half of provider save/goal labels linked, ground-plane replay agreement was 7/15, and ball height is absent."
+}

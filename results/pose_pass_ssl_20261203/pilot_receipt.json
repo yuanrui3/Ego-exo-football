@@ -1,0 +1,24 @@
+{
+  "attrition": {
+    "excluded_offside_or_other_outcome": 5,
+    "retained": 907,
+    "total_pass_possessions": 912
+  },
+  "cuda_available": false,
+  "pilot_eval_metrics": {
+    "ap": 0.8416666666666666,
+    "brier": 0.055112530902783244,
+    "ece": 0.08856859707894063,
+    "n": 40,
+    "nll": 0.15880049374685581,
+    "positives": 6,
+    "prevalence": 0.15,
+    "roc_auc": 0.9705882352941176
+  },
+  "pilot_match": 1925299,
+  "pilot_ssl_updates": 6,
+  "pilot_ssl_windows": 160,
+  "pose_25hz_observations": 1538821,
+  "retained_passes_full_match": 907,
+  "torch_threads": 2
+}

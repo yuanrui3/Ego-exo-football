@@ -1,0 +1,93 @@
+{
+  "study": "3D Pose-Grounded Ego-Visibility and Self-Supervised Defender-Belief Pass Evaluation",
+  "workspace": "ego_pose_pass_ssl_20261203T051528Z",
+  "registered_utc": "2026-12-03T05:22:00Z",
+  "registration_scope_note": "Locked after metadata-only match-list inspection across matches.json and schema/coordinate verification on single fit match 1925299. Zero development or sealed-test events, tracking trajectories, or pose files were inspected before registration.",
+  "sources": {
+    "tracking_and_events": {
+      "repository": "https://github.com/SkillCorner/opendata",
+      "commit": "4340d274572876239c154c90bc507a9b3250a656",
+      "sampling_hz": 10,
+      "pitch_m": [105.0, 68.0],
+      "attribution_and_privacy": "Public open data provided by SkillCorner & PySport for research with attribution. Raw tracking, pose archives, event CSVs, model weights, and per-row predictions remain strictly local under private/ and are excluded from shareable archives."
+    },
+    "body_pose_3d": {
+      "hf_dataset": "SkillCorner/opendata-bodypose",
+      "hf_revision": "main",
+      "sampling_hz": 25,
+      "frame_alignment": "pose_frame = 2.5 * tracking_frame (exact integer match on even tracking frames; causal nearest pose_frame <= floor(2.5 * tracking_frame) within 0.08s for odd tracking frames)",
+      "files": {
+        "1925299.jsonl.zip": {
+          "size_bytes": 623408231,
+          "sha256": "0415665098d594fb5681815000f7a6312037788a3237910a9f41bb8de5c336a0",
+          "role": "fit"
+        },
+        "1996435.jsonl.zip": {
+          "size_bytes": 644327811,
+          "sha256": "64bcab2be9776172d062521d9a97e0e6f391fc9cacb331f9e42a6fe88cf8434b",
+          "role": "sealed_test"
+        }
+      }
+    }
+  },
+  "cohort_split": {
+    "fit": [1874553, 1886347, 1899585, 1925299, 1927964, 1959846],
+    "development": [1986691, 1996436, 2006229],
+    "sealed_test": [1996435, 2016236, 2017461],
+    "pose_matches": {
+      "fit": 1925299,
+      "sealed_test": 1996435
+    }
+  },
+  "causal_observer": {
+    "fov_degrees": 120.0,
+    "max_range_m": 50.0,
+    "history_seconds": 6.0,
+    "history_frames_10hz": 60,
+    "heading_modes": {
+      "movement_causal": "Causal displacement heading over up to 0.6s prefix [t-6, t]; fallback to causal ball bearing if stationary (<0.5m displacement) or 0.0 if ball unknown.",
+      "torso_causal_3d": "Right-hand chest normal (-sy, sx) from lShoulder->rShoulder on causal pose frames <= 2.5*t; causal fallback to movement_causal when off-camera/unresolved.",
+      "head_causal_3d": "3D craniofacial vector 0.5*(nose + 0.5*(lEye+rEye)) - 0.5*(lEar+rEar) projected to pitch XY on causal pose frames <= 2.5*t; causal fallback to torso_causal_3d then movement_causal when unresolved.",
+      "camera_polygon": "Point-in-polygon visibility inside image_corners_projection at frame <= t."
+    },
+    "memory_contract": "Causal stale-state memory tracks last_seen_xy, causal_last_seen_velocity, and staleness_age_s for every roster player observed at least once in the current period up to frame t. Players never observed in the period remain unknown."
+  },
+  "self_supervised_learning": {
+    "training_split_only": "fit (6 matches, ordinary live-play windows sampled blind to pass/event labels)",
+    "seeds": [11, 29, 47],
+    "horizons_seconds": [0.4, 1.0, 2.0],
+    "target_families": {
+      "opponent_belief_residual": "Future XY residual over last-seen linear extrapolation for K_opp=6 nearest opponents in ego-centric coordinates at +0.4s, +1.0s, +2.0s.",
+      "lane_and_pressure_relations": "Along hypothetical rays to K_tm=4 nearest teammates: (1) binary 1.5m opponent corridor occupancy at +0.4s and +1.0s, (2) change in minimum opponent-to-lane clearance at +0.4s and +1.0s, and (3) change in nearest-opponent separation to each teammate at +0.4s, +1.0s, +2.0s."
+    },
+    "matched_controls": [
+      "ssl_relational_lane: GRU+cross-entity encoder trained on opponent_belief_residual + lane_and_pressure_relations",
+      "ssl_position_only: identical architecture, data, seeds, and optimizer steps trained ONLY on opponent_belief_residual",
+      "ssl_shuffled_falsification: identical architecture and relational/lane loss with future targets permuted within match-period blocks",
+      "random_encoder: identical untrained encoder with frozen random weights"
+    ],
+    "leakage_prohibition": "Future tracking frames (tau > t) construct SSL pretraining targets only and never enter encoder or downstream features."
+  },
+  "downstream_evaluation": {
+    "primary_endpoint": "Frame-synchronized open-play pass incompletion (pass_outcome == 'unsuccessful' vs 'successful') at exact release frame t = frame_end for passes with tracked passer and tracked player_targeted_id.",
+    "causal_lead_sensitivity": "Pre-release evaluation at t - 0.4s (frame_end - 4 frames) using strictly pre-kick tracking prefixes.",
+    "secondary_option_endpoint": "Within-possession candidate pass-lane ranking across simultaneous passing options at t ( >=2 tracked options, target = completed targeted option vs unsuccessful/unchosen risky lanes, with zero provider xPass/xThreat features).",
+    "cross_fitting": "6-fold leave-one-fit-match-out cross-fitting for downstream HistGradientBoostingClassifier probes so hybrid trees never train on in-sample neural predictions.",
+    "selection_and_calibration": "Hyperparameters and Platt/temperature calibration selected strictly on the 3 development matches, frozen in freeze_manifest.json before any sealed-test scoring.",
+    "visibility_strata": [
+      "all_passes: unconditional over all eligible passes",
+      "hidden_threat_stratum: nearest true corridor defender at t has causal staleness_age_s > 0 (currently outside passer FoV)",
+      "visible_threat_stratum: nearest true corridor defender at t has staleness_age_s == 0 (currently inside passer FoV)"
+    ],
+    "metrics": ["AP", "Brier", "NLL", "ROC_AUC", "coverage", "paired_60s_block_bootstrap_ci95"],
+    "advancement_criteria": "Positive paired 60s block-bootstrap 95% CI on AP and/or Brier/NLL improvement over cv_physics_hgb on sealed_test (overall or predeclared hidden_threat_stratum) and beating ssl_position_only, random_encoder, and ssl_shuffled_falsification."
+  },
+  "resource_contract": {
+    "device": "cpu",
+    "cuda_visible_devices": "-1",
+    "threads": 2,
+    "process_priority": "BelowNormal",
+    "preserve_existing_repositories": true,
+    "untouched_closed_matches": ["DFL:M04", "DFL:M06", "SoccerTrack:118577", "SoccerTrack:128058", "SoccerTrack:117092", "SoccerTrack:118578"]
+  }
+}

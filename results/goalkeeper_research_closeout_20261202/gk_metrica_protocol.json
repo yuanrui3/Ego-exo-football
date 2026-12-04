@@ -1,0 +1,67 @@
+{
+  "study": "Frozen external replication on Metrica Sports Sample Games 1-3",
+  "registered_utc": "2026-12-02T06:25:44Z",
+  "registration_scope_note": "Registered after public-source feasibility checks, raw per-match shot-count/outcome-tag inspection, and the first-frame keeper-identity check for Games 1-2. No event-to-alert links, simulator outcomes, or match-wise results were inspected before registration. All three source games and the prior comparator were fixed without outcome-based selection.",
+  "source": {
+    "repository": "https://github.com/metrica-sports/sample-data",
+    "commit": "e706dd506b360d69d9d123d5b8026e7294b13996",
+    "readme": "https://raw.githubusercontent.com/metrica-sports/sample-data/e706dd506b360d69d9d123d5b8026e7294b13996/README.md",
+    "license_note": "The repository says its sample data are for the broader football analytics community and requests responsible use and source acknowledgment for public use. No explicit data license was found. Data are local/private here and excluded from any source archive."
+  },
+  "matches": ["Sample_Game_1", "Sample_Game_2", "Sample_Game_3"],
+  "split": {
+    "fit": [],
+    "selection": [],
+    "external_evaluation": "all three matches; no tuning, training, or match-wise policy selection"
+  },
+  "frozen_policy": {
+    "comparator": "shot_line",
+    "selection_source": "prior Ego-Exo frozen fit selection; not reselected on Metrica",
+    "alternative_policies": ["hold", "time_to_ball"],
+    "hindsight": "minimum adverse outcome across the existing seven-action finite menu, per scene only; ceiling diagnostic, not policy"
+  },
+  "tracking": {
+    "sampling_hz": 25,
+    "native_pitch_m": [105, 68],
+    "normalized_coordinates": "x_m=(x_norm-0.5)*105; y_m=(0.5-y_norm)*68",
+    "policy_features": "ball XY, keeper XY and causal velocities only; all non-keeper players hidden",
+    "ball_height": "not provided in sample tracks. Detection omits height gates; simulator-only extension sets z=0 and vz=0 and is labelled a ground-plane scenario, not factual 3-D keeper evaluation.",
+    "keeper_identity": "Games 1-2: unique starting keeper inferred from each team's nearest tracked player to its own goal edge on the first frame, then same identity across halves with a side switch; this was checked before event-to-alert linking. Game 3: roster position_type=Goalkeeper plus first-half attack-direction metadata. Half change only at official period boundary."
+  },
+  "causal_alert": {
+    "source_code": "shot_stop_extraction.py causal_arrays; horizontal gates kept unchanged",
+    "prefix": "seven consecutive finite in-pitch ball samples and four consecutive keeper samples",
+    "strike": "backward 3-frame velocity; goalward component >=3 m/s; horizontal speed 6-45 m/s; displacement direction goalward in recent frames; velocity-change norm >=3 m/s",
+    "engagement": "ball 0<x<=40 m in keeper-oriented goal frame; projected goal-plane y within 10 m; keeper within penalty bounds and speed <=12 m/s",
+    "height_gate": "omitted because Metrica provides only XY",
+    "rearm_frames": 20,
+    "half_boundary": "period metadata and the period-2 kickoff event; boundary event is never a policy feature"
+  },
+  "association": {
+    "reference": "Metrica event frame/period and tracked shooter; events/tracking synchronization stated in source README",
+    "tolerance_frames": 15,
+    "contact": "shooter-ball distance <=1.5m; inferred cutoff must fall from last verified contact through 3 subsequent frames",
+    "ambiguity": "one-to-one unique event/alert only; collisions logged ambiguous, never resolved by nearest outcome"
+  },
+  "labels": {
+    "all_shots_retained": true,
+    "saved": "SHOT subtype contains SAVED",
+    "goal": "SHOT subtype contains GOAL",
+    "other": "all remaining SHOT subtypes; not counted as saves",
+    "primary": "provider-labelled saved or goal shots only"
+  },
+  "counterfactual": {
+    "simulator": "unchanged existing shot_stop_physics; drag=0.65/s, radius=1m, reaction delay=0.12s, dt=0.01s",
+    "ground_plane_only": true,
+    "interpretation": "Descriptive model stress test only. Since ball height is absent, do not call the hypothetical saves/goals factual outcomes or validated counterfactual effects.",
+    "unresolved": "counted adverse in primary; separately show unresolved-as-nonadverse sensitivity",
+    "paired_interval": "bootstrap independent event time blocks within each match (120s, 2000 resamples); report no match-level inferential claim with only three samples"
+  },
+  "prohibitions": {
+    "no_forecast_training": true,
+    "no_policy_tuning": true,
+    "closed_EgoExo_matches": ["M04", "M06"],
+    "no_video_or_external_identity": true,
+    "no_raw_or_event_level_data_in_bundle": true
+  }
+}
