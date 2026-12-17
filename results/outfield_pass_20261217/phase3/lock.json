@@ -1,0 +1,22 @@
+{
+  "time_utc": "2026-12-17T21:23:14.262980+00:00",
+  "sha256": {
+    "bridge.py": "dfe0965d146f33041b8b1a5a6bfbadc4561a723e97f588ed618c82e6c58eb50e",
+    "outcomes.py": "a384f9896a7629f2f9f1900821e9eb0f5aa438d3dc5b0712fa33361d0cf55ed3",
+    "sizes.json": "3f64358302938426587a691816d0540419dd27a1c3d1ddb0f2a0c9a5e27b92f9",
+    "protocol.md": "d0d15f32996b410649723c672c31488f53a8cecb21286f6a787094d794e9dc13",
+    "../external_pff/offset.py": "933fb2e9d2789cb6cca8b71a7f04625be0028a40b3710505f631b96e34bd4eea",
+    "../external_pff/run_world.py": "1cdf924c3780db1b0f8eafcf75d42d541866cbbb72278c8189897c03346bb99e",
+    "../external_pff/adapter.py": "2d3fdab313d94eaa678b08ca54656ac7b8440283806279826baa63a863f995bf",
+    "../external_pff/protocol.json": "af20306e4e04c8e4b7bb57f606359542a9e275d2ecae892f27542b24191c1bed"
+  },
+  "development_menus": {
+    "3813.json": "341427b90d99aa78c6950f80bd741dfb47ef09123dbc33ce6ea408abf3deaf32",
+    "3814.json": "4df7594c8c556442b4f17730c2923ba2aae79971f262f5d6f503130f6c098ad5",
+    "3815.json": "34907bffd80b0f7d22f57a67b82cbe81701b4c9c013c2466977c9b5f0f54f051",
+    "3816.json": "c396a7ff0a94118aedceab000a59867df9f84a80e7e1652d21bf00ed36e9a334",
+    "3817.json": "b27261c8577fe91037dc5d0caaa61e13a33bbd50a5ea17fd5477b915f8d587ee",
+    "3818.json": "cfe31ce487bfb49934b59bab9c9ee1efe796ea2b4d185a73720bd86b9e037388",
+    "3819.json": "00a0b3bd70b45ae4352fa582241fab6755fb9aa24bbaefad503ad87b127f8544"
+  }
+}

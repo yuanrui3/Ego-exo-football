@@ -1,0 +1,15 @@
+{
+  "question": "In Senegal vs Netherlands, does the previously frozen head-orientation rule improve ranking of outfield pass incompletions at the pass annotation and 0.2 seconds earlier?",
+  "match_id": 3812,
+  "event_sha256": "bb8e2899caf276a443f6f3b11b52e808b3663c0076062649ccb0ca3113d344a8",
+  "tracking_sha256": "0a127c9e30d08c81087e73eb8fdbbe271cb6f4d06c6200beef3561fa294ec107",
+  "freeze_sha256": "c10307f2bb0321271591fc6bdf1d4c703a5ac6849835e3c92605013968176fb2",
+  "primary_scorer": "hybrid_ssl_rel_hgb",
+  "comparator": "movement_causal",
+  "selected_rule": "head_wide",
+  "cutoffs": "Use the PFF annotation frame and six native frames earlier (0.2002 s). Three interleaved native tracking sequences per half place each annotation exactly on its own approximately 10 Hz timeline. Use raw player and ball coordinates, including provider-estimated positions. Smoothed coordinates may use future frames and are excluded.",
+  "population": "Begin with non-flagged outfield PA events from the feasibility check. Include named, distinct, same-side targets with finite passer and target coordinates and at least ten within-half history steps at both cutoffs. Preserve the frozen model's handling of missing data. Intersect by pass ID across all four conditions before calculating any performance metric. C means complete. Non-C means incomplete. The intended teammate is given at both cutoffs. This is a conditional risk prediction, not recipient selection.",
+  "analysis": "For each cutoff report stepwise average precision (AP) for ranking recorded incompletions and head minus movement AP on the identical pass sample. Report earlier gain minus annotation gain. Use 2000 paired bootstrap draws of occupied 60-second release-time blocks within each actual half, seed 20261209. Report percentile 95% intervals. A positive estimate at both cutoffs means the direction holds; a positive lower bound gives within-match statistical support. A positive lower bound for the change is needed to claim the gain grows at the earlier cutoff.",
+  "secondary": "Report Brier score, log loss, simpler frozen constant-velocity scorer, and PFF open-play subset as supporting comparisons. Do not select a different visibility rule or cutoff based on its result.",
+  "scope": "Fixed before scoring. Input availability, outcome counts and marker alignment have already been inspected in this match. No fitting, tuning or recalibration."
+}

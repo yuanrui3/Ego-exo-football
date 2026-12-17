@@ -1,0 +1,11 @@
+{
+  "scope": "Exploratory abstention replay of the three original test matches, on the exact archived discordant option menus only. No conformal coverage claim.",
+  "matches": [1996435, 2016236, 2017461],
+  "frozen_choice": "Preserve the archived movement-causal cv_physics_hgb recommendation (lowest incomplete-pass probability, first in original candidate order on ties). Neither rule may change the recommended player.",
+  "raw_margin": "At +0.8 seconds, compute the minimum projected defender-to-segment distance for each lane from the passer's release position to the projected teammate. Use the frozen model's release-time sightings and constant-velocity extrapolation with pitch clipping. Subtract the greatest projected clearance among all other options from the chosen lane's projected clearance. Keep the signed margin in metres.",
+  "discounted_margin": "Subtract 6.5 metres per second times the sighting age in seconds of the nearest projected defender to the recommended lane from the raw margin. This heuristic uses the existing benchmark defender reach speed. Choose the first nearest defender on exact ties. With no known defender, use 25 metres clearance on each lane and 15 seconds sighting age. No fitting or coefficient search.",
+  "selection": "Rank possessions separately within each match by descending rule score and take floor(n/2). Resolve score ties by ascending release frame, then event ID. The two rules may retain different possessions but get exactly the same quota.",
+  "benchmark_error": "Wrong if an opponent is within or exactly 1.8 metres of the chosen lane under the original full-tracking geometry at +0.8 s. Each eligible menu has at least one open and one blocked candidate.",
+  "clearance_rank_error": "Also score whether the chosen lane's true minimum clearance is strictly smaller than the largest true clearance among alternatives. This covers the continuous ranking interpretation. Exactly equal clearance is not an error.",
+  "decision": "Use blocked-pick rate as the benchmark endpoint. Keep the discount only if (raw wrong rate minus discounted wrong rate) is at least 5 percentage points in at least two of three matches. Report the same test on clearance-rank errors separately. Compare exact integer counts before rounding."
+}

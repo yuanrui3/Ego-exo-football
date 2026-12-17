@@ -1,0 +1,1147 @@
+{
+  "development": [
+    1986691,
+    1996436,
+    2006229
+  ],
+  "seed": 20261214,
+  "input_model_sha256": "a2f8b546bb5f2f3bdcb3b533b29cb5c79fd30c88b6696b181d918c23bc8f3b8a",
+  "protocol_sha256": "5a28a2a6653caca76337286869f8c47a02677f23f43eb19d34dc05bfbee5e6d5",
+  "seconds": 9.219538899953477,
+  "per_match": {
+    "1986691": {
+      "attrition": {
+        "outfield_pass_releases": 728,
+        "eligible_labeled_outfield": 724,
+        "unobserved_passer": 11,
+        "insufficient_menu_or_opponent": 8,
+        "offside_or_other_outcome": 4
+      },
+      "issued": 705,
+      "menu_options": 5188,
+      "retrospective_link": {
+        "graded": 556,
+        "no_adjacent_target_reception": 41,
+        "unverified_ball_endpoint": 29
+      },
+      "completed_bypass_histogram": {
+        "0": 384,
+        "1": 59,
+        "7": 3,
+        "2": 52,
+        "3": 30,
+        "4": 17,
+        "6": 5,
+        "5": 5,
+        "8": 1
+      },
+      "forecast_vs_completed": {
+        "n": 492,
+        "zero_baseline_absolute_error_sum": 387,
+        "absolute_error_sum": 229.33333333333331,
+        "signed_error_sum": 26.666666666666675
+      },
+      "arms": {
+        "risk": {
+          "agreement_all": {
+            "sum": 280.0,
+            "n": 705,
+            "mean": 0.3971631205673759
+          },
+          "blocked": {
+            "sum": 228.0,
+            "n": 705,
+            "mean": 0.32340425531914896
+          },
+          "clear_bypass_yield": {
+            "sum": 159.0,
+            "n": 705,
+            "mean": 0.225531914893617
+          },
+          "discordant_blocked": {
+            "sum": 98.0,
+            "n": 561,
+            "mean": 0.1746880570409982
+          },
+          "observed_incomplete": {
+            "sum": 15.0,
+            "n": 280,
+            "mean": 0.05357142857142857
+          },
+          "observed_interception": {
+            "sum": 7.0,
+            "n": 275,
+            "mean": 0.025454545454545455
+          },
+          "outside_scenario_rate": {
+            "sum": 46.333333333333336,
+            "n": 705,
+            "mean": 0.0657210401891253
+          },
+          "positional_offside": {
+            "sum": 1.0,
+            "n": 85,
+            "mean": 0.011764705882352941
+          },
+          "projected_bypass": {
+            "sum": 236.0,
+            "n": 705,
+            "mean": 0.3347517730496454
+          },
+          "proxy_bypass": {
+            "sum": 358.0,
+            "n": 705,
+            "mean": 0.5078014184397163
+          },
+          "receiver_rr": {
+            "sum": 383.95515873015836,
+            "n": 623,
+            "mean": 0.6163004152972045
+          },
+          "receiver_top1": {
+            "sum": 280.0,
+            "n": 623,
+            "mean": 0.449438202247191
+          }
+        },
+        "clearance": {
+          "agreement_all": {
+            "sum": 174.0,
+            "n": 705,
+            "mean": 0.24680851063829787
+          },
+          "blocked": {
+            "sum": 247.0,
+            "n": 705,
+            "mean": 0.350354609929078
+          },
+          "clear_bypass_yield": {
+            "sum": 304.0,
+            "n": 705,
+            "mean": 0.43120567375886526
+          },
+          "discordant_blocked": {
+            "sum": 117.0,
+            "n": 561,
+            "mean": 0.20855614973262032
+          },
+          "observed_incomplete": {
+            "sum": 16.0,
+            "n": 174,
+            "mean": 0.09195402298850575
+          },
+          "observed_interception": {
+            "sum": 11.0,
+            "n": 170,
+            "mean": 0.06470588235294118
+          },
+          "outside_scenario_rate": {
+            "sum": 62.0,
+            "n": 705,
+            "mean": 0.08794326241134752
+          },
+          "positional_offside": {
+            "sum": 1.0,
+            "n": 85,
+            "mean": 0.011764705882352941
+          },
+          "projected_bypass": {
+            "sum": 436.0,
+            "n": 705,
+            "mean": 0.6184397163120567
+          },
+          "proxy_bypass": {
+            "sum": 741.0,
+            "n": 705,
+            "mean": 1.0510638297872341
+          },
+          "receiver_rr": {
+            "sum": 304.85952380952364,
+            "n": 623,
+            "mean": 0.4893411297103108
+          },
+          "receiver_top1": {
+            "sum": 174.0,
+            "n": 623,
+            "mean": 0.27929373996789725
+          }
+        },
+        "bypass": {
+          "agreement_all": {
+            "sum": 62.0,
+            "n": 705,
+            "mean": 0.08794326241134752
+          },
+          "blocked": {
+            "sum": 527.0,
+            "n": 705,
+            "mean": 0.7475177304964539
+          },
+          "clear_bypass_yield": {
+            "sum": 885.0,
+            "n": 705,
+            "mean": 1.2553191489361701
+          },
+          "discordant_blocked": {
+            "sum": 397.0,
+            "n": 561,
+            "mean": 0.7076648841354723
+          },
+          "observed_incomplete": {
+            "sum": 23.0,
+            "n": 62,
+            "mean": 0.3709677419354839
+          },
+          "observed_interception": {
+            "sum": 18.0,
+            "n": 58,
+            "mean": 0.3103448275862069
+          },
+          "outside_scenario_rate": {
+            "sum": 8.666666666666666,
+            "n": 705,
+            "mean": 0.012293144208037824
+          },
+          "positional_offside": {
+            "sum": 9.0,
+            "n": 85,
+            "mean": 0.10588235294117647
+          },
+          "projected_bypass": {
+            "sum": 3635.666666666666,
+            "n": 705,
+            "mean": 5.1569739952718665
+          },
+          "proxy_bypass": {
+            "sum": 3809.0,
+            "n": 705,
+            "mean": 5.402836879432624
+          },
+          "receiver_rr": {
+            "sum": 198.04365079365053,
+            "n": 623,
+            "mean": 0.3178870799256028
+          },
+          "receiver_top1": {
+            "sum": 62.0,
+            "n": 623,
+            "mean": 0.09951845906902086
+          }
+        },
+        "combined": {
+          "agreement_all": {
+            "sum": 73.0,
+            "n": 705,
+            "mean": 0.10354609929078014
+          },
+          "blocked": {
+            "sum": 497.0,
+            "n": 705,
+            "mean": 0.7049645390070922
+          },
+          "clear_bypass_yield": {
+            "sum": 914.0,
+            "n": 705,
+            "mean": 1.29645390070922
+          },
+          "discordant_blocked": {
+            "sum": 367.0,
+            "n": 561,
+            "mean": 0.6541889483065954
+          },
+          "observed_incomplete": {
+            "sum": 18.0,
+            "n": 73,
+            "mean": 0.2465753424657534
+          },
+          "observed_interception": {
+            "sum": 12.0,
+            "n": 67,
+            "mean": 0.1791044776119403
+          },
+          "outside_scenario_rate": {
+            "sum": 8.666666666666666,
+            "n": 705,
+            "mean": 0.012293144208037824
+          },
+          "positional_offside": {
+            "sum": 9.0,
+            "n": 85,
+            "mean": 0.10588235294117647
+          },
+          "projected_bypass": {
+            "sum": 3438.0,
+            "n": 705,
+            "mean": 4.876595744680851
+          },
+          "proxy_bypass": {
+            "sum": 3482.0,
+            "n": 705,
+            "mean": 4.939007092198581
+          },
+          "receiver_rr": {
+            "sum": 208.63769841269814,
+            "n": 623,
+            "mean": 0.334891971769981
+          },
+          "receiver_top1": {
+            "sum": 73.0,
+            "n": 623,
+            "mean": 0.11717495987158909
+          }
+        }
+      }
+    },
+    "1996436": {
+      "attrition": {
+        "outfield_pass_releases": 638,
+        "eligible_labeled_outfield": 636,
+        "insufficient_menu_or_opponent": 11,
+        "unobserved_passer": 18,
+        "offside_or_other_outcome": 2
+      },
+      "issued": 607,
+      "menu_options": 4420,
+      "retrospective_link": {
+        "graded": 423,
+        "unverified_ball_endpoint": 49,
+        "no_adjacent_target_reception": 43
+      },
+      "completed_bypass_histogram": {
+        "0": 280,
+        "2": 42,
+        "5": 12,
+        "4": 11,
+        "1": 53,
+        "3": 19,
+        "8": 2,
+        "6": 4
+      },
+      "forecast_vs_completed": {
+        "n": 375,
+        "zero_baseline_absolute_error_sum": 289,
+        "absolute_error_sum": 209.33333333333331,
+        "signed_error_sum": -10.0
+      },
+      "arms": {
+        "risk": {
+          "agreement_all": {
+            "sum": 226.0,
+            "n": 607,
+            "mean": 0.3723228995057661
+          },
+          "blocked": {
+            "sum": 254.0,
+            "n": 607,
+            "mean": 0.4184514003294893
+          },
+          "clear_bypass_yield": {
+            "sum": 150.0,
+            "n": 607,
+            "mean": 0.2471169686985173
+          },
+          "discordant_blocked": {
+            "sum": 125.0,
+            "n": 468,
+            "mean": 0.2670940170940171
+          },
+          "observed_incomplete": {
+            "sum": 14.0,
+            "n": 226,
+            "mean": 0.061946902654867256
+          },
+          "observed_interception": {
+            "sum": 7.0,
+            "n": 221,
+            "mean": 0.03167420814479638
+          },
+          "outside_scenario_rate": {
+            "sum": 56.33333333333333,
+            "n": 607,
+            "mean": 0.09280615046677648
+          },
+          "positional_offside": {
+            "sum": 0.0,
+            "n": 53,
+            "mean": 0.0
+          },
+          "projected_bypass": {
+            "sum": 219.0,
+            "n": 607,
+            "mean": 0.36079077429983525
+          },
+          "proxy_bypass": {
+            "sum": 321.0,
+            "n": 607,
+            "mean": 0.528830313014827
+          },
+          "receiver_rr": {
+            "sum": 328.4547619047616,
+            "n": 549,
+            "mean": 0.5982782548356314
+          },
+          "receiver_top1": {
+            "sum": 226.0,
+            "n": 549,
+            "mean": 0.4116575591985428
+          }
+        },
+        "clearance": {
+          "agreement_all": {
+            "sum": 131.0,
+            "n": 607,
+            "mean": 0.2158154859967051
+          },
+          "blocked": {
+            "sum": 253.0,
+            "n": 607,
+            "mean": 0.41680395387149916
+          },
+          "clear_bypass_yield": {
+            "sum": 263.0,
+            "n": 607,
+            "mean": 0.4332784184514003
+          },
+          "discordant_blocked": {
+            "sum": 124.0,
+            "n": 468,
+            "mean": 0.26495726495726496
+          },
+          "observed_incomplete": {
+            "sum": 9.0,
+            "n": 131,
+            "mean": 0.06870229007633588
+          },
+          "observed_interception": {
+            "sum": 2.0,
+            "n": 127,
+            "mean": 0.015748031496062992
+          },
+          "outside_scenario_rate": {
+            "sum": 60.66666666666667,
+            "n": 607,
+            "mean": 0.099945085118067
+          },
+          "positional_offside": {
+            "sum": 1.0,
+            "n": 53,
+            "mean": 0.018867924528301886
+          },
+          "projected_bypass": {
+            "sum": 462.33333333333337,
+            "n": 607,
+            "mean": 0.7616694124107634
+          },
+          "proxy_bypass": {
+            "sum": 614.0,
+            "n": 607,
+            "mean": 1.0115321252059308
+          },
+          "receiver_rr": {
+            "sum": 249.88055555555522,
+            "n": 549,
+            "mean": 0.4551558388990077
+          },
+          "receiver_top1": {
+            "sum": 131.0,
+            "n": 549,
+            "mean": 0.23861566484517305
+          }
+        },
+        "bypass": {
+          "agreement_all": {
+            "sum": 66.0,
+            "n": 607,
+            "mean": 0.10873146622734761
+          },
+          "blocked": {
+            "sum": 435.0,
+            "n": 607,
+            "mean": 0.7166392092257001
+          },
+          "clear_bypass_yield": {
+            "sum": 777.0,
+            "n": 607,
+            "mean": 1.2800658978583197
+          },
+          "discordant_blocked": {
+            "sum": 306.0,
+            "n": 468,
+            "mean": 0.6538461538461539
+          },
+          "observed_incomplete": {
+            "sum": 30.0,
+            "n": 66,
+            "mean": 0.45454545454545453
+          },
+          "observed_interception": {
+            "sum": 16.0,
+            "n": 54,
+            "mean": 0.2962962962962963
+          },
+          "outside_scenario_rate": {
+            "sum": 11.0,
+            "n": 607,
+            "mean": 0.018121911037891267
+          },
+          "positional_offside": {
+            "sum": 11.0,
+            "n": 53,
+            "mean": 0.20754716981132076
+          },
+          "projected_bypass": {
+            "sum": 2994.666666666668,
+            "n": 607,
+            "mean": 4.933552992861068
+          },
+          "proxy_bypass": {
+            "sum": 2916.0,
+            "n": 607,
+            "mean": 4.803953871499176
+          },
+          "receiver_rr": {
+            "sum": 188.82619047619033,
+            "n": 549,
+            "mean": 0.3439457021424232
+          },
+          "receiver_top1": {
+            "sum": 66.0,
+            "n": 549,
+            "mean": 0.12021857923497267
+          }
+        },
+        "combined": {
+          "agreement_all": {
+            "sum": 69.0,
+            "n": 607,
+            "mean": 0.11367380560131796
+          },
+          "blocked": {
+            "sum": 411.0,
+            "n": 607,
+            "mean": 0.6771004942339374
+          },
+          "clear_bypass_yield": {
+            "sum": 848.0,
+            "n": 607,
+            "mean": 1.3970345963756179
+          },
+          "discordant_blocked": {
+            "sum": 282.0,
+            "n": 468,
+            "mean": 0.6025641025641025
+          },
+          "observed_incomplete": {
+            "sum": 29.0,
+            "n": 69,
+            "mean": 0.42028985507246375
+          },
+          "observed_interception": {
+            "sum": 17.0,
+            "n": 55,
+            "mean": 0.3090909090909091
+          },
+          "outside_scenario_rate": {
+            "sum": 11.0,
+            "n": 607,
+            "mean": 0.018121911037891267
+          },
+          "positional_offside": {
+            "sum": 8.0,
+            "n": 53,
+            "mean": 0.1509433962264151
+          },
+          "projected_bypass": {
+            "sum": 2854.3333333333335,
+            "n": 607,
+            "mean": 4.70236133992312
+          },
+          "proxy_bypass": {
+            "sum": 2760.0,
+            "n": 607,
+            "mean": 4.546952224052719
+          },
+          "receiver_rr": {
+            "sum": 194.0654761904761,
+            "n": 549,
+            "mean": 0.35348902766935536
+          },
+          "receiver_top1": {
+            "sum": 69.0,
+            "n": 549,
+            "mean": 0.12568306010928962
+          }
+        }
+      }
+    },
+    "2006229": {
+      "attrition": {
+        "outfield_pass_releases": 802,
+        "insufficient_prefix_or_bounds": 1,
+        "eligible_labeled_outfield": 801,
+        "unobserved_passer": 21,
+        "insufficient_menu_or_opponent": 7
+      },
+      "issued": 773,
+      "menu_options": 5889,
+      "retrospective_link": {
+        "unverified_ball_endpoint": 72,
+        "graded": 570,
+        "no_adjacent_target_reception": 31
+      },
+      "completed_bypass_histogram": {
+        "0": 396,
+        "1": 52,
+        "2": 63,
+        "3": 29,
+        "5": 10,
+        "6": 5,
+        "4": 13,
+        "8": 2
+      },
+      "forecast_vs_completed": {
+        "n": 496,
+        "zero_baseline_absolute_error_sum": 365,
+        "absolute_error_sum": 210.33333333333334,
+        "signed_error_sum": 32.33333333333333
+      },
+      "arms": {
+        "risk": {
+          "agreement_all": {
+            "sum": 299.0,
+            "n": 773,
+            "mean": 0.3868046571798189
+          },
+          "blocked": {
+            "sum": 305.0,
+            "n": 773,
+            "mean": 0.3945666235446313
+          },
+          "clear_bypass_yield": {
+            "sum": 173.0,
+            "n": 773,
+            "mean": 0.2238033635187581
+          },
+          "discordant_blocked": {
+            "sum": 151.0,
+            "n": 610,
+            "mean": 0.24754098360655738
+          },
+          "observed_incomplete": {
+            "sum": 11.0,
+            "n": 299,
+            "mean": 0.03678929765886288
+          },
+          "observed_interception": {
+            "sum": 5.0,
+            "n": 294,
+            "mean": 0.017006802721088437
+          },
+          "outside_scenario_rate": {
+            "sum": 53.666666666666664,
+            "n": 773,
+            "mean": 0.06942647692971107
+          },
+          "positional_offside": {
+            "sum": 0.0,
+            "n": 151,
+            "mean": 0.0
+          },
+          "projected_bypass": {
+            "sum": 309.6666666666667,
+            "n": 773,
+            "mean": 0.400603708495041
+          },
+          "proxy_bypass": {
+            "sum": 404.0,
+            "n": 773,
+            "mean": 0.5226390685640362
+          },
+          "receiver_rr": {
+            "sum": 424.15317460317397,
+            "n": 688,
+            "mean": 0.6165017072720552
+          },
+          "receiver_top1": {
+            "sum": 299.0,
+            "n": 688,
+            "mean": 0.43459302325581395
+          }
+        },
+        "clearance": {
+          "agreement_all": {
+            "sum": 176.0,
+            "n": 773,
+            "mean": 0.2276843467011643
+          },
+          "blocked": {
+            "sum": 289.0,
+            "n": 773,
+            "mean": 0.3738680465717982
+          },
+          "clear_bypass_yield": {
+            "sum": 398.0,
+            "n": 773,
+            "mean": 0.5148771021992238
+          },
+          "discordant_blocked": {
+            "sum": 135.0,
+            "n": 610,
+            "mean": 0.22131147540983606
+          },
+          "observed_incomplete": {
+            "sum": 15.0,
+            "n": 176,
+            "mean": 0.08522727272727272
+          },
+          "observed_interception": {
+            "sum": 10.0,
+            "n": 173,
+            "mean": 0.057803468208092484
+          },
+          "outside_scenario_rate": {
+            "sum": 81.33333333333334,
+            "n": 773,
+            "mean": 0.10521776627856837
+          },
+          "positional_offside": {
+            "sum": 3.0,
+            "n": 151,
+            "mean": 0.019867549668874173
+          },
+          "projected_bypass": {
+            "sum": 643.6666666666667,
+            "n": 773,
+            "mean": 0.8326865028029324
+          },
+          "proxy_bypass": {
+            "sum": 906.0,
+            "n": 773,
+            "mean": 1.1720569210866754
+          },
+          "receiver_rr": {
+            "sum": 321.81865079365065,
+            "n": 688,
+            "mean": 0.46775966685123643
+          },
+          "receiver_top1": {
+            "sum": 176.0,
+            "n": 688,
+            "mean": 0.2558139534883721
+          }
+        },
+        "bypass": {
+          "agreement_all": {
+            "sum": 60.0,
+            "n": 773,
+            "mean": 0.07761966364812418
+          },
+          "blocked": {
+            "sum": 597.0,
+            "n": 773,
+            "mean": 0.7723156532988357
+          },
+          "clear_bypass_yield": {
+            "sum": 918.0,
+            "n": 773,
+            "mean": 1.1875808538163002
+          },
+          "discordant_blocked": {
+            "sum": 443.0,
+            "n": 610,
+            "mean": 0.7262295081967213
+          },
+          "observed_incomplete": {
+            "sum": 34.0,
+            "n": 60,
+            "mean": 0.5666666666666667
+          },
+          "observed_interception": {
+            "sum": 25.0,
+            "n": 54,
+            "mean": 0.46296296296296297
+          },
+          "outside_scenario_rate": {
+            "sum": 6.0,
+            "n": 773,
+            "mean": 0.007761966364812419
+          },
+          "positional_offside": {
+            "sum": 24.0,
+            "n": 151,
+            "mean": 0.15894039735099338
+          },
+          "projected_bypass": {
+            "sum": 4486.333333333334,
+            "n": 773,
+            "mean": 5.803794739111686
+          },
+          "proxy_bypass": {
+            "sum": 4510.0,
+            "n": 773,
+            "mean": 5.834411384217335
+          },
+          "receiver_rr": {
+            "sum": 204.27936507936477,
+            "n": 688,
+            "mean": 0.29691768180140227
+          },
+          "receiver_top1": {
+            "sum": 60.0,
+            "n": 688,
+            "mean": 0.0872093023255814
+          }
+        },
+        "combined": {
+          "agreement_all": {
+            "sum": 62.0,
+            "n": 773,
+            "mean": 0.08020698576972833
+          },
+          "blocked": {
+            "sum": 573.0,
+            "n": 773,
+            "mean": 0.741267787839586
+          },
+          "clear_bypass_yield": {
+            "sum": 948.0,
+            "n": 773,
+            "mean": 1.2263906856403621
+          },
+          "discordant_blocked": {
+            "sum": 419.0,
+            "n": 610,
+            "mean": 0.6868852459016394
+          },
+          "observed_incomplete": {
+            "sum": 32.0,
+            "n": 62,
+            "mean": 0.5161290322580645
+          },
+          "observed_interception": {
+            "sum": 25.0,
+            "n": 56,
+            "mean": 0.44642857142857145
+          },
+          "outside_scenario_rate": {
+            "sum": 6.0,
+            "n": 773,
+            "mean": 0.007761966364812419
+          },
+          "positional_offside": {
+            "sum": 19.0,
+            "n": 151,
+            "mean": 0.12582781456953643
+          },
+          "projected_bypass": {
+            "sum": 4236.333333333334,
+            "n": 773,
+            "mean": 5.480379473911169
+          },
+          "proxy_bypass": {
+            "sum": 4168.0,
+            "n": 773,
+            "mean": 5.391979301423027
+          },
+          "receiver_rr": {
+            "sum": 211.586111111111,
+            "n": 688,
+            "mean": 0.30753795219638225
+          },
+          "receiver_top1": {
+            "sum": 62.0,
+            "n": 688,
+            "mean": 0.09011627906976744
+          }
+        }
+      }
+    }
+  },
+  "pooled": {
+    "risk": {
+      "agreement_all": {
+        "mean": 0.38609112709832133,
+        "n": 2085,
+        "sum": 805.0
+      },
+      "blocked": {
+        "mean": 0.3774580335731415,
+        "n": 2085,
+        "sum": 787.0
+      },
+      "clear_bypass_yield": {
+        "mean": 0.23117505995203838,
+        "n": 2085,
+        "sum": 482.0
+      },
+      "discordant_blocked": {
+        "mean": 0.22818791946308725,
+        "n": 1639,
+        "sum": 374.0
+      },
+      "observed_incomplete": {
+        "mean": 0.049689440993788817,
+        "n": 805,
+        "sum": 40.0
+      },
+      "observed_interception": {
+        "mean": 0.024050632911392405,
+        "n": 790,
+        "sum": 19.0
+      },
+      "outside_scenario_rate": {
+        "mean": 0.07498001598721023,
+        "n": 2085,
+        "sum": 156.33333333333331
+      },
+      "positional_offside": {
+        "mean": 0.0034602076124567475,
+        "n": 289,
+        "sum": 1.0
+      },
+      "projected_bypass": {
+        "mean": 0.3667466027178258,
+        "n": 2085,
+        "sum": 764.6666666666667
+      },
+      "proxy_bypass": {
+        "mean": 0.5194244604316547,
+        "n": 2085,
+        "sum": 1083.0
+      },
+      "receiver_rr": {
+        "mean": 0.6110554275473623,
+        "n": 1860,
+        "sum": 1136.5630952380939
+      },
+      "receiver_top1": {
+        "mean": 0.4327956989247312,
+        "n": 1860,
+        "sum": 805.0
+      }
+    },
+    "clearance": {
+      "agreement_all": {
+        "mean": 0.23069544364508393,
+        "n": 2085,
+        "sum": 481.0
+      },
+      "blocked": {
+        "mean": 0.37841726618705035,
+        "n": 2085,
+        "sum": 789.0
+      },
+      "clear_bypass_yield": {
+        "mean": 0.4628297362110312,
+        "n": 2085,
+        "sum": 965.0
+      },
+      "discordant_blocked": {
+        "mean": 0.22940817571690056,
+        "n": 1639,
+        "sum": 376.0
+      },
+      "observed_incomplete": {
+        "mean": 0.08316008316008316,
+        "n": 481,
+        "sum": 40.0
+      },
+      "observed_interception": {
+        "mean": 0.04893617021276596,
+        "n": 470,
+        "sum": 23.0
+      },
+      "outside_scenario_rate": {
+        "mean": 0.09784172661870504,
+        "n": 2085,
+        "sum": 204.0
+      },
+      "positional_offside": {
+        "mean": 0.01730103806228374,
+        "n": 289,
+        "sum": 5.0
+      },
+      "projected_bypass": {
+        "mean": 0.739568345323741,
+        "n": 2085,
+        "sum": 1542.0
+      },
+      "proxy_bypass": {
+        "mean": 1.0844124700239808,
+        "n": 2085,
+        "sum": 2261.0
+      },
+      "receiver_rr": {
+        "mean": 0.4712681344939406,
+        "n": 1860,
+        "sum": 876.5587301587295
+      },
+      "receiver_top1": {
+        "mean": 0.2586021505376344,
+        "n": 1860,
+        "sum": 481.0
+      }
+    },
+    "bypass": {
+      "agreement_all": {
+        "mean": 0.09016786570743406,
+        "n": 2085,
+        "sum": 188.0
+      },
+      "blocked": {
+        "mean": 0.7477218225419664,
+        "n": 2085,
+        "sum": 1559.0
+      },
+      "clear_bypass_yield": {
+        "mean": 1.2374100719424461,
+        "n": 2085,
+        "sum": 2580.0
+      },
+      "discordant_blocked": {
+        "mean": 0.6992068334350213,
+        "n": 1639,
+        "sum": 1146.0
+      },
+      "observed_incomplete": {
+        "mean": 0.4627659574468085,
+        "n": 188,
+        "sum": 87.0
+      },
+      "observed_interception": {
+        "mean": 0.35542168674698793,
+        "n": 166,
+        "sum": 59.0
+      },
+      "outside_scenario_rate": {
+        "mean": 0.0123101518784972,
+        "n": 2085,
+        "sum": 25.666666666666664
+      },
+      "positional_offside": {
+        "mean": 0.1522491349480969,
+        "n": 289,
+        "sum": 44.0
+      },
+      "projected_bypass": {
+        "mean": 5.331734612310153,
+        "n": 2085,
+        "sum": 11116.666666666668
+      },
+      "proxy_bypass": {
+        "mean": 5.388489208633094,
+        "n": 2085,
+        "sum": 11235.0
+      },
+      "receiver_rr": {
+        "mean": 0.31782215395118585,
+        "n": 1860,
+        "sum": 591.1492063492057
+      },
+      "receiver_top1": {
+        "mean": 0.1010752688172043,
+        "n": 1860,
+        "sum": 188.0
+      }
+    },
+    "combined": {
+      "agreement_all": {
+        "mean": 0.09784172661870504,
+        "n": 2085,
+        "sum": 204.0
+      },
+      "blocked": {
+        "mean": 0.7103117505995203,
+        "n": 2085,
+        "sum": 1481.0
+      },
+      "clear_bypass_yield": {
+        "mean": 1.2997601918465227,
+        "n": 2085,
+        "sum": 2710.0
+      },
+      "discordant_blocked": {
+        "mean": 0.6516168395363027,
+        "n": 1639,
+        "sum": 1068.0
+      },
+      "observed_incomplete": {
+        "mean": 0.3872549019607843,
+        "n": 204,
+        "sum": 79.0
+      },
+      "observed_interception": {
+        "mean": 0.30337078651685395,
+        "n": 178,
+        "sum": 54.0
+      },
+      "outside_scenario_rate": {
+        "mean": 0.0123101518784972,
+        "n": 2085,
+        "sum": 25.666666666666664
+      },
+      "positional_offside": {
+        "mean": 0.1245674740484429,
+        "n": 289,
+        "sum": 36.0
+      },
+      "projected_bypass": {
+        "mean": 5.049720223820944,
+        "n": 2085,
+        "sum": 10528.666666666668
+      },
+      "proxy_bypass": {
+        "mean": 4.9928057553956835,
+        "n": 2085,
+        "sum": 10410.0
+      },
+      "receiver_rr": {
+        "mean": 0.3302630568356372,
+        "n": 1860,
+        "sum": 614.2892857142853
+      },
+      "receiver_top1": {
+        "mean": 0.10967741935483871,
+        "n": 1860,
+        "sum": 204.0
+      }
+    }
+  },
+  "combined_minus_risk": {
+    "agreement_all": {
+      "delta": -0.2882494004796163,
+      "match_bootstrap_95_percentile": [
+        -0.3039551201334695,
+        -0.266999303762857
+      ]
+    },
+    "receiver_top1": {
+      "delta": -0.3231182795698925,
+      "match_bootstrap_95_percentile": [
+        -0.34200257832404574,
+        -0.2968662054191817
+      ]
+    },
+    "receiver_rr": {
+      "delta": -0.2807923707117251,
+      "match_bootstrap_95_percentile": [
+        -0.3033817023435346,
+        -0.2534057011147744
+      ]
+    },
+    "blocked": {
+      "delta": 0.33285371702637884,
+      "match_bootstrap_95_percentile": [
+        0.2809147017392292,
+        0.37353693758670314
+      ]
+    },
+    "clear_bypass_yield": {
+      "delta": 1.0685851318944843,
+      "match_bootstrap_95_percentile": [
+        1.0164986324893406,
+        1.1310537647886005
+      ]
+    }
+  }
+}

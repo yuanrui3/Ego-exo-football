@@ -1,0 +1,27 @@
+{
+  "registered_utc": "2026-12-08T04:55:06Z",
+  "question": "Across all remaining unused matches in the same public SkillCorner A-League release, does the frozen heading-based rule improve how well outfield pass incompletions are ranked?",
+  "source_commit": "4340d274572876239c154c90bc507a9b3250a656",
+  "catalog_sha256": "4dd7a62f966046a8fde2563e69fd044997d471b213118aed436cb23ab1fdfad0",
+  "historical_cohort": [1874553,1886347,1899585,1925299,1927964,1959846,1986691,1996436,2006229,1996435,2016236,2017461],
+  "previous_external_match": 2006363,
+  "match_ids": [1953632,2007448,2007721,2010085,2011166,2013725,2015213],
+  "fixtures": {
+    "1953632": "Central Coast Mariners vs Melbourne City",
+    "2007448": "Perth Glory vs Brisbane Roar",
+    "2007721": "Auckland FC vs Central Coast Mariners",
+    "2010085": "Melbourne City vs Central Coast Mariners",
+    "2011166": "Wellington Phoenix vs Melbourne Victory",
+    "2013725": "Western United vs Sydney FC",
+    "2015213": "Western United vs Auckland FC"
+  },
+  "inclusion": "The pinned catalog has 20 IDs. Exclude the 12 prior training/development/evaluation matches and the separately scored first external fixture. Register all 7 remaining IDs before inspecting their events. ID 1953632 has published files and a catalog status of not_started. If verifiable files contain valid period and tracking metadata and evaluable labeled passes, include it in the primary and also report a sensitivity restricted to the six fixtures with closed status. Log any unavailable data or one-class games. Never replace a fixture.",
+  "prior_freeze_sha256": "c10307f2bb0321271591fc6bdf1d4c703a5ac6849835e3c92605013968176fb2",
+  "previous_evaluator_sha256": "ea115311cdb7a9df35f58909f0d728244c49c66b122c75bcda15e867d2ef5691",
+  "selected_mode": "head_wide",
+  "comparator": "movement_causal",
+  "population": "Same retained release-time passes and confirmed outfield passer role filter as the first external test. Both arms use identical events; assess open-lane ranking on identical menus only. Neither pose nor new pass outcomes may enter training or calibration. Use observed outcomes to evaluate the fixed predictions.",
+  "primary": "For the frozen hybrid pass-risk probe, compute average precision separately under the two visibility rules within each fixture. Take the unweighted arithmetic mean of the paired AP differences across evaluable games; each fixture counts once. Primary support requires positive lower bound of a two-sided 95% match-bootstrap interval. Report number improved, full range, median and all leave-one-game-out means.",
+  "uncertainty": "Resample full fixtures with replacement 20,000 times for the equal-game mean. Use 2,000 paired 60-second temporal-block samples within each fixture for individual-match intervals and stratified within-fixture blocks for pooled-pass AP. Fixed seed 20261208. Report number of independent fixture units as well as repeated passes.",
+  "secondary": "Pooled pass AP; Brier score, log loss and matched open-lane selection for both frozen scorers; six-closed-fixture sensitivity; first previously scored external match only as a separate reference. Interpret in this league, season and provider. No direct head-angle reference for these fixtures."
+}

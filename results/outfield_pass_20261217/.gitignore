@@ -1,0 +1,23 @@
+# Never stage private experiment inputs or per-attempt records.
+private/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.csv
+*.jsonl*
+*.bz2
+*.gz
+*.zip
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.parquet
+*.part
+*.log
+.env*
+raw/
+cache/
+weights/

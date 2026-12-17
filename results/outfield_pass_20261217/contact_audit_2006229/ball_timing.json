@@ -1,0 +1,59 @@
+{
+  "match_id": 2006229,
+  "n": 24,
+  "provider_replays_verified": 24,
+  "independent_video_contacts": 0,
+  "cutoff_m": 0.47465288696018776,
+  "counts": {
+    "original": {
+      "quiet": 14,
+      "named": 10
+    },
+    "status": {
+      "estimated": 20,
+      "no_clear_peak": 4
+    },
+    "minus_100ms": {
+      "both_quiet": 13,
+      "same_target": 10,
+      "quiet_to_target": 1
+    },
+    "minus_200ms": {
+      "both_quiet": 12,
+      "quiet_to_target": 2,
+      "same_target": 9,
+      "target_to_quiet": 1
+    },
+    "at_peak": {
+      "both_quiet": 10,
+      "same_target": 10
+    },
+    "one_tick_before": {
+      "both_quiet": 9,
+      "same_target": 10,
+      "quiet_to_target": 1
+    },
+    "one_tick_after": {
+      "both_quiet": 10,
+      "same_target": 10
+    },
+    "interval": {
+      "same_advice": 19,
+      "uncertain_verdict": 1
+    },
+    "raw_peak_offset_ms": {
+      "0": 11,
+      "100": 5,
+      "200": 1,
+      "-100": 3
+    },
+    "earlier_peaks_only": {
+      "same_target": 1,
+      "both_quiet": 2
+    }
+  },
+  "scope": "Tracking proxy only. All quiz cutoffs capped at the archived release. Positive offsets leave the original cutoff in place. One tick is 100 ms.",
+  "sample_sha256": "27872e2b3a0338cd79b96c40bbe5f2585e1a171462c07ef5f5faa12501de19d5",
+  "scorer_sha256": "9b03075885df20d423a6c0aee3407b8f2bff262624f769970f180deabcc756b7",
+  "analysis_sha256": "a88c975c50cecc2edc628522b91cb15ddc3fe79817e166ba0c3d15c5a751ec71"
+}

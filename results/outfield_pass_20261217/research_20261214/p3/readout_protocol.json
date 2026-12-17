@@ -1,0 +1,9 @@
+{
+  "basis": "Secondary analysis after the frozen inference ablation passed its development gate; development outcomes have already been seen.",
+  "fit": [1874553,1886347,1899585,1925299,1927964,1959846],
+  "development": [1986691,1996436,2006229],
+  "encoder": "Use archived leave-one-fit-match-out models for each training game's features, the full six-match ensemble for development. Same player and ball observation contract and one-second labels as protocol.json. Freeze all encoders.",
+  "heads": "Fit two equally sized Ridge regressions with the same rows, target, fixed alpha=1, feature standardization, one solve and no tuning. Both predict realized clearance minus present remembered clearance. Both get the same memory-scorer features (current remembered clearance and memory-CV forecast). Only the seven predicted action consequences change: from the identical ensemble exposed to its current packet or full memory. The target uses full tracking only in training/evaluation. Zero updates to original models.",
+  "uncertainty": "On out-of-fold fit defender forecasts split the model's +1 s uncertainty score at its quartiles. Compute 80th percentile of actual distance error in each fit bin; test achieved coverage and mean radius on development. Descriptive calibration, no coverage guarantee.",
+  "gate": "For an outfield quiz change require better open-lane selection on mixed menus than both the scorer-only and current CV controls in each development game and lower pooled clearance regret. No external games released for this analysis."
+}

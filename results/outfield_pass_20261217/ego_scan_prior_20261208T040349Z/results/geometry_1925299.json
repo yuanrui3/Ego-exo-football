@@ -1,0 +1,180 @@
+{
+  "match_id": 1925299,
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261208,
+    "unit_seconds": 60,
+    "stratification": "within period of this single match"
+  },
+  "angles": {
+    "total_pose_observations_25hz": 1538821,
+    "head": {
+      "all": {
+        "n": 1530939,
+        "movement_mean_deg": 44.57218438777606,
+        "movement_median_deg": 32.663333892822266,
+        "predicted_mean_deg": 21.60249663010713,
+        "predicted_median_deg": 13.681619644165039,
+        "mean_error_reduction_deg": {
+          "n": 1530939,
+          "n_blocks": 100,
+          "gain": 22.969687757668932,
+          "ci95": [
+            22.06619616955844,
+            23.810644203076713
+          ]
+        }
+      },
+      "moving": {
+        "n": 1228654,
+        "movement_mean_deg": 47.827588556208454,
+        "movement_median_deg": 36.606231689453125,
+        "predicted_mean_deg": 20.51129630265223,
+        "predicted_median_deg": 13.275517463684082,
+        "mean_error_reduction_deg": {
+          "n": 1228654,
+          "n_blocks": 100,
+          "gain": 27.316292253556227,
+          "ci95": [
+            26.342807588812285,
+            28.286126804618892
+          ]
+        }
+      }
+    },
+    "moving_scan_over_60deg": {
+      "n": 1228654,
+      "actual_scans": 343139,
+      "predicted_scans": 271421,
+      "true_positives": 222463,
+      "recall": 0.6483174456998476,
+      "precision": 0.819623389494549
+    },
+    "torso": {
+      "all": {
+        "n": 1530939,
+        "movement_mean_deg": 34.85060899627325,
+        "movement_median_deg": 20.447092056274414,
+        "predicted_mean_deg": 20.809500952355215,
+        "predicted_median_deg": 13.605544090270996,
+        "mean_error_reduction_deg": {
+          "n": 1530939,
+          "n_blocks": 100,
+          "gain": 14.041108043918054,
+          "ci95": [
+            13.476118342516365,
+            14.579852386430066
+          ]
+        }
+      },
+      "moving": {
+        "n": 1228654,
+        "movement_mean_deg": 34.77887240231864,
+        "movement_median_deg": 19.420286178588867,
+        "predicted_mean_deg": 19.40619003793853,
+        "predicted_median_deg": 12.865589141845703,
+        "mean_error_reduction_deg": {
+          "n": 1228654,
+          "n_blocks": 100,
+          "gain": 15.372682364380124,
+          "ci95": [
+            14.635956002421642,
+            16.071684174768574
+          ]
+        }
+      }
+    }
+  },
+  "pass_release": {
+    "retained_passes": 907,
+    "pose_resolved_passes": 869,
+    "selected_mode": null,
+    "methods": {
+      "movement": {
+        "n_all_defined": 854,
+        "n_paired": 854,
+        "all_mean_jaccard": 0.5704639071126498,
+        "paired_mean_jaccard": 0.5704639071126498,
+        "paired_movement_mean": 0.5704639071126498,
+        "jaccard_gain": {
+          "n": 854,
+          "n_blocks": 90,
+          "gain": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "fraction_of_gap_to_perfect": 0.0
+      },
+      "head": {
+        "n_all_defined": 863,
+        "n_paired": 853,
+        "all_mean_jaccard": 0.6815117142206207,
+        "paired_mean_jaccard": 0.6895013005538051,
+        "paired_movement_mean": 0.5711326807434971,
+        "jaccard_gain": {
+          "n": 853,
+          "n_blocks": 90,
+          "gain": 0.11836861981030804,
+          "ci95": [
+            0.09579997791075769,
+            0.1409821709040268
+          ]
+        },
+        "fraction_of_gap_to_perfect": 0.2760028906271416
+      },
+      "torso": {
+        "n_all_defined": 860,
+        "n_paired": 852,
+        "all_mean_jaccard": 0.6735528907177333,
+        "paired_mean_jaccard": 0.6798773310061629,
+        "paired_movement_mean": 0.5718030242654965,
+        "jaccard_gain": {
+          "n": 852,
+          "n_blocks": 90,
+          "gain": 0.10807430674066636,
+          "ci95": [
+            0.08700674318937672,
+            0.12966416103047812
+          ]
+        },
+        "fraction_of_gap_to_perfect": 0.25239390482681995
+      },
+      "head_wide": {
+        "n_all_defined": 863,
+        "n_paired": 853,
+        "all_mean_jaccard": 0.675501279688335,
+        "paired_mean_jaccard": 0.6834204037175066,
+        "paired_movement_mean": 0.5711326807434971,
+        "jaccard_gain": {
+          "n": 853,
+          "n_blocks": 90,
+          "gain": 0.11228772297400959,
+          "ci95": [
+            0.08910384764773303,
+            0.13658028310393863
+          ]
+        },
+        "fraction_of_gap_to_perfect": 0.2618239206677599
+      },
+      "measured_torso": {
+        "n_all_defined": 857,
+        "n_paired": 851,
+        "all_mean_jaccard": 0.7860668310948465,
+        "paired_mean_jaccard": 0.791609017918077,
+        "paired_movement_mean": 0.5724749432129295,
+        "jaccard_gain": {
+          "n": 851,
+          "n_blocks": 90,
+          "gain": 0.21913407470514754,
+          "ci95": [
+            0.19165210772693084,
+            0.24604853602796353
+          ]
+        },
+        "fraction_of_gap_to_perfect": 0.5125642841895174
+      }
+    }
+  }
+}

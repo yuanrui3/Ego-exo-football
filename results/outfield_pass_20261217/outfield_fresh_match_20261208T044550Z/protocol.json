@@ -1,0 +1,21 @@
+{
+  "question": "Does the frozen head-orientation visibility rule improve release-frame pass-risk predictions for outfield players on an unused A-League match?",
+  "registered_utc": "2026-12-08T04:46:50Z",
+  "match_id": 2006363,
+  "fixture": "Melbourne Victory vs Central Coast Mariners, 2025-03-08",
+  "source_commit": "4340d274572876239c154c90bc507a9b3250a656",
+  "catalog_sha256": "4dd7a62f966046a8fde2563e69fd044997d471b213118aed436cb23ab1fdfad0",
+  "selection": "Earliest kickoff among provider-closed fixtures in the pinned catalog outside all twelve previous fit, development and evaluation matches. Chosen solely by metadata, before reading this fixture's event outcomes, track or lineup. Exactly one fixture; no fallback based on performance.",
+  "provider_closed_means": "Match completed",
+  "unused_completed_ids_by_kickoff": [2006363, 2007448, 2007721, 2010085, 2011166, 2013725, 2015213],
+  "prior_freeze_sha256": "c10307f2bb0321271591fc6bdf1d4c703a5ac6849835e3c92605013968176fb2",
+  "selected_mode": "head_wide",
+  "reference_mode": "movement_causal",
+  "models": "Use the frozen learned 2D head estimator plus the uncertainty-dependent field of view, the archived full-fit defender encoders and restored pass-risk probes at their frozen temperatures. No fitting, model selection or calibration on this fixture.",
+  "primary_population": "Eligible frame-synchronized open-play pass attempts with a passer assigned to the outfield playing-position groups Central Defender, Full Back, Midfield, Wide Attacker or Center Forward. Exclude GK and unclassified roles from the primary. Retain all eligible roles in the secondary to compare with the earlier study.",
+  "primary_endpoint": "Paired change in average precision for predicting observed pass incompletion, hybrid_ssl_rel_hgb, learned minus movement. Score both modes on the same passes. Support for improvement in this match requires a positive lower bound of the two-sided 95% paired interval.",
+  "secondary_endpoints": ["Hybrid Brier score and negative log likelihood", "Constant-velocity pass-risk probe AP, Brier and negative log likelihood", "Top-1 selection of an open lane using the archived geometry at +0.8 s among matched alternative menus", "All eligible passes under the archived filter"],
+  "uncertainty": "2,000 paired 60-second temporal-block bootstrap replicates using the frozen downstream comparison method and seed. The unit of external replication is one match.",
+  "pose_reference": "The only two fixtures in the public pose release were used previously. This fixture supplies observed pass outcomes and tracking for evaluating open lanes; it supplies no measured head angles.",
+  "inputs": "Only the three required files for the registered fixture. Verify ordinary files against their pinned Git blobs and tracking against the Git LFS pointer size and SHA-256. All downloaded match data and per-row state stay under private/."
+}

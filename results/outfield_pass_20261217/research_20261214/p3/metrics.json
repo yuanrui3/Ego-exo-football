@@ -1,0 +1,281 @@
+{
+  "games": {
+    "1986691": {
+      "coverage": {
+        "retained_source": 762,
+        "outfield": 724,
+        "actor_detected": 713,
+        "live_menus": 393,
+        "gradeable_menus": 393
+      },
+      "menus": 393,
+      "mixed": 251,
+      "target_in_menu": 248,
+      "arms": {
+        "current_cv": {
+          "open_picks_mixed": 215,
+          "open_rate_mixed": 0.8565737051792829,
+          "regret_m": 0.24398938261218955,
+          "target_top1": 0.532258064516129,
+          "target_mrr": 0.7350518433179724
+        },
+        "memory_cv": {
+          "open_picks_mixed": 213,
+          "open_rate_mixed": 0.848605577689243,
+          "regret_m": 0.26256906811820946,
+          "target_top1": 0.5524193548387096,
+          "target_mrr": 0.745468509984639
+        },
+        "memory_in_scorer_only": {
+          "open_picks_mixed": 195,
+          "open_rate_mixed": 0.7768924302788844,
+          "regret_m": 0.4366342158793796,
+          "target_top1": 0.5846774193548387,
+          "target_mrr": 0.7668106758832565
+        },
+        "memory_in_scorer_and_forecast": {
+          "open_picks_mixed": 210,
+          "open_rate_mixed": 0.8366533864541833,
+          "regret_m": 0.29662671495636606,
+          "target_top1": 0.6370967741935484,
+          "target_mrr": 0.7979934715821813
+        }
+      },
+      "changed_mixed_outcome": 29,
+      "forecast_errors_by_age": {
+        "visible": {
+          "n": 1351,
+          "cv_mae_m": 0.9771745836068014,
+          "learned_mae_m": 0.9085633339137759,
+          "mean_uncertainty_score": 0.28677613745346325
+        },
+        "stale_up_to_1s": {
+          "n": 278,
+          "cv_mae_m": 2.1117607209637685,
+          "learned_mae_m": 1.7688806203679206,
+          "mean_uncertainty_score": 0.28860454368505545
+        },
+        "stale_1_to_3s": {
+          "n": 316,
+          "cv_mae_m": 4.92932562289267,
+          "learned_mae_m": 3.420399007471786,
+          "mean_uncertainty_score": 0.3322418839493884
+        },
+        "stale_over_3s": {
+          "n": 350,
+          "cv_mae_m": 18.33061249460836,
+          "learned_mae_m": 8.79946439429493,
+          "mean_uncertainty_score": 0.7872918018272945
+        }
+      }
+    },
+    "1996436": {
+      "coverage": {
+        "retained_source": 657,
+        "outfield": 636,
+        "actor_detected": 618,
+        "live_menus": 354,
+        "gradeable_menus": 354
+      },
+      "menus": 354,
+      "mixed": 200,
+      "target_in_menu": 241,
+      "arms": {
+        "current_cv": {
+          "open_picks_mixed": 162,
+          "open_rate_mixed": 0.81,
+          "regret_m": 0.25254686993394193,
+          "target_top1": 0.5435684647302904,
+          "target_mrr": 0.725874333135744
+        },
+        "memory_cv": {
+          "open_picks_mixed": 157,
+          "open_rate_mixed": 0.785,
+          "regret_m": 0.3083656155372744,
+          "target_top1": 0.5062240663900415,
+          "target_mrr": 0.6971053151551078
+        },
+        "memory_in_scorer_only": {
+          "open_picks_mixed": 138,
+          "open_rate_mixed": 0.69,
+          "regret_m": 0.5592134245329321,
+          "target_top1": 0.4979253112033195,
+          "target_mrr": 0.7039814265955345
+        },
+        "memory_in_scorer_and_forecast": {
+          "open_picks_mixed": 151,
+          "open_rate_mixed": 0.755,
+          "regret_m": 0.34204243315057564,
+          "target_top1": 0.6390041493775933,
+          "target_mrr": 0.7914641375222288
+        }
+      },
+      "changed_mixed_outcome": 23,
+      "forecast_errors_by_age": {
+        "visible": {
+          "n": 1098,
+          "cv_mae_m": 0.9996513716333331,
+          "learned_mae_m": 0.9615250624830536,
+          "mean_uncertainty_score": 0.2866759208490723
+        },
+        "stale_up_to_1s": {
+          "n": 290,
+          "cv_mae_m": 1.9090026911619784,
+          "learned_mae_m": 1.6194576430201242,
+          "mean_uncertainty_score": 0.28938580566439137
+        },
+        "stale_1_to_3s": {
+          "n": 339,
+          "cv_mae_m": 5.440607848155761,
+          "learned_mae_m": 3.613118233983856,
+          "mean_uncertainty_score": 0.33838287250833876
+        },
+        "stale_over_3s": {
+          "n": 368,
+          "cv_mae_m": 17.671030910642546,
+          "learned_mae_m": 8.61636047963197,
+          "mean_uncertainty_score": 0.7789169539414023
+        }
+      }
+    },
+    "2006229": {
+      "coverage": {
+        "retained_source": 859,
+        "outfield": 801,
+        "actor_detected": 780,
+        "live_menus": 464,
+        "gradeable_menus": 464
+      },
+      "menus": 464,
+      "mixed": 303,
+      "target_in_menu": 298,
+      "arms": {
+        "current_cv": {
+          "open_picks_mixed": 258,
+          "open_rate_mixed": 0.8514851485148515,
+          "regret_m": 0.2765982813555105,
+          "target_top1": 0.47315436241610737,
+          "target_mrr": 0.6848993288590604
+        },
+        "memory_cv": {
+          "open_picks_mixed": 251,
+          "open_rate_mixed": 0.8283828382838284,
+          "regret_m": 0.30557612995295946,
+          "target_top1": 0.47651006711409394,
+          "target_mrr": 0.6851230425055929
+        },
+        "memory_in_scorer_only": {
+          "open_picks_mixed": 223,
+          "open_rate_mixed": 0.735973597359736,
+          "regret_m": 0.4749256964965627,
+          "target_top1": 0.5,
+          "target_mrr": 0.705684723553851
+        },
+        "memory_in_scorer_and_forecast": {
+          "open_picks_mixed": 239,
+          "open_rate_mixed": 0.7887788778877888,
+          "regret_m": 0.35059623635406123,
+          "target_top1": 0.5637583892617449,
+          "target_mrr": 0.741870405880473
+        }
+      },
+      "changed_mixed_outcome": 38,
+      "forecast_errors_by_age": {
+        "visible": {
+          "n": 1497,
+          "cv_mae_m": 1.1011746111976426,
+          "learned_mae_m": 1.0114892103955107,
+          "mean_uncertainty_score": 0.28661320853727057
+        },
+        "stale_up_to_1s": {
+          "n": 337,
+          "cv_mae_m": 1.8497115363202432,
+          "learned_mae_m": 1.5556011708653739,
+          "mean_uncertainty_score": 0.28879474249367193
+        },
+        "stale_1_to_3s": {
+          "n": 474,
+          "cv_mae_m": 5.152902034388994,
+          "learned_mae_m": 3.6697236960634663,
+          "mean_uncertainty_score": 0.34198590616385144
+        },
+        "stale_over_3s": {
+          "n": 436,
+          "cv_mae_m": 18.63724284598171,
+          "learned_mae_m": 9.122399121819768,
+          "mean_uncertainty_score": 0.7881435754649136
+        }
+      }
+    }
+  },
+  "pooled": {
+    "menus": 1211,
+    "mixed": 754,
+    "target_in_menu": 787,
+    "arms": {
+      "current_cv": {
+        "open_picks_mixed": 635,
+        "open_rate_mixed": 0.8421750663129973,
+        "regret_m": 0.2589851543122732,
+        "target_top1": 0.5133418043202033,
+        "target_mrr": 0.7132510437465964
+      },
+      "memory_cv": {
+        "open_picks_mixed": 621,
+        "open_rate_mixed": 0.8236074270557029,
+        "regret_m": 0.29243467875212603,
+        "target_top1": 0.5095298602287166,
+        "target_mrr": 0.7078084346826405
+      },
+      "memory_in_scorer_only": {
+        "open_picks_mixed": 556,
+        "open_rate_mixed": 0.7374005305039788,
+        "regret_m": 0.4871381687032694,
+        "target_top1": 0.5260482846251588,
+        "target_mrr": 0.7244251830338235
+      },
+      "memory_in_scorer_and_forecast": {
+        "open_picks_mixed": 600,
+        "open_rate_mixed": 0.7957559681697612,
+        "regret_m": 0.33058131625222137,
+        "target_top1": 0.6099110546378653,
+        "target_mrr": 0.7747428450414473
+      }
+    },
+    "changed_mixed_outcome": 90,
+    "forecast_errors_by_age": {
+      "visible": {
+        "n": 3946,
+        "cv_mae_m": 1.030470973509645,
+        "learned_mae_m": 0.962347422880381,
+        "mean_uncertainty_score": 0.28668644094581963
+      },
+      "stale_up_to_1s": {
+        "n": 905,
+        "cv_mae_m": 1.9492077885136172,
+        "learned_mae_m": 1.6415791420107726,
+        "mean_uncertainty_score": 0.2889257182403164
+      },
+      "stale_1_to_3s": {
+        "n": 1129,
+        "cv_mae_m": 5.176712596686688,
+        "learned_mae_m": 3.5829426037340077,
+        "mean_uncertainty_score": 0.3381767481222313
+      },
+      "stale_over_3s": {
+        "n": 1154,
+        "cv_mae_m": 18.236127928143336,
+        "learned_mae_m": 8.86308423883987,
+        "mean_uncertainty_score": 0.7849429537198366
+      }
+    }
+  },
+  "match_equal_gain_mixed": 0.0591887455677839,
+  "exact_three_match_bootstrap_percentiles": [
+    0.054312343584956096,
+    0.06386487383798146
+  ],
+  "pass_gate": true,
+  "wall_seconds": 3.4947876000078395,
+  "protocol_sha256": "f73a60667684eeb6c7a21bf25c572731af78b53a698d5308f427634d03072d4d"
+}

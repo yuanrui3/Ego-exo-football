@@ -1,0 +1,21 @@
+{
+  "question": "Does receiver context improve prediction of a productive next action and selection of safe attacking opportunities?",
+  "fit": [1874553, 1886347, 1899585, 1925299, 1927964, 1959846],
+  "development": [1986691, 1996436, 2006229],
+  "scope": "Exploratory development study. Freeze this specification before scoring. Use only the original six fit and three development games. No refit of the archived scorer or margin.",
+  "observer": "P2 detection-restricted movement observer through the annotated release, 120 degrees and 50 m. Require a detected outfield passer. Use only players seen within 1 second for new features, at least one recent opponent, and receiver estimates in bounds now and at +0.8 s. Roles, query time and original release menus are supplied context. No receiver labels, future rows or provider value scores as features.",
+  "factual_target": "Outfield pass attempts to supported targets. A positive requires completion followed by a shot by the receiver within 5 s of receipt or a second successful pass released within that time reaching a teammate other than the original passer at least 10 m upfield of the original passer's release. Verify adjacent same-half receptions within 5 s of each pass. First incompletions count zero. Exclude broken or indeterminate links. Only attempted passes contribute labels.",
+  "models": "Standardized L2 logistic regression, C=1, lbfgs, 1000 iterations, no weighting or calibration tuning. Nested position and projected lane geometry, then receiver space, then pressure, then onward options. Score the same supported attempted passes on each development game using Brier, average precision and log loss. Fit independently of frozen risk scores.",
+  "forecast": "Linear motion from last observed position and velocity. Project to +0.8 s, +1.2 s and +1.6 s. Receiver space uses nearest defender distance and number within 5 m at +0.8 s. Pressure uses distance lost over the next 0.4 s and maximum local radial closing speed within 10 m. Onward options exclude receiver and passer, require an in-bounds endpoint at +1.6 s at least 5 m ahead of the receiver at +0.8 s, at most 25 m away and more than 1.8 m from projected opponents along the segment. Include count, strongest net depth and number reaching +10 m from the original passer.",
+  "policy": "Use the exact 772 archived issued outfield decisions. Keep first choice if unsupported. Compare the first with supported alternatives having original projected clearance above 1.8 m and frozen incompletion estimate at most 0.05 higher. Compare maximum depth and each nested model behind the same constraint. Select maximum predicted continuation with first choice winning ties, then original order. Never use the actual target or grade to select. Keep unchanged rows and report switches separately.",
+  "offline": "Independently grade initial lane against tracking at +0.8 s, all 11 defenders. Attacking opportunity requires a clear first lane plus at least one geometrically clear forward outlet reaching net +10 m on measured trajectories at +1.6 s, with the same exclusions, distance and bounds. Require a full team at +1.6 s and complete opponent tracks at the relevant frames. Also report depth, space and pressure separately. This is a structural proxy. Actual pass outcomes are unknown for unplayed candidates.",
+  "gate": "Continue only if full features improve pooled factual Brier and AP over position, raise clear attacking opportunity rate above both frozen and position on common decisions, switch at least 10 choices per game and lose at most 5 percentage points of clear first lanes on pooled switches and overall. Any failure prevents adoption. Describe 27 ordered resamples of whole games for paired differences, alongside per-game counts. No newly held-out claims.",
+  "max_age_s": 1.0,
+  "radius_m": 1.8,
+  "max_risk_delta": 0.05,
+  "max_clear_loss_pp": 5.0,
+  "min_switches_per_game": 10,
+  "outlet_max_m": 25.0,
+  "outlet_min_forward_m": 5.0,
+  "net_gain_m": 10.0
+}

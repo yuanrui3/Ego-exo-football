@@ -1,0 +1,72 @@
+{
+  "match_id": 2006363,
+  "results_sha256": "d762d652c6ff399e01ebaba1abe31130f75f5c57a8062e668f268e44891e079e",
+  "verified_options": 1580,
+  "max_distance_discrepancy_m": 2.0582929927126514e-06,
+  "all": {
+    "releases": 842,
+    "eligible": 613,
+    "original": {
+      "issued": 293,
+      "blocked": 86,
+      "another_clearest": 63,
+      "strictly_clearest": 218,
+      "tied_for_clearest": 12
+    },
+    "floor": {
+      "issued": 275,
+      "blocked": 76,
+      "another_clearest": 58,
+      "strictly_clearest": 205,
+      "tied_for_clearest": 12
+    },
+    "raised_margin": {
+      "issued": 278,
+      "blocked": 81,
+      "another_clearest": 59,
+      "strictly_clearest": 208,
+      "tied_for_clearest": 11
+    },
+    "within_match_equal_count": {
+      "issued": 275,
+      "blocked": 80,
+      "strictly_clearest": 206,
+      "another_clearest": 58,
+      "tied_for_clearest": 11
+    },
+    "original_withheld_blocked": 172
+  },
+  "outfield": {
+    "releases": 801,
+    "eligible": 591,
+    "original": {
+      "issued": 277,
+      "blocked": 86,
+      "another_clearest": 61,
+      "strictly_clearest": 204,
+      "tied_for_clearest": 12
+    },
+    "floor": {
+      "issued": 259,
+      "blocked": 76,
+      "another_clearest": 56,
+      "strictly_clearest": 191,
+      "tied_for_clearest": 12
+    },
+    "raised_margin": {
+      "issued": 263,
+      "blocked": 81,
+      "another_clearest": 57,
+      "strictly_clearest": 195,
+      "tied_for_clearest": 11
+    },
+    "within_match_equal_count": {
+      "issued": 259,
+      "blocked": 80,
+      "strictly_clearest": 192,
+      "another_clearest": 56,
+      "tied_for_clearest": 11
+    },
+    "original_withheld_blocked": 169
+  }
+}

@@ -1,0 +1,178 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passing decisions · When does the ball arrive?</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ee;color:#142f32;font:16px/1.5 system-ui, sans-serif}
+main{margin:auto;max-width:1060px;padding:42px 5vw}header{font-size:.75rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:#216567}
+h1{font:normal clamp(2rem,5vw,3.25rem)/1.07 Georgia,serif;letter-spacing:-.025em;margin:18px 0}
+p{max-width:80ch;color:#40565a;margin:10px 0 19px}b{color:#143539}
+input{position:absolute;opacity:0;width:1px;height:1px}label{display:inline-block;cursor:pointer;
+background:#fcfcfa;border:1px solid #b9c9c3;border-radius:30px;padding:7px 14px;margin:0 7px 7px 0;font-size:.9rem}
+input:focus-visible+label{outline:3px solid #235ecf;outline-offset:2px}
+input:checked+label{color:white;background:#174847;border-color:#174847}
+section{display:none;margin:20px 0}h2{font-size:1.23rem;margin-bottom:6px}h3{font-size:1.03rem;margin:0 0 12px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(325px,100%),1fr));gap:16px}
+article{background:white;border:1px solid #dce2dc;border-radius:14px;padding:21px 24px;box-shadow:0 2px 4px #30513e08}
+.axis,small{display:flex;flex-wrap:wrap;gap:3px;justify-content:space-between;color:#516669;font-size:.78rem}
+.row{padding:12px 0 14px;border-top:1px solid #e4e9e7;font-variant-numeric:tabular-nums}
+.row:last-child{padding-bottom:0}.track{height:14px;background:#edf1ee;margin:9px 0;position:relative}
+.track:after{content:'';position:absolute;left:50%;height:22px;top:-4px;border-left:1px solid #34575a}
+i{display:block;position:absolute;top:0;height:100%;background:currentColor}
+.positive{color:#007667}.negative{color:#ba452d}strong{float:right}
+footer{font-size:.89rem}summary{cursor:pointer;font-weight:650}a{color:#106255}
+@media (max-width:490px){main{padding:24px 16px}article{padding:16px}.row{font-size:.9rem}label{font-size:.82rem}}
+#replay:checked ~ #soft_vs_frozen:checked ~ #replay_soft_vs_frozen{display:block}#replay:checked ~ #hard_vs_frozen:checked ~ #replay_hard_vs_frozen{display:block}#replay:checked ~ #full_vs_frozen:checked ~ #replay_full_vs_frozen{display:block}#replay:checked ~ #soft_vs_hard:checked ~ #replay_soft_vs_hard{display:block}#six_closed:checked ~ #soft_vs_frozen:checked ~ #six_closed_soft_vs_frozen{display:block}#six_closed:checked ~ #hard_vs_frozen:checked ~ #six_closed_hard_vs_frozen{display:block}#six_closed:checked ~ #full_vs_frozen:checked ~ #six_closed_full_vs_frozen{display:block}#six_closed:checked ~ #soft_vs_hard:checked ~ #six_closed_soft_vs_hard{display:block}</style><main><header>Ego–Exo Football &nbsp; / &nbsp; A-League replay &nbsp; / &nbsp; 16 Dec 2026</header>
+<h1>When does the ball arrive?</h1>
+<p>Allow more time for longer passes and the safety verdict changes. Choose a comparison to see what happens to the <b>same decisions</b> under two timing assumptions.</p>
+<input type="radio" name="games" id="replay" checked ><label for="replay">All seven games</label><input type="radio" name="games" id="six_closed" ><label for="six_closed">Six confirmed games</label><div class="break"></div><input type="radio" name="model" id="soft_vs_frozen" checked ><label for="soft_vs_frozen">Gradual vs safest</label><input type="radio" name="model" id="hard_vs_frozen" ><label for="hard_vs_frozen">25 m vs safest</label><input type="radio" name="model" id="full_vs_frozen" ><label for="full_vs_frozen">Full vs safest</label><input type="radio" name="model" id="soft_vs_hard" ><label for="soft_vs_hard">Gradual vs 25 m</label><div class="break"></div><section id="replay_soft_vs_frozen"><h2>Gradual distance weighting compared with minimum frozen risk</h2>
+            <p>They chose different receivers on <b>496 of 3,382</b> decisions.
+            Both charts grade only those 496. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="positive">+1.2 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:3.024%"></i></div>
+        <small>386 → 392 of 496<span>95% interval [-0.9, +4.8]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+17.3 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:43.347%"></i></div>
+        <small>143 → 229 of 496<span>95% interval [+14.7, +20.6]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+9.5 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:23.690%"></i></div>
+        <small>246 → 293 of 496<span>95% interval [+6.4, +13.4]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-7.7 pp</strong></div>
+        <div class="track"><i class="negative" style="left:30.847%;width:19.153%"></i></div>
+        <small>382 → 344 of 496<span>95% interval [-11.6, -2.9]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+6.9 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:17.137%"></i></div>
+        <small>148 → 182 of 496<span>95% interval [+1.2, +12.9]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="negative">-0.4 pp</strong></div>
+        <div class="track"><i class="negative" style="left:48.992%;width:1.008%"></i></div>
+        <small>263 → 261 of 496<span>95% interval [-4.3, +5.6]</span></small></div></article></div></section><section id="replay_hard_vs_frozen"><h2>25 m outlet model compared with minimum frozen risk</h2>
+            <p>They chose different receivers on <b>456 of 3,382</b> decisions.
+            Both charts grade only those 456. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-2.0 pp</strong></div>
+        <div class="track"><i class="negative" style="left:45.066%;width:4.934%"></i></div>
+        <small>359 → 350 of 456<span>95% interval [-4.8, +0.5]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+17.5 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:43.860%"></i></div>
+        <small>127 → 207 of 456<span>95% interval [+13.6, +21.7]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+7.9 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:19.737%"></i></div>
+        <small>233 → 269 of 456<span>95% interval [+3.6, +11.5]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-9.2 pp</strong></div>
+        <div class="track"><i class="negative" style="left:26.974%;width:23.026%"></i></div>
+        <small>350 → 308 of 456<span>95% interval [-12.1, -6.4]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+4.4 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:10.965%"></i></div>
+        <small>143 → 163 of 456<span>95% interval [-1.9, +11.2]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="negative">-3.7 pp</strong></div>
+        <div class="track"><i class="negative" style="left:40.680%;width:9.320%"></i></div>
+        <small>250 → 233 of 456<span>95% interval [-8.2, +1.8]</span></small></div></article></div></section><section id="replay_full_vs_frozen"><h2>Full tactical model compared with minimum frozen risk</h2>
+            <p>They chose different receivers on <b>509 of 3,382</b> decisions.
+            Both charts grade only those 509. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-2.6 pp</strong></div>
+        <div class="track"><i class="negative" style="left:43.615%;width:6.385%"></i></div>
+        <small>392 → 379 of 509<span>95% interval [-4.9, -0.5]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+15.9 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:39.784%"></i></div>
+        <small>144 → 225 of 509<span>95% interval [+12.7, +19.5]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+8.6 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:21.611%"></i></div>
+        <small>252 → 296 of 509<span>95% interval [+5.6, +12.0]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-8.4 pp</strong></div>
+        <div class="track"><i class="negative" style="left:28.880%;width:21.120%"></i></div>
+        <small>386 → 343 of 509<span>95% interval [-12.1, -4.1]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+2.6 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:6.385%"></i></div>
+        <small>154 → 167 of 509<span>95% interval [-4.3, +10.0]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="negative">-3.1 pp</strong></div>
+        <div class="track"><i class="negative" style="left:42.141%;width:7.859%"></i></div>
+        <small>272 → 256 of 509<span>95% interval [-6.9, +2.2]</span></small></div></article></div></section><section id="replay_soft_vs_hard"><h2>Gradual distance weighting compared with 25 m outlet model</h2>
+            <p>They chose different receivers on <b>168 of 3,382</b> decisions.
+            Both charts grade only those 168. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="positive">+8.9 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:22.321%"></i></div>
+        <small>126 → 141 of 168<span>95% interval [+0.0, +18.8]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+3.6 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:8.929%"></i></div>
+        <small>58 → 64 of 168<span>95% interval [-5.8, +14.5]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+6.5 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:16.369%"></i></div>
+        <small>83 → 94 of 168<span>95% interval [-2.6, +16.2]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="positive">+2.4 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:5.952%"></i></div>
+        <small>127 → 131 of 168<span>95% interval [-4.5, +10.7]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+8.3 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:20.833%"></i></div>
+        <small>52 → 66 of 168<span>95% interval [+3.4, +15.3]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+8.9 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:22.321%"></i></div>
+        <small>88 → 103 of 168<span>95% interval [+2.1, +18.2]</span></small></div></article></div></section><section id="six_closed_soft_vs_frozen"><h2>Gradual distance weighting compared with minimum frozen risk</h2>
+            <p>They chose different receivers on <b>395 of 2,832</b> decisions.
+            Both charts grade only those 395. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="positive">+1.5 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:3.797%"></i></div>
+        <small>302 → 308 of 395<span>95% interval [-1.1, +6.1]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+18.2 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:45.570%"></i></div>
+        <small>106 → 178 of 395<span>95% interval [+15.1, +22.1]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+10.9 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:27.215%"></i></div>
+        <small>185 → 228 of 395<span>95% interval [+8.1, +14.8]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-8.1 pp</strong></div>
+        <div class="track"><i class="negative" style="left:29.747%;width:20.253%"></i></div>
+        <small>299 → 267 of 395<span>95% interval [-12.5, -1.8]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+7.3 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:18.354%"></i></div>
+        <small>108 → 137 of 395<span>95% interval [+0.4, +14.3]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+0.8 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:1.899%"></i></div>
+        <small>200 → 203 of 395<span>95% interval [-4.1, +7.7]</span></small></div></article></div></section><section id="six_closed_hard_vs_frozen"><h2>25 m outlet model compared with minimum frozen risk</h2>
+            <p>They chose different receivers on <b>367 of 2,832</b> decisions.
+            Both charts grade only those 367. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-1.9 pp</strong></div>
+        <div class="track"><i class="negative" style="left:45.232%;width:4.768%"></i></div>
+        <small>285 → 278 of 367<span>95% interval [-5.4, +1.0]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+19.1 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:47.684%"></i></div>
+        <small>97 → 167 of 367<span>95% interval [+15.1, +22.7]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+10.1 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:25.204%"></i></div>
+        <small>178 → 215 of 367<span>95% interval [+7.5, +11.8]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-9.8 pp</strong></div>
+        <div class="track"><i class="negative" style="left:25.477%;width:24.523%"></i></div>
+        <small>279 → 243 of 367<span>95% interval [-12.9, -6.3]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+5.7 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:14.305%"></i></div>
+        <small>106 → 127 of 367<span>95% interval [-2.0, +12.8]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="negative">-1.6 pp</strong></div>
+        <div class="track"><i class="negative" style="left:45.913%;width:4.087%"></i></div>
+        <small>192 → 186 of 367<span>95% interval [-5.9, +3.5]</span></small></div></article></div></section><section id="six_closed_full_vs_frozen"><h2>Full tactical model compared with minimum frozen risk</h2>
+            <p>They chose different receivers on <b>411 of 2,832</b> decisions.
+            Both charts grade only those 411. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-3.2 pp</strong></div>
+        <div class="track"><i class="negative" style="left:42.092%;width:7.908%"></i></div>
+        <small>311 → 298 of 411<span>95% interval [-5.6, -0.8]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+16.3 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:40.754%"></i></div>
+        <small>107 → 174 of 411<span>95% interval [+12.3, +20.5]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+10.0 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:24.939%"></i></div>
+        <small>191 → 232 of 411<span>95% interval [+7.2, +12.9]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="negative">-10.5 pp</strong></div>
+        <div class="track"><i class="negative" style="left:23.844%;width:26.156%"></i></div>
+        <small>310 → 267 of 411<span>95% interval [-12.7, -7.4]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+2.4 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:6.083%"></i></div>
+        <small>114 → 124 of 411<span>95% interval [-5.7, +11.9]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="negative">-2.7 pp</strong></div>
+        <div class="track"><i class="negative" style="left:43.309%;width:6.691%"></i></div>
+        <small>211 → 200 of 411<span>95% interval [-7.3, +3.8]</span></small></div></article></div></section><section id="six_closed_soft_vs_hard"><h2>Gradual distance weighting compared with 25 m outlet model</h2>
+            <p>They chose different receivers on <b>141 of 2,832</b> decisions.
+            Both charts grade only those 141. Counts run from the reference to the candidate.</p>
+            <div class="charts"><article><h3>Fixed at 0.8 s per pass</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="positive">+9.2 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:23.050%"></i></div>
+        <small>103 → 116 of 141<span>95% interval [-1.5, +21.2]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+1.4 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:3.546%"></i></div>
+        <small>47 → 49 of 141<span>95% interval [-8.1, +13.6]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+4.3 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:10.638%"></i></div>
+        <small>68 → 74 of 141<span>95% interval [-4.9, +15.1]</span></small></div></article>
+            <article><h3>Time estimated from distance</h3><div class="axis"><span>−20 pp</span><span>0</span><span>+20 pp</span></div>
+    <div class="row"><div>First lane clear<strong class="positive">+2.8 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:7.092%"></i></div>
+        <small>103 → 107 of 141<span>95% interval [-5.5, +13.0]</span></small></div><div class="row"><div>Clear route · 25 m<strong class="positive">+5.7 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:14.184%"></i></div>
+        <small>43 → 51 of 141<span>95% interval [+2.6, +11.0]</span></small></div><div class="row"><div>Clear route · 35 m<strong class="positive">+6.4 pp</strong></div>
+        <div class="track"><i class="positive" style="left:50.000%;width:15.957%"></i></div>
+        <small>74 → 83 of 141<span>95% interval [+0.6, +15.7]</span></small></div></article></div></section>
+<footer><p>Gains point right. Losses point left. Differences are in percentage points (pp).
+A clear route needs both a clear first lane and a clear forward pass within the stated distance.
+These are positions from recorded play. They cannot establish what would have happened had the player chosen differently.</p>
+<details><summary>How to read the comparison</summary>
+<p>All options start with the lowest estimated failure risk. Challengers need projected clearance above 1.8 m and estimated risk at most 20% and within five points of that minimum.
+The 25 m model uses a hard limit on the receiver’s next pass. Gradual weighting smooths distance, clearance and progress. The full model adds motion and tactical context.</p>
+<p>Fixed timing checks defenders at 0.8 and 1.6 seconds. The exploratory alternative estimates each pass at 0.504 seconds plus 0.057 seconds per metre from tracked completions. Neither checks every point along the ball’s flight. The 95% intervals resample whole games. The six-game view excludes one inconsistent match status.</p></details>
+<p><a href="report.md">Research report</a> &nbsp;·&nbsp; <a href="horizon_check.json">Source tables</a></p></footer></main></html>

@@ -16,6 +16,7 @@ acceptance remains **PARTIAL**. Neither path recommends the best tactical action
 | Completion evidence | [Completion continuation](results/backbone_completion_20261022_handoff.md) | Full-half replay, lazy-window index and unsuccessful matched distillation |
 | Perception and tolerance research | [October 30 research update](results/perception_identity_tolerance_20261030.md) | Stable GPU perception, negative identity-learning results, matched association audit and frozen-model sensitivity; no release-default changes |
 | Codex takeover & Dec 2026 research | [AGENTS.md](AGENTS.md), [Codex takeover guide](docs/codex_takeover/CODEX_TAKEOVER.md), [3D pose & SSL report](results/pose_pass_ssl_20261203/scientific_report.md), [Goalkeeper closeout](results/goalkeeper_research_closeout_20261202/README.md) | Detailed agent handover, closed goalkeeper arc, and 12-match 3D pose/SSL study |
+| Outfield pass research, 8–17 December 2026 | [Study index](results/outfield_pass_20261217/README.md), [Phase 3 decision](results/outfield_pass_20261217/phase3/report.md), [16-game results](results/outfield_pass_20261217/phase3/validation.md) | Head orientation, passing lanes and observed outcomes. Attacking gains remain uncertain. The original release is unchanged. |
 | Historical experiments | Remaining sections below and `results/` | Separate research protocols, not release defaults |
 
 ### Local run and verification

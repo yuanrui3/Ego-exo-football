@@ -1,0 +1,103 @@
+{
+  "match_id": 2006363,
+  "protocol_sha256": "4772e3df9c8979a81583f0071628dcb4e20bddc54a2f08140be6bb0f53d18265",
+  "source_sha256": "ec4cbaaf0564f98c44f56b7bab0e279c945bac276de0fbd6cf31e38791306c29",
+  "menu_sha256": "48823e2f6a47d9c3fdeaaeb07391b050d29c5cc7c1cfd53836e5c5b9ced1182a",
+  "rules": {
+    "original_margin_at_least_m": 0.47465288696018776,
+    "additional_projected_clearance_strictly_over_m": 1.8,
+    "raised_margin_at_least_m": 0.6747008516941269
+  },
+  "all": {
+    "original": {
+      "releases": 842,
+      "eligible": 613,
+      "issued": 293,
+      "issued_graded": 293,
+      "issued_blocked": 86,
+      "withheld": 320,
+      "withheld_graded": 320,
+      "withheld_blocked": 172,
+      "coverage_eligible": 0.47797716150081565,
+      "coverage_releases": 0.3479809976247031,
+      "blocked_rate": 0.2935153583617747,
+      "withheld_blocked_rate": 0.5375
+    },
+    "original_rank": {
+      "strictly_clearest": 218,
+      "tied_for_clearest": 12,
+      "another_clearest": 63,
+      "missing": 0
+    },
+    "floor": {
+      "issued": 275,
+      "graded": 275,
+      "blocked": 76,
+      "blocked_rate": 0.27636363636363637,
+      "coverage_eligible": 0.44861337683523655,
+      "coverage_releases": 0.32660332541567694
+    },
+    "raised_margin": {
+      "issued": 278,
+      "graded": 278,
+      "blocked": 81,
+      "blocked_rate": 0.29136690647482016,
+      "coverage_eligible": 0.4535073409461664,
+      "coverage_releases": 0.33016627078384797
+    },
+    "within_match_equal_count": {
+      "issued": 275,
+      "graded": 275,
+      "blocked": 80,
+      "blocked_rate": 0.2909090909090909,
+      "coverage_eligible": 0.44861337683523655,
+      "coverage_releases": 0.32660332541567694
+    }
+  },
+  "outfield": {
+    "original": {
+      "releases": 801,
+      "eligible": 591,
+      "issued": 277,
+      "issued_graded": 277,
+      "issued_blocked": 86,
+      "withheld": 314,
+      "withheld_graded": 314,
+      "withheld_blocked": 169,
+      "coverage_eligible": 0.4686971235194585,
+      "coverage_releases": 0.34581772784019976,
+      "blocked_rate": 0.3104693140794224,
+      "withheld_blocked_rate": 0.5382165605095541
+    },
+    "original_rank": {
+      "strictly_clearest": 204,
+      "tied_for_clearest": 12,
+      "another_clearest": 61,
+      "missing": 0
+    },
+    "floor": {
+      "issued": 259,
+      "graded": 259,
+      "blocked": 76,
+      "blocked_rate": 0.29343629343629346,
+      "coverage_eligible": 0.43824027072758037,
+      "coverage_releases": 0.3233458177278402
+    },
+    "raised_margin": {
+      "issued": 263,
+      "graded": 263,
+      "blocked": 81,
+      "blocked_rate": 0.30798479087452474,
+      "coverage_eligible": 0.4450084602368866,
+      "coverage_releases": 0.3283395755305868
+    },
+    "within_match_equal_count": {
+      "issued": 259,
+      "graded": 259,
+      "blocked": 80,
+      "blocked_rate": 0.3088803088803089,
+      "coverage_eligible": 0.43824027072758037,
+      "coverage_releases": 0.3233458177278402
+    }
+  }
+}

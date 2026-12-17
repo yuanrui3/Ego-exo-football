@@ -1,0 +1,16 @@
+{
+  "question": "When a passer and the frozen scorer selected different teammates, how often did extra lane space come with a less advanced receiver?",
+  "design": "Descriptive paired replay of the seven previously analyzed games. Reuse archived recommendations without training, tuning or substituting a new target. Keep the original development, sealed and separate eighth fixtures out of the comparison.",
+  "matches": [1953632, 2007448, 2007721, 2010085, 2011166, 2013725, 2015213],
+  "selection": "Count agreements and actual targets outside the scored menu separately. For disagreements require both receivers in the original menu, identical pass identity, and both lane grades. Include successful and unsuccessful passes. Report pooled and per-game counts, with confirmed outfield as the main football interpretation.",
+  "clearance": "Use the existing +0.8 s defender distance to the segment from the release origin to the tracked receiver. A clear lane has distance strictly above 1.8 m. Cross-tabulate the four paired grades. Separately compare continuous distance, including ties.",
+  "progress": "Compare both teammates' signed longitudinal coordinates at release, oriented toward the attacking goal. A gap of at least 5 m in either direction is material for description, adapted from the project's forward-option heuristic. Also count no loss in longitudinal position exactly.",
+  "sensitivity": "Regrade space with all tracked positions at release, and separately check the progress comparison at +0.8 s. Report the subset of outfield disagreements with both receivers directly detected at release and the attempted pass not flagged high. Compare both directions symmetrically. Report same-side exclusive clearance at both instants with no loss in release depth.",
+  "outcomes": "Record completions for the attempted pass only. Illustrate each direction of a material depth difference with the first qualifying outfield pair in listed game and release order where only the model lane graded clear at +0.8 s. Do not select examples by completion.",
+  "uncertainty": "Resample whole games in pairs 10000 times with seed 20261216. Report descriptive percentile intervals for pooled differences of clear rates and signed mean depth. Seven previously seen games cannot confirm a new policy.",
+  "limits": "Full tracking and intended receiver are evaluator information. Neither measured movement after the choice nor player agreement supplies an optimal action label. This analysis evaluates geometry on recorded trajectories. No claim about the result of an unplayed pass.",
+  "material_gap_m": 5,
+  "radius_m": 1.8,
+  "bootstrap_draws": 10000,
+  "seed": 20261216
+}

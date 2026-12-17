@@ -1,0 +1,323 @@
+{
+  "development": {
+    "pooled": {
+      "a": {
+        "attempted": 28,
+        "completed": 28,
+        "unresolved": 1,
+        "graded": 27,
+        "productive": 11,
+        "shots": 0
+      },
+      "b": {
+        "attempted": 28,
+        "completed": 25,
+        "unresolved": 0,
+        "graded": 28,
+        "productive": 5,
+        "shots": 0
+      },
+      "other": {
+        "attempted": 10,
+        "completed": 10,
+        "unresolved": 3,
+        "graded": 7,
+        "productive": 4,
+        "shots": 0
+      }
+    },
+    "by_game": {
+      "1986691": {
+        "a": {
+          "attempted": 12,
+          "completed": 12,
+          "unresolved": 0,
+          "graded": 12,
+          "productive": 6,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 8,
+          "completed": 6,
+          "unresolved": 0,
+          "graded": 8,
+          "productive": 1,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 1,
+          "completed": 1,
+          "unresolved": 0,
+          "graded": 1,
+          "productive": 0,
+          "shots": 0
+        }
+      },
+      "1996436": {
+        "a": {
+          "attempted": 10,
+          "completed": 10,
+          "unresolved": 1,
+          "graded": 9,
+          "productive": 4,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 9,
+          "completed": 8,
+          "unresolved": 0,
+          "graded": 9,
+          "productive": 1,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 3,
+          "completed": 3,
+          "unresolved": 2,
+          "graded": 1,
+          "productive": 1,
+          "shots": 0
+        }
+      },
+      "2006229": {
+        "a": {
+          "attempted": 6,
+          "completed": 6,
+          "unresolved": 0,
+          "graded": 6,
+          "productive": 1,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 11,
+          "completed": 11,
+          "unresolved": 0,
+          "graded": 11,
+          "productive": 3,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 6,
+          "completed": 6,
+          "unresolved": 1,
+          "graded": 5,
+          "productive": 3,
+          "shots": 0
+        }
+      }
+    }
+  },
+  "replay": {
+    "pooled": {
+      "a": {
+        "attempted": 53,
+        "completed": 53,
+        "unresolved": 2,
+        "graded": 51,
+        "productive": 15,
+        "shots": 1
+      },
+      "b": {
+        "attempted": 75,
+        "completed": 74,
+        "unresolved": 3,
+        "graded": 72,
+        "productive": 16,
+        "shots": 0
+      },
+      "other": {
+        "attempted": 37,
+        "completed": 35,
+        "unresolved": 5,
+        "graded": 32,
+        "productive": 7,
+        "shots": 0
+      }
+    },
+    "by_game": {
+      "1953632": {
+        "a": {
+          "attempted": 15,
+          "completed": 15,
+          "unresolved": 0,
+          "graded": 15,
+          "productive": 3,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 17,
+          "completed": 17,
+          "unresolved": 1,
+          "graded": 16,
+          "productive": 3,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 7,
+          "completed": 6,
+          "unresolved": 0,
+          "graded": 7,
+          "productive": 2,
+          "shots": 0
+        }
+      },
+      "2007448": {
+        "a": {
+          "attempted": 5,
+          "completed": 5,
+          "unresolved": 0,
+          "graded": 5,
+          "productive": 1,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 10,
+          "completed": 10,
+          "unresolved": 0,
+          "graded": 10,
+          "productive": 2,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 2,
+          "completed": 1,
+          "unresolved": 0,
+          "graded": 2,
+          "productive": 1,
+          "shots": 0
+        }
+      },
+      "2007721": {
+        "a": {
+          "attempted": 11,
+          "completed": 11,
+          "unresolved": 0,
+          "graded": 11,
+          "productive": 3,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 20,
+          "completed": 20,
+          "unresolved": 0,
+          "graded": 20,
+          "productive": 7,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 9,
+          "completed": 9,
+          "unresolved": 2,
+          "graded": 7,
+          "productive": 1,
+          "shots": 0
+        }
+      },
+      "2010085": {
+        "a": {
+          "attempted": 4,
+          "completed": 4,
+          "unresolved": 0,
+          "graded": 4,
+          "productive": 1,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 10,
+          "completed": 10,
+          "unresolved": 0,
+          "graded": 10,
+          "productive": 2,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 5,
+          "completed": 5,
+          "unresolved": 0,
+          "graded": 5,
+          "productive": 2,
+          "shots": 0
+        }
+      },
+      "2011166": {
+        "a": {
+          "attempted": 5,
+          "completed": 5,
+          "unresolved": 1,
+          "graded": 4,
+          "productive": 2,
+          "shots": 1
+        },
+        "b": {
+          "attempted": 3,
+          "completed": 2,
+          "unresolved": 0,
+          "graded": 3,
+          "productive": 1,
+          "shots": 0
+        },
+        "other": {}
+      },
+      "2013725": {
+        "a": {
+          "attempted": 6,
+          "completed": 6,
+          "unresolved": 0,
+          "graded": 6,
+          "productive": 4,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 11,
+          "completed": 11,
+          "unresolved": 1,
+          "graded": 10,
+          "productive": 1,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 7,
+          "completed": 7,
+          "unresolved": 3,
+          "graded": 4,
+          "productive": 1,
+          "shots": 0
+        }
+      },
+      "2015213": {
+        "a": {
+          "attempted": 7,
+          "completed": 7,
+          "unresolved": 1,
+          "graded": 6,
+          "productive": 1,
+          "shots": 0
+        },
+        "b": {
+          "attempted": 4,
+          "completed": 4,
+          "unresolved": 1,
+          "graded": 3,
+          "productive": 0,
+          "shots": 0
+        },
+        "other": {
+          "attempted": 7,
+          "completed": 7,
+          "unresolved": 0,
+          "graded": 7,
+          "productive": 0,
+          "shots": 0
+        }
+      }
+    }
+  },
+  "sha256": {
+    "safe_pass_pairs/played.py": "88d7759b217787ecdd413c144c56fb31ab03402e56f029c585d99d1949c42626",
+    "safe_pass_pairs/played_protocol.json": "3b353487d050235e31d4ffbfbaa90e42f4b963877a35de6871e9c4564089c444",
+    "safe_pass_pairs/metrics.json": "f456acb70a87c97a3d335079304f0b621693d41da59005407029b16da0af0c9a",
+    "receiver_value/outcomes.py": "2ba4791e1f0bc8323b82f5dbe984cdc7cd2720f331363a1c1b5d1ca421879861",
+    "safe_pass_pairs/private/development.json": "ccce2fc7e55069c9bfd19b7c931484211f727b49e567e5a3860515ee7a4a7f77",
+    "safe_pass_pairs/private/replay.json": "20fbffff244d9b420bc5899086903e437c0f476c4c7deb4adcb190f32d1ff24a"
+  }
+}

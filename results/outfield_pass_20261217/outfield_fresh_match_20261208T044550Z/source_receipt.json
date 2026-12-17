@@ -1,0 +1,23 @@
+{
+  "match_id": 2006363,
+  "source_commit": "4340d274572876239c154c90bc507a9b3250a656",
+  "files": {
+    "2006363_match.json": {
+      "bytes": 33294,
+      "sha256": "26d4068baf7454d1e066b6e70715da6c7ac016b14963a3bfa3ed99ed7c3aba79",
+      "git_blob_sha1": "edaf492c5fc4c98cb871a8ade25065e9a38d6ef7"
+    },
+    "2006363_dynamic_events.csv": {
+      "bytes": 4794999,
+      "sha256": "430d5f840723c4c667b907e161716265b5ae4b87b4466a4883d3b95b5b5e5a58",
+      "git_blob_sha1": "fcac96a21f909e4b2bad3a606dc89fabea263a6f"
+    },
+    "2006363_tracking_extrapolated.jsonl": {
+      "bytes": 90591887,
+      "sha256": "61dfdbd83f8e654127b249b8503f062338c14ec0c9e65404bcf70fb7c1346bd4",
+      "git_blob_sha1": "5880f8f797b3353814fa8e6af91e3554a945fefc"
+    }
+  },
+  "verified_utc": "2026-12-08T04:48:25.219199+00:00",
+  "protocol_sha256": "2bf99bccb7341bf5f2d43f2c4f90e05ceca9eef444107c362b9f9614ee5e63d1"
+}

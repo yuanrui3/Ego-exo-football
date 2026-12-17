@@ -1,0 +1,216 @@
+{
+  "development": {
+    "1986691": {
+      "omitted_match": 1986691,
+      "remaining_pairs": 45,
+      "clear_a": 38,
+      "clear_b": 34,
+      "chain_a": 29,
+      "chain_b": 12,
+      "ordered_draws": 4,
+      "usable_draws": 4,
+      "clear_90_pp": [
+        4.545454545454546,
+        13.043478260869565
+      ],
+      "chain_95_pp": [
+        34.78260869565217,
+        40.90909090909091
+      ],
+      "sign_flips": 4,
+      "extreme_flips": 2,
+      "two_sided_p": 0.5
+    },
+    "1996436": {
+      "omitted_match": 1996436,
+      "remaining_pairs": 44,
+      "clear_a": 36,
+      "clear_b": 34,
+      "chain_a": 28,
+      "chain_b": 13,
+      "ordered_draws": 4,
+      "usable_draws": 4,
+      "clear_90_pp": [
+        -4.761904761904762,
+        13.043478260869565
+      ],
+      "chain_95_pp": [
+        33.333333333333336,
+        34.78260869565217
+      ],
+      "sign_flips": 4,
+      "extreme_flips": 2,
+      "two_sided_p": 0.5
+    },
+    "2006229": {
+      "omitted_match": 2006229,
+      "remaining_pairs": 43,
+      "clear_a": 34,
+      "clear_b": 34,
+      "chain_a": 29,
+      "chain_b": 13,
+      "ordered_draws": 4,
+      "usable_draws": 4,
+      "clear_90_pp": [
+        -4.761904761904762,
+        4.545454545454546
+      ],
+      "chain_95_pp": [
+        33.333333333333336,
+        40.90909090909091
+      ],
+      "sign_flips": 4,
+      "extreme_flips": 2,
+      "two_sided_p": 0.5
+    }
+  },
+  "replay": {
+    "1953632": {
+      "omitted_match": 1953632,
+      "remaining_pairs": 126,
+      "clear_a": 101,
+      "clear_b": 101,
+      "chain_a": 77,
+      "chain_b": 37,
+      "ordered_draws": 46656,
+      "usable_draws": 46656,
+      "clear_90_pp": [
+        -6.818181818181818,
+        3.896103896103896
+      ],
+      "chain_95_pp": [
+        19.54022988505747,
+        38.70967741935484
+      ],
+      "sign_flips": 64,
+      "extreme_flips": 2,
+      "two_sided_p": 0.03125
+    },
+    "2007448": {
+      "omitted_match": 2007448,
+      "remaining_pairs": 148,
+      "clear_a": 121,
+      "clear_b": 122,
+      "chain_a": 99,
+      "chain_b": 46,
+      "ordered_draws": 46656,
+      "usable_draws": 46656,
+      "clear_90_pp": [
+        -6.557377049180328,
+        2.6881720430107525
+      ],
+      "chain_95_pp": [
+        30.90909090909091,
+        38.94736842105263
+      ],
+      "sign_flips": 64,
+      "extreme_flips": 2,
+      "two_sided_p": 0.03125
+    },
+    "2007721": {
+      "omitted_match": 2007721,
+      "remaining_pairs": 125,
+      "clear_a": 103,
+      "clear_b": 104,
+      "chain_a": 78,
+      "chain_b": 40,
+      "ordered_draws": 46656,
+      "usable_draws": 46656,
+      "clear_90_pp": [
+        -7.070707070707071,
+        3.508771929824561
+      ],
+      "chain_95_pp": [
+        19.444444444444443,
+        36.994219653179194
+      ],
+      "sign_flips": 64,
+      "extreme_flips": 2,
+      "two_sided_p": 0.03125
+    },
+    "2010085": {
+      "omitted_match": 2010085,
+      "remaining_pairs": 146,
+      "clear_a": 122,
+      "clear_b": 123,
+      "chain_a": 98,
+      "chain_b": 50,
+      "ordered_draws": 46656,
+      "usable_draws": 46656,
+      "clear_90_pp": [
+        -6.557377049180328,
+        2.717391304347826
+      ],
+      "chain_95_pp": [
+        21.374045801526716,
+        38.857142857142854
+      ],
+      "sign_flips": 64,
+      "extreme_flips": 2,
+      "two_sided_p": 0.03125
+    },
+    "2011166": {
+      "omitted_match": 2011166,
+      "remaining_pairs": 157,
+      "clear_a": 131,
+      "clear_b": 128,
+      "chain_a": 102,
+      "chain_b": 50,
+      "ordered_draws": 46656,
+      "usable_draws": 46656,
+      "clear_90_pp": [
+        0.0,
+        3.9215686274509802
+      ],
+      "chain_95_pp": [
+        22.834645669291337,
+        38.70967741935484
+      ],
+      "sign_flips": 64,
+      "extreme_flips": 2,
+      "two_sided_p": 0.03125
+    },
+    "2013725": {
+      "omitted_match": 2013725,
+      "remaining_pairs": 141,
+      "clear_a": 116,
+      "clear_b": 117,
+      "chain_a": 87,
+      "chain_b": 43,
+      "ordered_draws": 46656,
+      "usable_draws": 46656,
+      "clear_90_pp": [
+        -6.818181818181818,
+        2.8735632183908044
+      ],
+      "chain_95_pp": [
+        19.54022988505747,
+        37.073170731707314
+      ],
+      "sign_flips": 64,
+      "extreme_flips": 2,
+      "two_sided_p": 0.03125
+    },
+    "2015213": {
+      "omitted_match": 2015213,
+      "remaining_pairs": 147,
+      "clear_a": 122,
+      "clear_b": 121,
+      "chain_a": 95,
+      "chain_b": 46,
+      "ordered_draws": 46656,
+      "usable_draws": 46656,
+      "clear_90_pp": [
+        -5.633802816901408,
+        3.9215686274509802
+      ],
+      "chain_95_pp": [
+        22.058823529411764,
+        38.857142857142854
+      ],
+      "sign_flips": 64,
+      "extreme_flips": 2,
+      "two_sided_p": 0.03125
+    }
+  }
+}

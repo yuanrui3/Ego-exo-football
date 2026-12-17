@@ -1,0 +1,19 @@
+{
+  "study": "Head and torso orientation from causal 2D football tracking",
+  "archive_parent": "ego_pose_pass_ssl_20261203T051528Z",
+  "data": "SkillCorner public A-League tracking and body pose as pinned in the parent study",
+  "orientation_fit_only": 1925299,
+  "downstream_probe_fit": [1874553, 1886347, 1899585, 1925299, 1927964, 1959846],
+  "development": [1986691, 1996436, 2006229],
+  "evaluation": [1996435, 2016236, 2017461],
+  "pose_evaluation_only": 1996435,
+  "inputs": "At a given frame, use only player motion and ball/field geometry at or before that frame. Pose supplies orientation training targets and evaluation references. No pass outcomes enter orientation training.",
+  "geometric_primary": "Moving players (at least 1 m/s over the preceding half second), paired circular absolute head error in degrees. Report mean and median. Evaluate at 25 Hz pose observations using the most recent 10 Hz tracking frame.",
+  "geometry_secondary": "Torso angle error, all eligible observations, active scans, release-frame overlap of predicted and measured-head visible-player sets on pose-resolved passes. Use archived inclusion rules for the movement benchmark.",
+  "baseline": "Use the archived movement_causal rule (at least 0.5 m over a trailing 0.5 s, otherwise ball bearing, then attacking direction).",
+  "visibility": "50 m range. Direct learned head and torso use 120-degree total FoV. The uncertainty variant uses head with half-width 60 + 30/(1+head_kappa) degrees.",
+  "selection": "Reconstruct the archived three-seed relational SSL and constant-velocity HGB probes with training data, archived fit configuration and temperature, cross-fitted SSL features. Freeze probes across visibility arms. Among head, torso, head_wide select smallest pooled development hybrid pass-incompletion log loss; tie order as listed. Always report the direction-of-travel comparator.",
+  "pass_endpoints": "Report AP, Brier and log loss at pass release on the three matches and the two without 3D pose. Compare all methods on identical passes, measure top-1 open-lane accuracy on matched choices, and score measured-head reference on the matched pose-resolved subset.",
+  "uncertainty": "Paired 60-second temporal block bootstrap; geometry intervals describe within-match uncertainty. The test cohort has been used in the parent study. These observations are new-model evaluation on a historical holdout.",
+  "constraints": "No real evaluation-match records before development selection and model freeze. No model or calibration changes based on holdout results. Code and aggregates in this workspace; weights, caches and example-level outputs private."
+}

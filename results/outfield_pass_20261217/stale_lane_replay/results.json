@@ -1,0 +1,88 @@
+{
+  "source_sha256": "039de36f2a586055132f81f6d6c8e75516ce8ad99ef08c037481c1f202fc4bd0",
+  "protocol_sha256": "5283f3b7c85a8a45704a0dc6399de850fad1f4cb30bdaa9297988c59a85fe2d7",
+  "total": {
+    "n": 804,
+    "blocked": 222,
+    "lower_clearance": 295
+  },
+  "by_match": {
+    "1996435": {
+      "all": {
+        "n": 318,
+        "blocked": 89,
+        "lower_clearance": 122
+      },
+      "raw": {
+        "n": 159,
+        "blocked": 22,
+        "lower_clearance": 30,
+        "cutoff_m": 0.7483876314401401
+      },
+      "discounted": {
+        "n": 159,
+        "blocked": 29,
+        "lower_clearance": 44,
+        "cutoff_m": -1.192669006127987
+      },
+      "retained_by_both": 101,
+      "blocked_reduction_pp": -4.40251572327044,
+      "blocked_meets_five_points": false,
+      "lower_clearance_reduction_pp": -8.80503144654088,
+      "lower_clearance_meets_five_points": false
+    },
+    "2016236": {
+      "all": {
+        "n": 272,
+        "blocked": 65,
+        "lower_clearance": 84
+      },
+      "raw": {
+        "n": 136,
+        "blocked": 13,
+        "lower_clearance": 14,
+        "cutoff_m": 0.4581915402088841
+      },
+      "discounted": {
+        "n": 136,
+        "blocked": 17,
+        "lower_clearance": 26,
+        "cutoff_m": -0.9725385539911179
+      },
+      "retained_by_both": 93,
+      "blocked_reduction_pp": -2.9411764705882355,
+      "blocked_meets_five_points": false,
+      "lower_clearance_reduction_pp": -8.823529411764707,
+      "lower_clearance_meets_five_points": false
+    },
+    "2017461": {
+      "all": {
+        "n": 214,
+        "blocked": 68,
+        "lower_clearance": 89
+      },
+      "raw": {
+        "n": 107,
+        "blocked": 20,
+        "lower_clearance": 27,
+        "cutoff_m": 0.5418074795147079
+      },
+      "discounted": {
+        "n": 107,
+        "blocked": 32,
+        "lower_clearance": 42,
+        "cutoff_m": -2.219595205628698
+      },
+      "retained_by_both": 66,
+      "blocked_reduction_pp": -11.214953271028037,
+      "blocked_meets_five_points": false,
+      "lower_clearance_reduction_pp": -14.018691588785046,
+      "lower_clearance_meets_five_points": false
+    }
+  },
+  "qualifying_matches": {
+    "blocked": 0,
+    "lower_clearance": 0
+  },
+  "decision": "drop"
+}
