@@ -1,0 +1,13 @@
+# Keep original line endings for byte-pinned source and result files.
+* -text whitespace=cr-at-eol
+# The orientation freeze includes the final blank line in this source file.
+ego_scan_prior_20261208T040349Z/scan_prior.py whitespace=cr-at-eol,-blank-at-eof
+# Let reviewers open machine-generated tables separately from the analysis.
+arrival_safety/results.json linguist-generated=true
+external_pff/results.json linguist-generated=true
+external_pff/offset_results.json linguist-generated=true
+pass_research/metrics.json linguist-generated=true
+pass_research/flight_audit.json linguist-generated=true
+phase3/validation.json linguist-generated=true
+phase3/development.json linguist-generated=true
+phase3/diagnostics.json linguist-generated=true

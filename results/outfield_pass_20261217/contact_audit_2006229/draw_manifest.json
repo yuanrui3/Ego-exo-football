@@ -1,0 +1,50 @@
+{
+  "match_id": 2006229,
+  "date": "2025-03-07T08:35:00Z",
+  "role": "original A-League development",
+  "method": "Within each half, take the 12 lowest SHA-256 hashes of seed|period|event_id. Display those 12 chronologically. No replacement for an obscured contact or ungradeable verdict.",
+  "seed": "physical-contact-2006229-v1",
+  "per_half": 12,
+  "by_half_counts": {
+    "1": {
+      "retained_passes": 431,
+      "two_observable_release_options": 299,
+      "outfield_with_two_options": 276,
+      "ordinary_eligible": 249
+    },
+    "2": {
+      "retained_passes": 428,
+      "two_observable_release_options": 324,
+      "outfield_with_two_options": 308,
+      "ordinary_eligible": 269
+    }
+  },
+  "scope": "Historical retained pass population with two unique provider release options seen within the archived movement-view memory, including stale sightings. Outfield roster group required. Pass outcomes are only upstream retention criteria in the original pass loader, never draw weights. No score, margin, recommendation, pass result or post-release grade was consulted to select rows.",
+  "ordinary_pass_filter": {
+    "start_type": [
+      "keep_possession",
+      "pass_interception",
+      "pass_reception",
+      "recovery"
+    ],
+    "game_interruption_before": "blank",
+    "team_in_possession_phase_type": "known, other than set_play",
+    "is_header": "False",
+    "hand_pass": "False"
+  },
+  "timebase": {
+    "fps": 10,
+    "period_start_frames": {
+      "1": 10,
+      "2": 28490
+    },
+    "scoreboard_time": "Verified CSV time_end equals frame index within the half divided by 10, plus 45:00 for period 2. Reviewer clocks are floored to 5 s for navigation, not contact observations or broadcast-video timecodes."
+  },
+  "source_sha256": {
+    "2006229_match.json": "87386df74b45eb7ccac80742c603763146cb2b61f47561122355fe246d8795eb",
+    "2006229_dynamic_events.csv": "6308c15890803ed5cd44e8bc2fbb1844cce20bd59d63b154aec82977af8c6588",
+    "2006229.npz": "753f0f356e3a0b1166b02c636c19df1772ebec0ab56e41bae9ff114682d7e23d"
+  },
+  "eligibility_source": "raw_margin_external/extract.py:candidate_indices and frozen roster groups; ego_pose_pass_ssl_20261203T051528Z/src/skillcorner_io.py:load_pass_events; ego_scan_prior_20261208T040349Z/snapshot.py:snapshot",
+  "blind_samples_sha256": "27872e2b3a0338cd79b96c40bbe5f2585e1a171462c07ef5f5faa12501de19d5"
+}

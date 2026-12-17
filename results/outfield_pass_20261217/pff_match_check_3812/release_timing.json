@@ -1,0 +1,689 @@
+{
+  "method": "PA; nonEvent false; outfield passer per event snapshot. O marks the open-play subset. Distances use raw XY. Near-marker offsets use nearest 29.97 Hz event-time frame. Embedded marker frame, video time, period and parent game event ID are checked separately.",
+  "tracking_rows_by_period": {
+    "1": 86276,
+    "2": 99470
+  },
+  "distinct_frame_numbers_by_period": {
+    "1": 85796,
+    "2": 99061
+  },
+  "all_outfield": {
+    "passes": 821,
+    "with_pass_marker": 821,
+    "with_exact_marker_frame_period_and_parent_id": 821,
+    "repeated_rows_for_matched_marker": 231,
+    "nearest_clock_frame_error": {
+      "n": 821,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "max": 0.0
+    },
+    "video_missing": 35,
+    "marker_video_time_abs_error_ms": {
+      "n": 821,
+      "min": 0.001,
+      "p25": 0.119,
+      "median": 0.255,
+      "p75": 0.368,
+      "p90": 0.454,
+      "max": 0.775
+    },
+    "possession_start_to_pass_s": {
+      "n": 821,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.934,
+      "p75": 2.102,
+      "p90": 3.87,
+      "max": 13.08
+    },
+    "event_time_equals_top_level_end_time": 821,
+    "ball_xy_difference_between_event_and_marker_m": {
+      "n": 775,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "max": 0.0
+    },
+    "passer_xy_difference_between_event_and_marker_m": {
+      "n": 821,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "max": 0.0
+    },
+    "ball_to_passer_at_marker_m": {
+      "n": 775,
+      "min": 0.1619,
+      "p25": 1.4093,
+      "median": 2.1819,
+      "p75": 4.062,
+      "p90": 7.6753,
+      "max": 30.435
+    },
+    "ball_to_passer_by_tracking_visibility_m": {
+      "ESTIMATED player / ESTIMATED ball": {
+        "n": 106,
+        "min": 0.1619,
+        "p25": 2.285,
+        "median": 4.6285,
+        "p75": 7.4467,
+        "p90": 11.8332,
+        "max": 27.8332
+      },
+      "ESTIMATED player / None ball": {
+        "n": 0
+      },
+      "ESTIMATED player / VISIBLE ball": {
+        "n": 13,
+        "min": 0.6374,
+        "p25": 1.9393,
+        "median": 2.2112,
+        "p75": 3.2326,
+        "p90": 3.4458,
+        "max": 7.468
+      },
+      "VISIBLE player / ESTIMATED ball": {
+        "n": 210,
+        "min": 0.3359,
+        "p25": 2.672,
+        "median": 3.9742,
+        "p75": 6.3013,
+        "p90": 11.339,
+        "max": 30.435
+      },
+      "VISIBLE player / VISIBLE ball": {
+        "n": 446,
+        "min": 0.3276,
+        "p25": 1.2393,
+        "median": 1.6563,
+        "p75": 2.3007,
+        "p90": 3.1441,
+        "max": 24.3734
+      }
+    },
+    "ball_to_passer_by_frame_offset_m": {
+      "-9": {
+        "n": 772,
+        "min": 0.0832,
+        "p25": 0.8396,
+        "median": 1.5506,
+        "p75": 3.7819,
+        "p90": 7.781,
+        "max": 31.0032
+      },
+      "-6": {
+        "n": 771,
+        "min": 0.1011,
+        "p25": 0.8845,
+        "median": 1.5248,
+        "p75": 3.6446,
+        "p90": 7.8063,
+        "max": 30.9563
+      },
+      "-3": {
+        "n": 772,
+        "min": 0.1579,
+        "p25": 1.0777,
+        "median": 1.6833,
+        "p75": 3.619,
+        "p90": 7.5354,
+        "max": 30.7972
+      },
+      "0": {
+        "n": 775,
+        "min": 0.1619,
+        "p25": 1.4093,
+        "median": 2.1819,
+        "p75": 4.062,
+        "p90": 7.6753,
+        "max": 30.435
+      },
+      "3": {
+        "n": 774,
+        "min": 0.2154,
+        "p25": 2.0985,
+        "median": 2.9751,
+        "p75": 4.799,
+        "p90": 7.8204,
+        "max": 30.9747
+      },
+      "6": {
+        "n": 773,
+        "min": 0.0974,
+        "p25": 2.8788,
+        "median": 4.0198,
+        "p75": 5.8384,
+        "p90": 8.8837,
+        "max": 31.3438
+      },
+      "9": {
+        "n": 778,
+        "min": 0.428,
+        "p25": 3.7348,
+        "median": 4.964,
+        "p75": 6.8359,
+        "p90": 10.172,
+        "max": 31.83
+      }
+    },
+    "unmatched_pass_ids": []
+  },
+  "open_play_by_half": {
+    "1": {
+      "passes": 397,
+      "with_pass_marker": 397,
+      "with_exact_marker_frame_period_and_parent_id": 397,
+      "repeated_rows_for_matched_marker": 133,
+      "nearest_clock_frame_error": {
+        "n": 397,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "video_missing": 10,
+      "marker_video_time_abs_error_ms": {
+        "n": 397,
+        "min": 0.002,
+        "p25": 0.123,
+        "median": 0.256,
+        "p75": 0.372,
+        "p90": 0.4618,
+        "max": 0.775
+      },
+      "possession_start_to_pass_s": {
+        "n": 397,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 1.101,
+        "p75": 2.269,
+        "p90": 3.9842,
+        "max": 13.08
+      },
+      "event_time_equals_top_level_end_time": 397,
+      "ball_xy_difference_between_event_and_marker_m": {
+        "n": 381,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "passer_xy_difference_between_event_and_marker_m": {
+        "n": 397,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "ball_to_passer_at_marker_m": {
+        "n": 381,
+        "min": 0.1619,
+        "p25": 1.3386,
+        "median": 2.0008,
+        "p75": 3.2895,
+        "p90": 6.1081,
+        "max": 27.8332
+      },
+      "ball_to_passer_by_tracking_visibility_m": {
+        "ESTIMATED player / ESTIMATED ball": {
+          "n": 35,
+          "min": 0.1619,
+          "p25": 1.7748,
+          "median": 3.75,
+          "p75": 6.8895,
+          "p90": 8.4063,
+          "max": 27.8332
+        },
+        "ESTIMATED player / None ball": {
+          "n": 0
+        },
+        "ESTIMATED player / VISIBLE ball": {
+          "n": 5,
+          "min": 0.6374,
+          "p25": 0.9899,
+          "median": 1.9393,
+          "p75": 2.0762,
+          "p90": 2.1733,
+          "max": 2.238
+        },
+        "VISIBLE player / ESTIMATED ball": {
+          "n": 100,
+          "min": 0.3359,
+          "p25": 2.6046,
+          "median": 3.6457,
+          "p75": 5.669,
+          "p90": 9.4022,
+          "max": 21.9652
+        },
+        "VISIBLE player / VISIBLE ball": {
+          "n": 241,
+          "min": 0.3276,
+          "p25": 1.2234,
+          "median": 1.6217,
+          "p75": 2.147,
+          "p90": 2.8052,
+          "max": 24.3734
+        }
+      },
+      "ball_to_passer_by_frame_offset_m": {
+        "-9": {
+          "n": 383,
+          "min": 0.1334,
+          "p25": 0.8368,
+          "median": 1.402,
+          "p75": 2.9855,
+          "p90": 6.2582,
+          "max": 25.291
+        },
+        "-6": {
+          "n": 382,
+          "min": 0.1011,
+          "p25": 0.8452,
+          "median": 1.4101,
+          "p75": 2.6893,
+          "p90": 5.6683,
+          "max": 27.0969
+        },
+        "-3": {
+          "n": 382,
+          "min": 0.1579,
+          "p25": 1.0076,
+          "median": 1.4613,
+          "p75": 2.8341,
+          "p90": 5.7749,
+          "max": 27.4814
+        },
+        "0": {
+          "n": 381,
+          "min": 0.1619,
+          "p25": 1.3386,
+          "median": 2.0008,
+          "p75": 3.2895,
+          "p90": 6.1081,
+          "max": 27.8332
+        },
+        "3": {
+          "n": 381,
+          "min": 0.2154,
+          "p25": 1.9828,
+          "median": 2.7398,
+          "p75": 4.0371,
+          "p90": 6.6059,
+          "max": 28.0802
+        },
+        "6": {
+          "n": 381,
+          "min": 0.0974,
+          "p25": 2.7813,
+          "median": 3.7645,
+          "p75": 5.3666,
+          "p90": 7.4857,
+          "max": 28.6391
+        },
+        "9": {
+          "n": 383,
+          "min": 0.4696,
+          "p25": 3.5452,
+          "median": 4.7193,
+          "p75": 6.5477,
+          "p90": 9.1346,
+          "max": 27.7809
+        }
+      },
+      "unmatched_pass_ids": []
+    },
+    "2": {
+      "passes": 347,
+      "with_pass_marker": 347,
+      "with_exact_marker_frame_period_and_parent_id": 347,
+      "repeated_rows_for_matched_marker": 98,
+      "nearest_clock_frame_error": {
+        "n": 347,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "video_missing": 6,
+      "marker_video_time_abs_error_ms": {
+        "n": 347,
+        "min": 0.001,
+        "p25": 0.109,
+        "median": 0.254,
+        "p75": 0.3615,
+        "p90": 0.4494,
+        "max": 0.753
+      },
+      "possession_start_to_pass_s": {
+        "n": 347,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 1.068,
+        "p75": 2.236,
+        "p90": 4.037,
+        "max": 10.845
+      },
+      "event_time_equals_top_level_end_time": 347,
+      "ball_xy_difference_between_event_and_marker_m": {
+        "n": 338,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "passer_xy_difference_between_event_and_marker_m": {
+        "n": 347,
+        "min": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "max": 0.0
+      },
+      "ball_to_passer_at_marker_m": {
+        "n": 338,
+        "min": 0.3915,
+        "p25": 1.4428,
+        "median": 2.2653,
+        "p75": 4.1915,
+        "p90": 7.8275,
+        "max": 30.109
+      },
+      "ball_to_passer_by_tracking_visibility_m": {
+        "ESTIMATED player / ESTIMATED ball": {
+          "n": 45,
+          "min": 0.8257,
+          "p25": 2.8164,
+          "median": 4.4766,
+          "p75": 7.4672,
+          "p90": 11.8731,
+          "max": 20.5592
+        },
+        "ESTIMATED player / None ball": {
+          "n": 0
+        },
+        "ESTIMATED player / VISIBLE ball": {
+          "n": 7,
+          "min": 1.8979,
+          "p25": 2.1626,
+          "median": 2.7528,
+          "p75": 3.2916,
+          "p90": 3.3982,
+          "max": 3.4697
+        },
+        "VISIBLE player / ESTIMATED ball": {
+          "n": 90,
+          "min": 0.4931,
+          "p25": 2.6528,
+          "median": 4.213,
+          "p75": 6.6886,
+          "p90": 12.3491,
+          "max": 30.109
+        },
+        "VISIBLE player / VISIBLE ball": {
+          "n": 196,
+          "min": 0.3915,
+          "p25": 1.2637,
+          "median": 1.7118,
+          "p75": 2.3539,
+          "p90": 3.4306,
+          "max": 17.3746
+        }
+      },
+      "ball_to_passer_by_frame_offset_m": {
+        "-9": {
+          "n": 338,
+          "min": 0.0832,
+          "p25": 0.7924,
+          "median": 1.4807,
+          "p75": 3.704,
+          "p90": 7.8045,
+          "max": 28.2312
+        },
+        "-6": {
+          "n": 338,
+          "min": 0.123,
+          "p25": 0.8799,
+          "median": 1.4707,
+          "p75": 3.4062,
+          "p90": 7.8847,
+          "max": 28.6967
+        },
+        "-3": {
+          "n": 338,
+          "min": 0.1687,
+          "p25": 1.0868,
+          "median": 1.6965,
+          "p75": 3.5674,
+          "p90": 7.3889,
+          "max": 29.6545
+        },
+        "0": {
+          "n": 338,
+          "min": 0.3915,
+          "p25": 1.4428,
+          "median": 2.2653,
+          "p75": 4.1915,
+          "p90": 7.8275,
+          "max": 30.109
+        },
+        "3": {
+          "n": 338,
+          "min": 0.2896,
+          "p25": 2.1005,
+          "median": 3.1077,
+          "p75": 4.8972,
+          "p90": 8.3015,
+          "max": 30.9747
+        },
+        "6": {
+          "n": 336,
+          "min": 0.2486,
+          "p25": 2.8995,
+          "median": 4.1116,
+          "p75": 5.9627,
+          "p90": 9.0856,
+          "max": 31.3438
+        },
+        "9": {
+          "n": 339,
+          "min": 0.5102,
+          "p25": 3.9233,
+          "median": 5.1573,
+          "p75": 7.2279,
+          "p90": 10.5899,
+          "max": 31.83
+        }
+      },
+      "unmatched_pass_ids": []
+    }
+  },
+  "failed_open_play": {
+    "passes": 140,
+    "with_pass_marker": 140,
+    "with_exact_marker_frame_period_and_parent_id": 140,
+    "repeated_rows_for_matched_marker": 105,
+    "nearest_clock_frame_error": {
+      "n": 140,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "max": 0.0
+    },
+    "video_missing": 0,
+    "marker_video_time_abs_error_ms": {
+      "n": 140,
+      "min": 0.002,
+      "p25": 0.1518,
+      "median": 0.2715,
+      "p75": 0.3975,
+      "p90": 0.4642,
+      "max": 0.753
+    },
+    "possession_start_to_pass_s": {
+      "n": 140,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.7005,
+      "p75": 1.635,
+      "p90": 2.9196,
+      "max": 7.742
+    },
+    "event_time_equals_top_level_end_time": 140,
+    "ball_xy_difference_between_event_and_marker_m": {
+      "n": 138,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "max": 0.0
+    },
+    "passer_xy_difference_between_event_and_marker_m": {
+      "n": 140,
+      "min": 0.0,
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 0.0,
+      "p90": 0.0,
+      "max": 0.0
+    },
+    "ball_to_passer_at_marker_m": {
+      "n": 138,
+      "min": 0.3951,
+      "p25": 1.9683,
+      "median": 2.9916,
+      "p75": 5.7421,
+      "p90": 11.0456,
+      "max": 30.109
+    },
+    "ball_to_passer_by_tracking_visibility_m": {
+      "ESTIMATED player / ESTIMATED ball": {
+        "n": 19,
+        "min": 0.9929,
+        "p25": 3.9925,
+        "median": 4.8171,
+        "p75": 6.8895,
+        "p90": 7.7591,
+        "max": 12.2865
+      },
+      "ESTIMATED player / None ball": {
+        "n": 0
+      },
+      "ESTIMATED player / VISIBLE ball": {
+        "n": 4,
+        "min": 1.8979,
+        "p25": 2.5391,
+        "median": 2.9927,
+        "p75": 3.2919,
+        "p90": 3.3985,
+        "max": 3.4697
+      },
+      "VISIBLE player / ESTIMATED ball": {
+        "n": 68,
+        "min": 0.3951,
+        "p25": 2.669,
+        "median": 3.9546,
+        "p75": 6.7514,
+        "p90": 12.6645,
+        "max": 30.109
+      },
+      "VISIBLE player / VISIBLE ball": {
+        "n": 47,
+        "min": 0.8257,
+        "p25": 1.4291,
+        "median": 2.0035,
+        "p75": 2.5466,
+        "p90": 4.2234,
+        "max": 17.3746
+      }
+    },
+    "ball_to_passer_by_frame_offset_m": {
+      "-9": {
+        "n": 138,
+        "min": 0.1591,
+        "p25": 1.1394,
+        "median": 2.4398,
+        "p75": 5.7122,
+        "p90": 12.3676,
+        "max": 28.2312
+      },
+      "-6": {
+        "n": 138,
+        "min": 0.1872,
+        "p25": 1.0754,
+        "median": 2.3418,
+        "p75": 5.2617,
+        "p90": 12.5439,
+        "max": 28.6967
+      },
+      "-3": {
+        "n": 138,
+        "min": 0.1687,
+        "p25": 1.422,
+        "median": 2.406,
+        "p75": 5.5023,
+        "p90": 11.9351,
+        "max": 29.6545
+      },
+      "0": {
+        "n": 138,
+        "min": 0.3951,
+        "p25": 1.9683,
+        "median": 2.9916,
+        "p75": 5.7421,
+        "p90": 11.0456,
+        "max": 30.109
+      },
+      "3": {
+        "n": 138,
+        "min": 0.6131,
+        "p25": 2.4535,
+        "median": 4.1354,
+        "p75": 6.3697,
+        "p90": 10.9762,
+        "max": 30.9747
+      },
+      "6": {
+        "n": 138,
+        "min": 0.964,
+        "p25": 3.1291,
+        "median": 5.1086,
+        "p75": 6.8766,
+        "p90": 11.2604,
+        "max": 31.3438
+      },
+      "9": {
+        "n": 138,
+        "min": 0.607,
+        "p25": 3.9066,
+        "median": 5.763,
+        "p75": 8.3439,
+        "p90": 11.7348,
+        "max": 31.83
+      }
+    },
+    "unmatched_pass_ids": []
+  }
+}

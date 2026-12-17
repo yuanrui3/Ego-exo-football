@@ -1,0 +1,58 @@
+{
+  "match": 3812,
+  "provenance": {
+    "protocol_sha256": "51a5156ca47398983b628e2d830edef5fc0986f9709156d90df9095f77eaaa39",
+    "events_sha256": "bb8e2899caf276a443f6f3b11b52e808b3663c0076062649ccb0ca3113d344a8",
+    "tracking_sha256": "0a127c9e30d08c81087e73eb8fdbbe271cb6f4d06c6200beef3561fa294ec107",
+    "freeze_sha256": "c10307f2bb0321271591fc6bdf1d4c703a5ac6849835e3c92605013968176fb2",
+    "adapter_sha256": "77f6e063d41854bb5840e5f7822996c6133530ad1eda836640da3f8c032683e1",
+    "scorer_sha256": "4e252d0c94707f27e90218d354bd3122724a6a60f855e21354182f3312040446"
+  },
+  "scores_sha256": "8413d9fe6ab0f1240fb60e65ee54138a0f76cbe9e16e7c0fc44ac258add110bd",
+  "adapter": {
+    "source_outfield_passes": 821,
+    "matched_native_markers": 821,
+    "max_marker_clock_error_ms": 0.7750000000232831,
+    "early_source_shift_ms_range": [
+      200.19999999925494,
+      200.2010000012815
+    ],
+    "mapped": 820,
+    "exclusions": {
+      "untracked_target": 1
+    },
+    "repeated_frame_rows_by_half": {
+      "1": 480,
+      "2": 409
+    },
+    "phase_method": "3 native phases per half; each period's coordinates use raw unsmoothed player and ball tracks. Release uses its exact native annotation; each 10 Hz step uses the third previous native frame (about 100.1 ms)."
+  },
+  "paired_input_candidates": 820,
+  "paired_exclusions": {
+    "insufficient_same_period_prefix": 2
+  },
+  "retained": 818,
+  "incomplete": 153,
+  "prefix_checks": [
+    {
+      "half": 1,
+      "cutoff": "release",
+      "maximum_probability_difference": 0.0
+    },
+    {
+      "half": 1,
+      "cutoff": "early",
+      "maximum_probability_difference": 0.0
+    },
+    {
+      "half": 2,
+      "cutoff": "release",
+      "maximum_probability_difference": 0.0
+    },
+    {
+      "half": 2,
+      "cutoff": "early",
+      "maximum_probability_difference": 0.0
+    }
+  ]
+}

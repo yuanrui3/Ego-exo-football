@@ -1,0 +1,130 @@
+{
+  "cutoff_m": 0.47465288696018776,
+  "original_results_sha256": "35089338688891ba9af5e7831b2c235c04425b0f5ceac5a50770adf0c9788af0",
+  "grade": "Strictly greatest tracked clearance at +0.8 s. Exact ties at the maximum reported separately.",
+  "chance": "mean_one_over_options is the requested 1/k baseline. chance_strict_best assigns zero probability of an outright win to any decision with a tied maximum.",
+  "pooled": {
+    "issued": 1971,
+    "strict_best": 1512,
+    "tied_best": 62,
+    "behind": 397,
+    "strict_best_rate": 0.7671232876712328,
+    "best_including_ties_rate": 0.7985794013191273,
+    "mean_one_over_options": 0.4298156604092677,
+    "chance_strict_best": 0.4168019617791307
+  },
+  "by_match": {
+    "1953632": {
+      "issued": 328,
+      "strict_best": 264,
+      "tied_best": 8,
+      "behind": 56,
+      "strict_best_rate": 0.8048780487804879,
+      "best_including_ties_rate": 0.8292682926829268,
+      "mean_one_over_options": 0.4349085365853659,
+      "chance_strict_best": 0.4255081300813008
+    },
+    "2007448": {
+      "issued": 282,
+      "strict_best": 208,
+      "tied_best": 7,
+      "behind": 67,
+      "strict_best_rate": 0.7375886524822695,
+      "best_including_ties_rate": 0.7624113475177305,
+      "mean_one_over_options": 0.4320921985815603,
+      "chance_strict_best": 0.4228132387706856
+    },
+    "2007721": {
+      "issued": 306,
+      "strict_best": 239,
+      "tied_best": 13,
+      "behind": 54,
+      "strict_best_rate": 0.7810457516339869,
+      "best_including_ties_rate": 0.8235294117647058,
+      "mean_one_over_options": 0.4287581699346405,
+      "chance_strict_best": 0.41132897603485835
+    },
+    "2010085": {
+      "issued": 337,
+      "strict_best": 259,
+      "tied_best": 12,
+      "behind": 66,
+      "strict_best_rate": 0.7685459940652819,
+      "best_including_ties_rate": 0.8041543026706232,
+      "mean_one_over_options": 0.43056379821958457,
+      "chance_strict_best": 0.413996043521266
+    },
+    "2011166": {
+      "issued": 209,
+      "strict_best": 157,
+      "tied_best": 2,
+      "behind": 50,
+      "strict_best_rate": 0.7511961722488039,
+      "best_including_ties_rate": 0.7607655502392344,
+      "mean_one_over_options": 0.4263955342902711,
+      "chance_strict_best": 0.42304625199362045
+    },
+    "2013725": {
+      "issued": 254,
+      "strict_best": 194,
+      "tied_best": 12,
+      "behind": 48,
+      "strict_best_rate": 0.7637795275590551,
+      "best_including_ties_rate": 0.8110236220472441,
+      "mean_one_over_options": 0.42985564304461943,
+      "chance_strict_best": 0.41115485564304466
+    },
+    "2015213": {
+      "issued": 255,
+      "strict_best": 191,
+      "tied_best": 8,
+      "behind": 56,
+      "strict_best_rate": 0.7490196078431373,
+      "best_including_ties_rate": 0.7803921568627451,
+      "mean_one_over_options": 0.4237908496732026,
+      "chance_strict_best": 0.4097385620915033
+    }
+  },
+  "by_situation": {
+    "all_open": {
+      "issued": 583,
+      "strict_best": 500,
+      "tied_best": 22,
+      "behind": 61,
+      "strict_best_rate": 0.8576329331046312,
+      "best_including_ties_rate": 0.8953687821612349,
+      "mean_one_over_options": 0.4655517438536307,
+      "chance_strict_best": 0.44696969696969696
+    },
+    "mixed_chosen_open": {
+      "issued": 821,
+      "strict_best": 774,
+      "tied_best": 11,
+      "behind": 36,
+      "strict_best_rate": 0.9427527405602923,
+      "best_including_ties_rate": 0.9561510353227771,
+      "mean_one_over_options": 0.39677222898903775,
+      "chance_strict_best": 0.3928136419001218
+    },
+    "mixed_chosen_blocked": {
+      "issued": 128,
+      "strict_best": 0,
+      "tied_best": 0,
+      "behind": 128,
+      "strict_best_rate": 0.0,
+      "best_including_ties_rate": 0.0,
+      "mean_one_over_options": 0.42890625,
+      "chance_strict_best": 0.42890625
+    },
+    "all_blocked": {
+      "issued": 439,
+      "strict_best": 238,
+      "tied_best": 29,
+      "behind": 172,
+      "strict_best_rate": 0.5421412300683371,
+      "best_including_ties_rate": 0.6082004555808656,
+      "mean_one_over_options": 0.44441913439635533,
+      "chance_strict_best": 0.41807137433561126
+    }
+  }
+}

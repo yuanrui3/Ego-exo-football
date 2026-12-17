@@ -1,0 +1,12 @@
+{
+  "question": "Can we identify a second, more advanced option while keeping the original recommendation?",
+  "split": [1986691, 1996436, 2006229],
+  "design": "Development screen motivated by the seven-game descriptive replay. Keep the original issued outfield decisions, menus, risk scores and raw-margin rule. Only the candidate for discussion is new. Never consult the attempted target or outcome.",
+  "rule": "Require directly detected passer, original choice and alternative. Both receivers must be in the movement observer's current view, with projected endpoints on the pitch. Offer the most advanced candidate at least 5 m beyond the first choice along the attack axis at release, with projected clearance above 1.8 m and frozen incompletion score at most 0.05 higher than the first choice. Break ties by lower risk then original order.",
+  "depth_m": 5.0,
+  "max_risk_increase": 0.05,
+  "radius_m": 1.8,
+  "screen": "Keep for further testing only if at least ten pairs are available per game, the pooled alternative clear rate trails by at most five percentage points, and the median depth gain persists at five metres or more at +0.8 s. These are exploratory engineering choices. Clearance and model risk use different scales. Report the counts at every filter, rates only among pairs and match-level uncertainty. No promotion based on these data.",
+  "min_pairs_per_game": 10,
+  "max_clear_rate_loss": 0.05
+}

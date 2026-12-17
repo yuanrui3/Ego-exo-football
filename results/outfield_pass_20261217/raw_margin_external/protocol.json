@@ -1,0 +1,12 @@
+{
+  "development_matches": [1986691, 1996436, 2006229],
+  "evaluation_matches": [1953632, 2007448, 2007721, 2010085, 2011166, 2013725, 2015213],
+  "previous_single_external_match_excluded": 2006363,
+  "ranker": "Frozen movement_causal cv_physics_hgb, original candidate order for ties. Lowest predicted pass-incompletion risk selects the player. The model was already trained and selected in the earlier study.",
+  "margin": "Use the stale_lane_replay raw signed clearance advantage in metres: the recommended lane's minimum projected defender clearance at +0.8 s minus the largest such clearance among the other eligible lanes. The lane starts at the passer's release position. Causal last sightings are extrapolated using the archived constant-velocity projection. No extra age discount.",
+  "population": "The same recorded pass-release population as the original benchmark, all passer roles. Use distinct simultaneous teammate options marked at release and known to the frozen visibility model. A menu needs at least two such options. Eligibility and recommendations use no later lane coordinates or safe/blocked labels. Keep all eligible menus, including those that later prove all open or all blocked.",
+  "cutoff": "Before scoring the seven evaluation matches, pool the margins of all eligible development menus with one vote per menu. Set one cutoff at the ordinary sample median, averaging the two center values for even n. Recommend when margin >= the full-precision cutoff, including every tie. About half the development menus is the target, based on the preceding top-half replay. No error labels are used to choose the cutoff. With fewer than two options, abstain.",
+  "coverage": "Primary: issued recommendations / all eligible multi-option menus. Also report issued / all retained pass releases. Report pooled counts and each match separately.",
+  "blocked": "Conditional on recommendation, count a lane as blocked when the closest measured defender is <=1.8 m from the segment to the tracked receiver at +0.8 s. Use only gradable recommended lanes for the blocked-rate denominator and disclose any missing grades. This geometric outcome applies to the chosen hypothetical lane even if the real player passed elsewhere.",
+  "secondary": "At this same cutoff report confirmed outfield passer results, error on the withheld eligible menus, and coverage and error on the original discordant-menu subset (requiring fully gradable menus with both a blocked and an open option). No split-conformal guarantee."
+}

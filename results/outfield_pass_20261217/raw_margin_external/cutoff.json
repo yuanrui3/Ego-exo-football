@@ -1,0 +1,35 @@
+{
+  "cutoff_m": 0.47465288696018776,
+  "criterion": "raw_margin_m >= cutoff_m",
+  "development_file_sha256": {
+    "1986691": "53878f6020ee33c4b25bd0fac4e5479b3c2d5dadada6cc0a38331a76912b05be",
+    "1996436": "82d577f14955ceab3cee6ac7bca6f87625d66ccc17d9219c85520b3df553bb7e",
+    "2006229": "824440fd2897dbd88c2f77f8dac64956f4494f90b2f173ad47f6f2bf3e860d7a"
+  },
+  "protocol_sha256": "b648ebfc9634ff958a0b08353711a2b0e8eef5078e2ac47ce20de7719f7424c3",
+  "extractor_sha256": "61987e58229c214e496c75b9514c25a1643f0e10fd1ca449573bf33cba326646",
+  "calibrator_sha256": "d4aa71d48454ae68021595c487f983937eafd68cd3eac8231e0aa0630b882a30",
+  "eligible_development_menus": 1622,
+  "issued_development_menus": 811,
+  "by_match": {
+    "1986691": {
+      "releases": 762,
+      "eligible": 546,
+      "issued": 285,
+      "ties": 0
+    },
+    "1996436": {
+      "releases": 657,
+      "eligible": 453,
+      "issued": 202,
+      "ties": 0
+    },
+    "2006229": {
+      "releases": 859,
+      "eligible": 623,
+      "issued": 324,
+      "ties": 0
+    }
+  },
+  "locked_utc": "2026-12-10T21:15:29.206473+00:00"
+}

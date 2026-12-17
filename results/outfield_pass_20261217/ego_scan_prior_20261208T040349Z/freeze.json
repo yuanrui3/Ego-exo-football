@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-12-08T04:09:07.999394+00:00",
+  "selected_mode": "head_wide",
+  "selection_endpoint": "Pooled hybrid pass-incompletion development log loss, minimized",
+  "evaluation_match_ids": [
+    1996435,
+    2016236,
+    2017461
+  ],
+  "sha256": {
+    "protocol.json": "4a56c8095af9b6e639b8a7ebb43e01b4860cfe2f654f7984bb23dbe33faab915",
+    "scan_prior.py": "2247c5e657408ae3f8e146637eb9a1781258ebb2fd2b6145229f5bade363f702",
+    "geometry.py": "21604222279925b2c4f3e884190d13485ba23669196c04be8b856d26ec151afd",
+    "snapshot.py": "bb50b910104d59c1ae996a72d8b9a020aac191564a9ee4656a219410a58e3851",
+    "downstream.py": "ce91ef955ab36638425e4ca6033e481abf4020f8f8e556e4b7dda6f91287abb0",
+    "freeze_run.py": "9f9f3a141d275ca542bb8a09b7b19035a355360d92c24e775b64d8e1cd74a3d9",
+    "private/scan_prior.npz": "d8bfb7a38302ca92a71bdbaca45271a8806ce9d650885bf181700e1a0ece48b9",
+    "private/scan_prior_fit.json": "b8ae2a5c29d557a48c405982d831c4062a5ee4dafc569e3ac83c5fab49fec8f3",
+    "private/downstream/probes.joblib": "a2f8b546bb5f2f3bdcb3b533b29cb5c79fd30c88b6696b181d918c23bc8f3b8a",
+    "downstream_development.json": "b88b994eeba8a6ea4597cdb896b5454ba729c4368097db056ecf9ea87c53ce02"
+  },
+  "parent_sha256": {
+    "src/skillcorner_io.py": "1a61b58ea52b9570b0a6e8ccebed1cc2244b871f7bb862b8d9a36159455dfa5a",
+    "src/downstream_pipeline.py": "38a043e2b381c90d4db7bdcae5ab24cf5ef317fb816212dcfb1481500f9209ee",
+    "src/visibility_and_pose.py": "6a3837254ea53c87dce877173ef62a081e40faedef51cdb729f5de9a82cee3d7",
+    "src/ssl_models.py": "0c0d296c99a92bd5cb48471a38a6643e5e7ffe9fd07666c21f48873ef4b29f28",
+    "results/freeze_manifest.json": "d87555290da7b1660fd5c08c61964c643ff619893781f427b34a67428e50e229",
+    "protocol.json": "196536f6a7682d5cf3849481b6a85c2472adc1c0d0a9f059ee3c2e3ae411ca26"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "study": "Independent PFF World Cup evaluation of the frozen A-League outfield switch filters",
+  "status": "Predictions and thresholds locked before examining evaluation outcomes. No refit, model selection, or changes to the existing quiz. Per-event material restricted to private.",
+  "matches": [
+    3813,
+    3814,
+    3815,
+    3816,
+    3817,
+    3818,
+    3819
+  ],
+  "selection": "First seven numeric PFF game IDs in the connected 2022 World Cup event and tracking folders after excluding 3812 (used previously). Do not replace low-coverage games, add fixtures after seeing results, or open the original closed matches. External competition, observation masks and annotations can differ.",
+  "sources": {
+    "events": "PFF FC 2022 World Cup Event Data, root individual JSON files",
+    "tracking": "PFF FC 2022 World Cup Tracking Data, raw individual JSONL.BZ2 files",
+    "origin": "https://www.blog.fc.pff.com/blog/pff-fc-release-2022-world-cup-data",
+    "archive": "3047d9d73b73a591eab4b36410c4af9b69baf599f31b73b95fb6c8dff2b71062",
+    "weights": "d2de544d729db9421a5b1ebe6b3c0b0486fbbb553d2a08a7581c0ba788142b84",
+    "models": "59cbb8fa6a59be7565289d799545f9e4d44e95615265ce31b117b3dac22e483e"
+  },
+  "cohort": "Outfield pass events PA only, excluding nonEvent, GK and non-standard periods. Require synchronized provider onset markers and at least 10 sampled intervals within half. Every third native 29.97Hz frame anchored at the marker, giving approximately 10Hz. Require supported candidate as in pass_research.dataset.candidates, VISIBLE only in the observer, no smoothed coordinates, and no consultation of the played target or realized pass when constructing choices. Unknown factual outcomes or targets excluded from factual checks only. Verify prefix and timestamp integrity. Do not substitute predicted head or event-based values.",
+  "fixed": "Use original CV risk, temperature and CV plus continuous-outlet utility and release-only timing regression from 6 fitting fixtures. No re-training. Reuse frozen candidate, projection, grade and policy functions. Reference is minimum estimated failure risk. Propose top utility within 5pp of minimum, <=20% risk, .8s gap >1.8m with reference allowed and first on ties.",
+  "policies": "Primary is the exact prior arrival filter. Proposed switching lane must be in bounds at estimated reception, whole-lane clearance >1.8m and at least that of reference at each own arrival, synchronized projected path >.7m. Direct comparator is the simple rule requiring only proposed .8s projected gap >= reference .8s gap on the same proposals. Report unfiltered as well. All vetoes restore reference. Confirm whether either passes, and compare timing with simple on common menus and where they disagree. Do not select rules based on the most favorable length.",
+  "endpoints": "First lane clear at estimated arrival, and clear first plus qualifying onward within 25m or 35m, with measured trajectories and original thresholds and missingness from horizon_check. Path07 and path18 separately, fixed .8 and estimated ±.2 s per leg. Require both grades for each comparison. Report graded counts. Also compare all policies among jointly graded menus. Descriptive pass failure diagnostics using only known intended receiver and outcome, including rejection/acceptance counts and prior absolute warning rules. No completion claim for unplayed receivers.",
+  "decision": "Same screen as arrival_safety. Lower paired 95% first-clearance difference bound at least -5pp on switches, positive point differences in both onward grades and at least ten switches per game. Require all seven games and additionally check at least ten matched graded switches per game per primary endpoint. Report inconclusive support if the sample is inadequate. Show confidence intervals by resampling whole games exactly. Require a direct comparison for any claim of added timing benefit. No automatic promotion.",
+  "sensitivity": "Rerun the entire frozen pipeline as of six native frames (about .2s) before the marker. Shift the hypothetical release and measurements together. This changes support. Also compare policy effects on common decision events, and factual warnings on common attempted passes. No access to future observations in any candidate or score. Report tracking/contact caveats. No late alignment correction from ball movement."
+}

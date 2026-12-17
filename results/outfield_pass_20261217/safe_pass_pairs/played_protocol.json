@@ -1,0 +1,6 @@
+{
+  "scope": "Secondary check specified after seeing all geometric grades, before joining any individual actions. Leave the primary results, thresholds and selected pairs unchanged. Report each group separately.",
+  "population": "Every flagged decision including blocked or ungraded. Verify event and frame, passer and intended target. Group by the pass actually attempted, A or B or another player. Report completion for each group. Do not impute any unplayed outcome.",
+  "outcome": "Use receiver_value.outcomes.continuation unchanged. Count a successful first pass followed within five seconds of receipt by a shot from that receiver or the release of a successful pass to a third player who receives at least 10 m beyond the original release. Report unresolved links and denominators. Incompletions count as zero.",
+  "interpretation": "Unpaired and player-selected. These counts describe what happened and cannot estimate the effect of switching the intended target. No claim about optimality or statistical significance."
+}

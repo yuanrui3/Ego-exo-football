@@ -1,0 +1,42 @@
+{
+  "study": "Arrival-aware safety for value switches",
+  "status": "Locked before generating new predictions or grading new rules. Re-analysis of previously studied fixtures, not independent validation. No deployment.",
+  "source": "217d412b467b80083708960a482ff22cc779851bf379019834e4cad3319418ac",
+  "fit": [
+    1874553,
+    1886347,
+    1899585,
+    1925299,
+    1927964,
+    1959846
+  ],
+  "development": [
+    1986691,
+    1996436,
+    2006229
+  ],
+  "replay": [
+    1953632,
+    2007448,
+    2007721,
+    2010085,
+    2011166,
+    2013725,
+    2015213
+  ],
+  "closed": [
+    1996435,
+    2016236,
+    2017461,
+    2006363
+  ],
+  "input": "Reuse previous release menus, detection-restricted P2 observations, fitted movement-risk and continuous-outlet scores. Use only recent defender and teammate estimates within 1 s, the exact previous eligibility and fit-only clock rounded to frames. No actual trajectory, outcome, provider style, target identity flag or later visibility in decisions. Prefix tests. Keep existing split and per-row order. Use development for pipeline checks only. No tuning. Apply all rules to seven replay games and separately omit 1953632.",
+  "reference": "Lowest restricted frozen risk. Original soft proposal is highest continuous-outlet utility among reference and only challengers projected above 1.8 m at +.8 s and risk <=min(.20, best+.05). Original wins ties. Reproduce 496 original replay switches. A veto returns to reference. No extra receiver substitutions in primary test.",
+  "primary": "Project known receiver and defenders at their release velocities until estimated reception. With the same start and projected end, compute minimum defender distance to whole segment at arrival and minimum synchronized distance during a straight constant-speed ground pass. Keep soft switch only if in bounds, arrival gap >1.8 m and at least the projected arrival gap of reference at its own arrival, and synchronized path gap >.7 m. Fallback to reference otherwise.",
+  "secondary": "Compare no veto, absolute arrival floor with in-bounds only, floor plus path, relative arrival without path, primary with every condition also required at ±.2s (each option at its own shifted time), and primary screening all eligible challengers before maximizing value. Also compare fit-only logistic arrival models. For matched coverage at primary count in each game, take original proposals ranked by largest old .8s gap, shortest release distance, smallest frozen risk increment or largest projected own-arrival gap advantage. Stable ties in event order. Controls use counts only, no test outcomes. Report the vetoed subset separately.",
+  "fit_model": "Two standardized logistic regressions (L2, C=1) predicting full-tracking whole-lane clearance >1.8m at nominal arrival, from eligible lanes at the original fit events, regardless of target. Static inputs log1p(release distance), log1p(.8s projected gap), count of recent opponents, receiver and mean defender ages. Timed adds log1p(arrival gap), log1p(synchronous path gap), in bounds and log1p(minima of each gap over three timings). Both fitted gates require candidate predicted clearance >= reference and >=0.5. The timed gate also requires nominal in bounds and path >.7. No score re-calibration. Report prediction error over all known lanes and recorded attempts.",
+  "grade": "Primary unchanged horizon_check geometry measured only offline for both decisions. Snapshot clear if all tracked defenders >1.8 m from lane to receiver at estimated arrival. Chain25 and chain35 also require a second immediate clear pass to a third player gaining >=5 m and >=10 m net within corresponding length, clock restarts. Sensitivity ±2 frames per leg, and synchronized distance to a virtual ball travelling straight to actual first endpoint against interpolated 10Hz tracked defenders >.7 m and >1.8 m. Unknown grades omitted pairwise. Fixed .8 s grades secondary. Movement is factual, not responses to hypotheticals.",
+  "decision": "Predeclared research screen applies to switches. At least 10 changes per game, lower 95% paired match bootstrap bound for first-clearance delta >= -5 pp, positive point changes in both chains. Require screen in seven and six for recommendation of further testing. Also report whether path07 safety bound >= -5 pp, shifted screens, first-clearance lift vs equal-coverage controls, retained opportunities, all decisions and per-game deltas. No automatic promotion even if supported. Secondary findings are exploratory.",
+  "factual": "Evaluate recorded incompletions on all supported attempts independently of policy. Compare .8 s lane veto, arrival and path vetoes, and absolute joint gate for ability to flag incompletions. Show counts by supported switches actually played, where available. Do not infer unplayed completion. Separate fit, dev, replay, long (>25 m) and matched common populations. Use original recorded labels. Keep sealed and single external matches closed.",
+  "inference": "Each game a sampling unit. Exact weighted match bootstrap inverse empirical CDF, pooled paired rates on matched switches, all decisions, or attempts. Outcomes may be dependent within games. No multiplicity claims or guarantee."
+}

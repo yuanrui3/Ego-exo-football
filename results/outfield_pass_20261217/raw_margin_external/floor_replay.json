@@ -1,0 +1,407 @@
+{
+  "scope": "Exploratory retrospective replay of the same seven matches.",
+  "frozen_margin_m": 0.47465288696018776,
+  "strict_projected_floor_m": 1.8,
+  "rule_a": "Issue the frozen pick if margin >= frozen cutoff and chosen projected clearance > 1.8 m.",
+  "margin_matched": "Select the largest margins separately in each game up to its Rule A count.",
+  "margin_pooled": "Select the largest margins across all seven games up to the total Rule A count.",
+  "tie_breaker": "Ascending numeric match ID and lexical event ID within equal margins.",
+  "inputs_sha256": {
+    "1953632": "e7cc300c958bf21d445ff0c0f46166840bd8dd6e4bb3c3f7df756f100b2d29c3",
+    "2007448": "0c0bf7db1eb1089e145b026243ab78e452549c4026f57064c6195d6d055f7b36",
+    "2007721": "a75b7d6811774d851f9ac0ed6d541ce7ebde01897139b715a6e941ea86d6f435",
+    "2010085": "f67ef00c4288a717e501df36d75982dbd44670eb991674b6513e14749be6a3d0",
+    "2011166": "a722139903f794033869a478f0a3ebece222fe8aec0c16da87650846198bd3cd",
+    "2013725": "fa7864d504bda7d5a9436633a725533db90c3441736c48c12381573b4d99a0e0",
+    "2015213": "d23fa489ed89c0720f5c2b7fd5c4ae01db8c7ad26604d2c3db7b07a17223c591"
+  },
+  "cutoff_sha256": "40e92bcb4fcdf6ba35327e51370279f38242d452d2c688fa463b148d16bffe69",
+  "boundary_for_pooled_margin": {
+    "margin_m": 0.6747008516941269,
+    "tied_at_boundary": 1,
+    "selected_at_boundary": 1
+  },
+  "pooled": {
+    "eligible": 3948,
+    "releases": 5392,
+    "original": {
+      "issued": 1971,
+      "graded": 1971,
+      "blocked": 567,
+      "blocked_rate": 0.2876712328767123,
+      "coverage_eligible": 0.4992401215805471,
+      "coverage_releases": 0.3655415430267062
+    },
+    "floor": {
+      "issued": 1842,
+      "graded": 1842,
+      "blocked": 490,
+      "blocked_rate": 0.26601520086862107,
+      "coverage_eligible": 0.46656534954407297,
+      "coverage_releases": 0.34161721068249257
+    },
+    "margin_matched": {
+      "issued": 1842,
+      "graded": 1842,
+      "blocked": 514,
+      "blocked_rate": 0.27904451682953313,
+      "coverage_eligible": 0.46656534954407297,
+      "coverage_releases": 0.34161721068249257
+    },
+    "margin_pooled": {
+      "issued": 1842,
+      "graded": 1842,
+      "blocked": 514,
+      "blocked_rate": 0.27904451682953313,
+      "coverage_eligible": 0.46656534954407297,
+      "coverage_releases": 0.34161721068249257
+    },
+    "at_projected_floor_among_original": 0,
+    "removed_by_floor": {
+      "count": 129,
+      "blocked": 77,
+      "all_lanes_blocked": 69
+    }
+  },
+  "by_match": {
+    "1953632": {
+      "eligible": 623,
+      "releases": 855,
+      "original": {
+        "issued": 328,
+        "graded": 328,
+        "blocked": 68,
+        "blocked_rate": 0.2073170731707317,
+        "coverage_eligible": 0.5264847512038523,
+        "coverage_releases": 0.38362573099415204
+      },
+      "floor": {
+        "issued": 308,
+        "graded": 308,
+        "blocked": 64,
+        "blocked_rate": 0.2077922077922078,
+        "coverage_eligible": 0.4943820224719101,
+        "coverage_releases": 0.36023391812865496
+      },
+      "margin_matched": {
+        "issued": 308,
+        "graded": 308,
+        "blocked": 61,
+        "blocked_rate": 0.19805194805194806,
+        "coverage_eligible": 0.4943820224719101,
+        "coverage_releases": 0.36023391812865496
+      },
+      "margin_pooled": {
+        "issued": 306,
+        "graded": 306,
+        "blocked": 61,
+        "blocked_rate": 0.19934640522875818,
+        "coverage_eligible": 0.4911717495987159,
+        "coverage_releases": 0.35789473684210527
+      },
+      "at_projected_floor_among_original": 0,
+      "removed_by_floor": {
+        "count": 20,
+        "blocked": 4,
+        "all_lanes_blocked": 4
+      },
+      "boundary_for_matched_margin": {
+        "margin_m": 0.6369711898471158,
+        "tied_at_boundary": 1,
+        "selected_at_boundary": 1
+      }
+    },
+    "2007448": {
+      "eligible": 558,
+      "releases": 748,
+      "original": {
+        "issued": 282,
+        "graded": 282,
+        "blocked": 83,
+        "blocked_rate": 0.29432624113475175,
+        "coverage_eligible": 0.5053763440860215,
+        "coverage_releases": 0.3770053475935829
+      },
+      "floor": {
+        "issued": 260,
+        "graded": 260,
+        "blocked": 70,
+        "blocked_rate": 0.2692307692307692,
+        "coverage_eligible": 0.4659498207885305,
+        "coverage_releases": 0.34759358288770054
+      },
+      "margin_matched": {
+        "issued": 260,
+        "graded": 260,
+        "blocked": 72,
+        "blocked_rate": 0.27692307692307694,
+        "coverage_eligible": 0.4659498207885305,
+        "coverage_releases": 0.34759358288770054
+      },
+      "margin_pooled": {
+        "issued": 263,
+        "graded": 263,
+        "blocked": 72,
+        "blocked_rate": 0.2737642585551331,
+        "coverage_eligible": 0.471326164874552,
+        "coverage_releases": 0.3516042780748663
+      },
+      "at_projected_floor_among_original": 0,
+      "removed_by_floor": {
+        "count": 22,
+        "blocked": 13,
+        "all_lanes_blocked": 10
+      },
+      "boundary_for_matched_margin": {
+        "margin_m": 0.6910135524510976,
+        "tied_at_boundary": 1,
+        "selected_at_boundary": 1
+      }
+    },
+    "2007721": {
+      "eligible": 627,
+      "releases": 844,
+      "original": {
+        "issued": 306,
+        "graded": 306,
+        "blocked": 77,
+        "blocked_rate": 0.25163398692810457,
+        "coverage_eligible": 0.4880382775119617,
+        "coverage_releases": 0.36255924170616116
+      },
+      "floor": {
+        "issued": 298,
+        "graded": 298,
+        "blocked": 71,
+        "blocked_rate": 0.23825503355704697,
+        "coverage_eligible": 0.47527910685805425,
+        "coverage_releases": 0.35308056872037913
+      },
+      "margin_matched": {
+        "issued": 298,
+        "graded": 298,
+        "blocked": 76,
+        "blocked_rate": 0.2550335570469799,
+        "coverage_eligible": 0.47527910685805425,
+        "coverage_releases": 0.35308056872037913
+      },
+      "margin_pooled": {
+        "issued": 294,
+        "graded": 294,
+        "blocked": 76,
+        "blocked_rate": 0.2585034013605442,
+        "coverage_eligible": 0.4688995215311005,
+        "coverage_releases": 0.34834123222748814
+      },
+      "at_projected_floor_among_original": 0,
+      "removed_by_floor": {
+        "count": 8,
+        "blocked": 6,
+        "all_lanes_blocked": 6
+      },
+      "boundary_for_matched_margin": {
+        "margin_m": 0.6383554229306188,
+        "tied_at_boundary": 1,
+        "selected_at_boundary": 1
+      }
+    },
+    "2010085": {
+      "eligible": 621,
+      "releases": 833,
+      "original": {
+        "issued": 337,
+        "graded": 337,
+        "blocked": 89,
+        "blocked_rate": 0.26409495548961426,
+        "coverage_eligible": 0.5426731078904992,
+        "coverage_releases": 0.40456182472989194
+      },
+      "floor": {
+        "issued": 306,
+        "graded": 306,
+        "blocked": 67,
+        "blocked_rate": 0.21895424836601307,
+        "coverage_eligible": 0.4927536231884058,
+        "coverage_releases": 0.3673469387755102
+      },
+      "margin_matched": {
+        "issued": 306,
+        "graded": 306,
+        "blocked": 78,
+        "blocked_rate": 0.2549019607843137,
+        "coverage_eligible": 0.4927536231884058,
+        "coverage_releases": 0.3673469387755102
+      },
+      "margin_pooled": {
+        "issued": 308,
+        "graded": 308,
+        "blocked": 79,
+        "blocked_rate": 0.2564935064935065,
+        "coverage_eligible": 0.49597423510466987,
+        "coverage_releases": 0.3697478991596639
+      },
+      "at_projected_floor_among_original": 0,
+      "removed_by_floor": {
+        "count": 31,
+        "blocked": 22,
+        "all_lanes_blocked": 19
+      },
+      "boundary_for_matched_margin": {
+        "margin_m": 0.6994178627687706,
+        "tied_at_boundary": 1,
+        "selected_at_boundary": 1
+      }
+    },
+    "2011166": {
+      "eligible": 439,
+      "releases": 625,
+      "original": {
+        "issued": 209,
+        "graded": 209,
+        "blocked": 73,
+        "blocked_rate": 0.3492822966507177,
+        "coverage_eligible": 0.4760820045558087,
+        "coverage_releases": 0.3344
+      },
+      "floor": {
+        "issued": 196,
+        "graded": 196,
+        "blocked": 65,
+        "blocked_rate": 0.33163265306122447,
+        "coverage_eligible": 0.44646924829157175,
+        "coverage_releases": 0.3136
+      },
+      "margin_matched": {
+        "issued": 196,
+        "graded": 196,
+        "blocked": 69,
+        "blocked_rate": 0.3520408163265306,
+        "coverage_eligible": 0.44646924829157175,
+        "coverage_releases": 0.3136
+      },
+      "margin_pooled": {
+        "issued": 205,
+        "graded": 205,
+        "blocked": 73,
+        "blocked_rate": 0.35609756097560974,
+        "coverage_eligible": 0.46697038724373574,
+        "coverage_releases": 0.328
+      },
+      "at_projected_floor_among_original": 0,
+      "removed_by_floor": {
+        "count": 13,
+        "blocked": 8,
+        "all_lanes_blocked": 7
+      },
+      "boundary_for_matched_margin": {
+        "margin_m": 0.8048822218051752,
+        "tied_at_boundary": 1,
+        "selected_at_boundary": 1
+      }
+    },
+    "2013725": {
+      "eligible": 536,
+      "releases": 757,
+      "original": {
+        "issued": 254,
+        "graded": 254,
+        "blocked": 86,
+        "blocked_rate": 0.33858267716535434,
+        "coverage_eligible": 0.47388059701492535,
+        "coverage_releases": 0.33553500660501984
+      },
+      "floor": {
+        "issued": 239,
+        "graded": 239,
+        "blocked": 77,
+        "blocked_rate": 0.32217573221757323,
+        "coverage_eligible": 0.4458955223880597,
+        "coverage_releases": 0.3157199471598415
+      },
+      "margin_matched": {
+        "issued": 239,
+        "graded": 239,
+        "blocked": 79,
+        "blocked_rate": 0.3305439330543933,
+        "coverage_eligible": 0.4458955223880597,
+        "coverage_releases": 0.3157199471598415
+      },
+      "margin_pooled": {
+        "issued": 231,
+        "graded": 231,
+        "blocked": 74,
+        "blocked_rate": 0.3203463203463203,
+        "coverage_eligible": 0.43097014925373134,
+        "coverage_releases": 0.3051519154557464
+      },
+      "at_projected_floor_among_original": 0,
+      "removed_by_floor": {
+        "count": 15,
+        "blocked": 9,
+        "all_lanes_blocked": 8
+      },
+      "boundary_for_matched_margin": {
+        "margin_m": 0.6169486612765085,
+        "tied_at_boundary": 1,
+        "selected_at_boundary": 1
+      }
+    },
+    "2015213": {
+      "eligible": 544,
+      "releases": 730,
+      "original": {
+        "issued": 255,
+        "graded": 255,
+        "blocked": 91,
+        "blocked_rate": 0.3568627450980392,
+        "coverage_eligible": 0.46875,
+        "coverage_releases": 0.3493150684931507
+      },
+      "floor": {
+        "issued": 235,
+        "graded": 235,
+        "blocked": 76,
+        "blocked_rate": 0.32340425531914896,
+        "coverage_eligible": 0.4319852941176471,
+        "coverage_releases": 0.3219178082191781
+      },
+      "margin_matched": {
+        "issued": 235,
+        "graded": 235,
+        "blocked": 79,
+        "blocked_rate": 0.33617021276595743,
+        "coverage_eligible": 0.4319852941176471,
+        "coverage_releases": 0.3219178082191781
+      },
+      "margin_pooled": {
+        "issued": 235,
+        "graded": 235,
+        "blocked": 79,
+        "blocked_rate": 0.33617021276595743,
+        "coverage_eligible": 0.4319852941176471,
+        "coverage_releases": 0.3219178082191781
+      },
+      "at_projected_floor_among_original": 0,
+      "removed_by_floor": {
+        "count": 20,
+        "blocked": 15,
+        "all_lanes_blocked": 15
+      },
+      "boundary_for_matched_margin": {
+        "margin_m": 0.6750181461784727,
+        "tied_at_boundary": 1,
+        "selected_at_boundary": 1
+      }
+    }
+  },
+  "floor_by_game_vs_margin_matched": {
+    "better": 6,
+    "equal": 0,
+    "worse": 1
+  },
+  "floor_by_game_vs_margin_pooled": {
+    "better": 5,
+    "equal": 0,
+    "worse": 2
+  }
+}

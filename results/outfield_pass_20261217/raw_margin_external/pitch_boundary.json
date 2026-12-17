@@ -1,0 +1,201 @@
+{
+  "results_sha256": "35089338688891ba9af5e7831b2c235c04425b0f5ceac5a50770adf0c9788af0",
+  "cutoff_sha256": "40e92bcb4fcdf6ba35327e51370279f38242d452d2c688fa463b148d16bffe69",
+  "definition": "Issued picks only. At +0.8 s compare the chosen receiver's original projected and tracked positions separately with the closed, centred rectangle from match metadata. Positive distance to that rectangle counts as outside. The original projection retains its generic 54 m by 35 m half-extent caps.",
+  "pooled": {
+    "issued": 1971,
+    "forecast_outside": 78,
+    "outside_blocked": 36,
+    "forecast_on_or_inside": 1893,
+    "on_or_inside_blocked": 531,
+    "forecast_more_than_half_m_outside": 51,
+    "tracked_outside": 19,
+    "tracked_more_than_half_m_outside": 6,
+    "maximum_forecast_overshoot_m": 2.0,
+    "maximum_tracked_overshoot_m": 1.0099983215332031
+  },
+  "by_match": {
+    "1953632": {
+      "issued": 328,
+      "forecast_outside": 15,
+      "outside_blocked": 7,
+      "forecast_on_or_inside": 313,
+      "on_or_inside_blocked": 61,
+      "forecast_more_than_half_m_outside": 6,
+      "tracked_outside": 4,
+      "tracked_more_than_half_m_outside": 1,
+      "maximum_forecast_overshoot_m": 1.0,
+      "maximum_tracked_overshoot_m": 0.6100006103515625,
+      "pitch_m": [
+        105,
+        68
+      ],
+      "provenance": {
+        "receipt_sha256": "998e3ca2d14690182f3a76b01c20b96f049dab8690c47d3e15f53f0248c0b500",
+        "menu_sha256": "e7cc300c958bf21d445ff0c0f46166840bd8dd6e4bb3c3f7df756f100b2d29c3",
+        "cache_sha256": "48c3ec56497389bbd863c129a1a3bf323d8e6663d84d126c4ae967167f39e52e",
+        "raw_sha256": {
+          "1953632_match.json": "366c8dd6b504d4f4ace5685040648b0f30081043a44f01663b8b7e077e6bfde8",
+          "1953632_dynamic_events.csv": "d1f676ebb182da585da128fc80d468e27fb676e254abc47531daf920d977e51f",
+          "1953632_tracking_extrapolated.jsonl": "1c2014f97c3eff1ce2475203512c9d126930d7599c036105c9ac442d1de1667e"
+        }
+      }
+    },
+    "2007448": {
+      "issued": 282,
+      "forecast_outside": 12,
+      "outside_blocked": 7,
+      "forecast_on_or_inside": 270,
+      "on_or_inside_blocked": 76,
+      "forecast_more_than_half_m_outside": 9,
+      "tracked_outside": 4,
+      "tracked_more_than_half_m_outside": 2,
+      "maximum_forecast_overshoot_m": 1.5,
+      "maximum_tracked_overshoot_m": 1.0099983215332031,
+      "pitch_m": [
+        105,
+        68
+      ],
+      "provenance": {
+        "receipt_sha256": "2092cca8d4af3c6921414543de6464913ac60b191108c4d3beee12a4a52644a5",
+        "menu_sha256": "0c0bf7db1eb1089e145b026243ab78e452549c4026f57064c6195d6d055f7b36",
+        "cache_sha256": "af85db291eb962d2ccf7b9f069073dd7ba60ac225bf988ac5963a92245e66382",
+        "raw_sha256": {
+          "2007448_match.json": "434b31c032656be4a89e7042eadd442d4dfb468e4bfa87ce188102f314262873",
+          "2007448_dynamic_events.csv": "076e7a85949a1aca485bf202823a2b04b6d5eb20212faac1e51d346c6f4ac2a7",
+          "2007448_tracking_extrapolated.jsonl": "12d00d6e4257218812df6e4c4263c49387ba0313a83ff8d826c4416828f9c798"
+        }
+      }
+    },
+    "2007721": {
+      "issued": 306,
+      "forecast_outside": 11,
+      "outside_blocked": 4,
+      "forecast_on_or_inside": 295,
+      "on_or_inside_blocked": 73,
+      "forecast_more_than_half_m_outside": 7,
+      "tracked_outside": 1,
+      "tracked_more_than_half_m_outside": 0,
+      "maximum_forecast_overshoot_m": 2.0,
+      "maximum_tracked_overshoot_m": 0.0800018310546875,
+      "pitch_m": [
+        104,
+        68
+      ],
+      "provenance": {
+        "receipt_sha256": "abc43858a8298301e00b061b722bbe6189e5078123d927aca418412fd16f584f",
+        "menu_sha256": "a75b7d6811774d851f9ac0ed6d541ce7ebde01897139b715a6e941ea86d6f435",
+        "cache_sha256": "f2f0717c7bba7f0dff3fb8c4ca30c1bbf3a733ed960d20b4c9d855630b9aea1a",
+        "raw_sha256": {
+          "2007721_match.json": "0ed112bc955eb341bc25005f9a7bb3fdf040223c8e1765646225c47e974b6139",
+          "2007721_dynamic_events.csv": "c102f35837a9e50f642bd3378f9303ccd4d9a40d07717a12423966c3fb66fe36",
+          "2007721_tracking_extrapolated.jsonl": "fea913b8d4cbde8d85c6bdf5f1a4b3fd203b78227e976a171c8ab0946705d378"
+        }
+      }
+    },
+    "2010085": {
+      "issued": 337,
+      "forecast_outside": 12,
+      "outside_blocked": 6,
+      "forecast_on_or_inside": 325,
+      "on_or_inside_blocked": 83,
+      "forecast_more_than_half_m_outside": 11,
+      "tracked_outside": 2,
+      "tracked_more_than_half_m_outside": 1,
+      "maximum_forecast_overshoot_m": 1.0,
+      "maximum_tracked_overshoot_m": 0.5499992370605469,
+      "pitch_m": [
+        106,
+        68
+      ],
+      "provenance": {
+        "receipt_sha256": "381ac0271e40899ec86dce9c194566734f459f4572d1a7a776fab8d0d372eee4",
+        "menu_sha256": "f67ef00c4288a717e501df36d75982dbd44670eb991674b6513e14749be6a3d0",
+        "cache_sha256": "c8eaa2eb19bcebeb65fc861d9693821bd87468406378b099697341bdf45b1a61",
+        "raw_sha256": {
+          "2010085_match.json": "3222413d358251e1ac1cdde1f5ee2fd126b0d9cc3470c2aa1bb07177a09ef24d",
+          "2010085_dynamic_events.csv": "792b2ac103e314835b4e7d5a213b67093497c4a8a3756dfae3ec66b059de6ee3",
+          "2010085_tracking_extrapolated.jsonl": "04562d9754b2977c80430535e9b5733426bc4ce910db56fe7a3760876211ac5a"
+        }
+      }
+    },
+    "2011166": {
+      "issued": 209,
+      "forecast_outside": 11,
+      "outside_blocked": 4,
+      "forecast_on_or_inside": 198,
+      "on_or_inside_blocked": 69,
+      "forecast_more_than_half_m_outside": 6,
+      "tracked_outside": 3,
+      "tracked_more_than_half_m_outside": 1,
+      "maximum_forecast_overshoot_m": 1.0,
+      "maximum_tracked_overshoot_m": 0.6800003051757812,
+      "pitch_m": [
+        105,
+        68
+      ],
+      "provenance": {
+        "receipt_sha256": "3a69b963645c117b99e30b0a53194f2c93854ed47a96b203acdb8a1663c6193d",
+        "menu_sha256": "a722139903f794033869a478f0a3ebece222fe8aec0c16da87650846198bd3cd",
+        "cache_sha256": "370056c175fa400182b515eb2ed96ed1da1c1444eb07438fb5c0ede9dd28bcfc",
+        "raw_sha256": {
+          "2011166_match.json": "6b381b8bd338859c394c1992da137436e2e09cd609a81ac94d5f5f941d35d1bc",
+          "2011166_dynamic_events.csv": "7c2827cea8135395b77f70592c59721189da3b6c9abc94688884c073c3233a18",
+          "2011166_tracking_extrapolated.jsonl": "8ec2937050930d87e4f52b2d65515f70ef8edd0ae2814bf40155c4448133390e"
+        }
+      }
+    },
+    "2013725": {
+      "issued": 254,
+      "forecast_outside": 11,
+      "outside_blocked": 6,
+      "forecast_on_or_inside": 243,
+      "on_or_inside_blocked": 80,
+      "forecast_more_than_half_m_outside": 7,
+      "tracked_outside": 2,
+      "tracked_more_than_half_m_outside": 1,
+      "maximum_forecast_overshoot_m": 1.0,
+      "maximum_tracked_overshoot_m": 0.8300018310546875,
+      "pitch_m": [
+        106,
+        68
+      ],
+      "provenance": {
+        "receipt_sha256": "5a6d9656811f68d1ca2f60d6bb31f5718a364237aedc23c34ab2e4718aaf7979",
+        "menu_sha256": "fa7864d504bda7d5a9436633a725533db90c3441736c48c12381573b4d99a0e0",
+        "cache_sha256": "9ad2c93d4054b59758b6abbed5e2de0d52d7cea5acc24d634c42cf5b8d50c3cf",
+        "raw_sha256": {
+          "2013725_match.json": "c8b9372fbd2e79ddcbb859b51b5086111ed7f3cd84ca0b457091c7d0e5209df3",
+          "2013725_dynamic_events.csv": "20bd127c17768d70dade9a76b43c1201c2c5e10f6c89d420847250136270ad83",
+          "2013725_tracking_extrapolated.jsonl": "13eb83329814ed5f5d73da8f8ab5c5979d6c8a7858e89e28a7fa8072f91fb250"
+        }
+      }
+    },
+    "2015213": {
+      "issued": 255,
+      "forecast_outside": 6,
+      "outside_blocked": 2,
+      "forecast_on_or_inside": 249,
+      "on_or_inside_blocked": 89,
+      "forecast_more_than_half_m_outside": 5,
+      "tracked_outside": 3,
+      "tracked_more_than_half_m_outside": 0,
+      "maximum_forecast_overshoot_m": 1.0,
+      "maximum_tracked_overshoot_m": 0.24000167846679688,
+      "pitch_m": [
+        106,
+        68
+      ],
+      "provenance": {
+        "receipt_sha256": "77783c8f06fe388f6004465b024fec8f5fe3484efc70d6ff80a21ebf953de4e9",
+        "menu_sha256": "d23fa489ed89c0720f5c2b7fd5c4ae01db8c7ad26604d2c3db7b07a17223c591",
+        "cache_sha256": "e37f60abdeb448a5495ed5560c1fb9d55af67664e488f48e263dd6921842b5b5",
+        "raw_sha256": {
+          "2015213_match.json": "300342194bf3dcd9fe356ed30df26fd0ee6e8caeb8ce5d8cfd27cf90cd995dff",
+          "2015213_dynamic_events.csv": "1452564da8278500f4672152a27e361d3f5f1b9d741493e598e5bf7729a88811",
+          "2015213_tracking_extrapolated.jsonl": "413990d0024d84856ce1f2a16866b8887472c0cea22c61caef0d1f46505a609e"
+        }
+      }
+    }
+  }
+}

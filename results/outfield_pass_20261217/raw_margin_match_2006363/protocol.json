@@ -1,0 +1,20 @@
+{
+  "locked_utc": "2026-12-10 23:37:24 UTC",
+  "match_id": 2006363,
+  "fixture": "Melbourne Victory vs Central Coast Mariners, 8 March 2025",
+  "purpose": "Separate transfer check for the quiz's raw-margin recommendation and the proposed absolute floor. This fixture was excluded from the three-match cutoff development and the seven-match floor analysis. Its attempted passes and some choices previously featured in a heading study.",
+  "receipt_sha256": {
+    "cutoff": "40e92bcb4fcdf6ba35327e51370279f38242d452d2c688fa463b148d16bffe69",
+    "seven_match_floor": "3855c2385e7ca42b36fe43136d0657371be159a63355e7fd4f7ee59ef82e1e3e",
+    "extractor": "61987e58229c214e496c75b9514c25a1643f0e10fd1ca449573bf33cba326646",
+    "match_source": "ec4cbaaf0564f98c44f56b7bab0e279c945bac276de0fbd6cf31e38791306c29"
+  },
+  "rules": {
+    "original_margin_at_least_m": 0.47465288696018776,
+    "additional_projected_clearance_strictly_over_m": 1.8,
+    "raised_margin_at_least_m": 0.6747008516941269
+  },
+  "population": "Use exactly the frozen movement-based ranker, release-time candidate filter, time horizon, geometry and retained pass-release rules from the seven-match replay. Primary population all roles. Report confirmed outfield separately.",
+  "endpoints": "For each of the three fixed rules count retained releases, eligible decisions, recommendations, gradable recommendations, and blocked recommended lanes (<=1.8 m at +0.8 s). For the original rule count strictly clearest, tied first and less clear decisions on completely gradable menus, and the chosen-lane blocked rate when withheld. Report an additional within-game equal-count margin comparator as descriptive only. No new coverage or error targets fit to this match.",
+  "interpretation": "One fixture can describe transfer and the direction of differences. Keep the original quiz rule during this run. No multi-game confirmation claim from this check."
+}

@@ -1,0 +1,23 @@
+{
+  "locked_utc": "2026-12-11 00:05:23 UTC",
+  "seven": [
+    1953632,
+    2007448,
+    2007721,
+    2010085,
+    2011166,
+    2013725,
+    2015213
+  ],
+  "separate": 2006363,
+  "question": "For the actual intended receiver of an issued frozen quiz recommendation, does accounting for when the ball passes a defender distinguish incompletions better than the frozen +0.8 s lane grade? Check Paull separately.",
+  "population": "All 930 seven-game and 138 separate-fixture attempted recommendations before quality cuts. Primary ground-pass proxy excludes provider high_pass. For both sides of each comparison use the exact same passes with 11 finite opponents at release, the ball no more than 2.5 m from the passer at release, at least two consecutive finite ball samples from release, and an available static grade. Include provider-estimated ball positions but show directly detected sensitivity. No filtering on completion.",
+  "primary_window_s": 0.8,
+  "long_window_s": 2.2,
+  "flight_end": "Study only recorded flight before the first subsequent indication of control by a different player, resumed control by the original passer after the loose ball, the next possession start in events, exit across the actual pitch boundary, missing ball tracking, or end of period. Cap the primary exposure at +0.8 s. Do not bridge gaps or continue through contact. Record reasons and actual exposure.",
+  "primary": "Time race at every point on the recorded 2D ball path. For each defender start at their full-tracking position at release and allow immediate movement in any direction at constant maximum 6.5 m/s, a fixed project convention. Minimize (distance from defender at release to that point / 6.5) minus elapsed ball travel time, using linear interpolation between 10 Hz samples. A margin <=0 s flags a possible reach. Primary radius 0 m (point reach), consistent with the archived travel-time formula. This is a replay feasibility estimate under a speed assumption; it is neither an observation of an interception nor a forecast from release.",
+  "static": "Existing full-tracking clearance at +0.8 s <=1.8 m to shot line from passer release to intended receiver, on those same passes. Outcome=recorded pass incomplete; positive flag=potential difficulty.",
+  "comparisons": "Seven-game pooled primary balanced accuracy, incomplete-pass sensitivity, completed-pass specificity, separate rates, per game and separate held-aside fixture. Threshold-free AP/AUROC from paired severity scores, paired match-bootstrap 95% interval for seven-game difference. Examine original static blocked subgroup for completed and incomplete passes. Support stronger quiz verdict only with positive pooled balanced-accuracy difference, match-cluster interval lower endpoint >0, better balanced accuracy in >=5/7 games and separate fixture, sensitivity loss <=5 percentage points pooled. Even if successful, the headline reaches only recorded ball flights.",
+  "sensitivity": "Keep rules fixed. Check 1.8 m reach allowance with the same 6.5 m/s (separates time from the change of spatial threshold), full recorded flight through at most 2.2 s at zero radius, primary subset with every used ball sample marked detected. Separately compare minimum synchronized actual defender-to-ball distance (<=1.8 m) on the same interpolation; this measures actual proximity. Release-only demonstration: project a straight ground ball from passer at 14 m/s toward the frozen projected receiver, with remembered defenders extrapolated to release and the same 6.5 m/s reach. Look no farther than an assumed reception or 0.8 s. Use identical intended receiver; do not tune thresholds.",
+  "case": "Paull: give earliest ball passage at the point on the static lane nearest the snapshot defender (along-lane projection), release-distance-to-point / 6.5 and lead/lag, pooled whole-window race independent of that landmark, realized closest approach, and recorded result. One play cannot set parameters."
+}
